@@ -1037,7 +1037,7 @@ document.addEventListener('DOMContentLoaded', function () {
 // without a valid one once TURNSTILE_SECRET is set. KEY is the public site key from the Cloudflare Turnstile widget; empty = off.
 // The widget is invisible unless Cloudflare needs the visitor to click; the script loads on the first signup, not on page load.
 (function () {
-  var KEY = '';
+  var KEY = '0x4AAAAAAGaU1vjcL9Tf-v1N';
   if (!KEY || !window.fetch) return;
   var native = window.fetch.bind(window), loading;
   function api() {

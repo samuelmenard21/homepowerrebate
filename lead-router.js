@@ -34,6 +34,8 @@ import REGION_DATA from './data/regions.json';
 import ALERT_PROGRAMS from './data/alert-programs.json';
 import NEWSLETTER_WELCOME from './data/newsletter/welcome.json';
 import { renderWelcome, renderDigest, renderWeeklySummary, parseIssuePage } from './lib/newsletter-email.js';
+import FED_INCOME_LINES from './data/federal-income-lines.json';
+import { verifyResendWebhook, isAlertConfirmation, readEvent } from './lib/resend-webhook.js';
 
 // Region lists come from data/regions.json (the site's one list of regions), so a new region works here without editing this file.
 const REGION_LIST = REGION_DATA.regions;
@@ -296,6 +298,9 @@ async function handleFetch(request, env, ctx) {
         ? handleLeadFollowupResponse(request, env)
         : jsonResponse({ error: 'Method not allowed' }, 405);
     }
+    // Resend tells us a launch-alert confirmation bounced. Signed by Resend, so it skips the visitor rate limits below
+    // (it comes from Resend's servers, not a visitor) and checks the signature itself.
+    if (path === '/webhooks/resend') return handleResendWebhook(request, env);
 
     if (request.method !== 'POST') {
       return jsonResponse({ error: 'Method not allowed' }, 405);
@@ -347,6 +352,15 @@ async function handleFetch(request, env, ctx) {
       }
     }
 
+    // Cloudflare Turnstile (added 2026-11-30 after 191 bot signups hit /newsletter): the two list-signup routes need a token that
+    // only a real browser session gets. Off until the TURNSTILE_SECRET secret is set, so deploying first is safe.
+    if ((path === '/newsletter' || path === '/alert') && request.method === 'POST' && !(await turnstileOk(request, env))) {
+      return new Response(JSON.stringify({ error: 'Please reload the page and try again.' }), {
+        status: 403,
+        headers: { 'Content-Type': 'application/json', ...CORS_HEADERS }
+      });
+    }
+
     if (path === '/submit') return handleLeadSubmit(request, env);
     if (path === '/waitlist') return handleWaitlistSubmit(request, env);
     if (path === '/newsletter') return handleNewsletter(request, env, ctx);
@@ -360,6 +374,31 @@ async function handleFetch(request, env, ctx) {
     if (path === '/installer-survey') return handleInstallerSurvey(request, env);
 
     return jsonResponse({ error: `Unknown route: ${path}` }, 404);
+}
+
+// True when Turnstile is off (no secret set) or the request body carries a token Cloudflare accepts.
+// The shared site script adds the token as `cf_token`; the honeypot-style bots that post straight to the route have none.
+async function turnstileOk(request, env) {
+  if (!env.TURNSTILE_SECRET) return true;
+  let token = '';
+  try {
+    const body = await request.clone().json();
+    token = body && typeof body.cf_token === 'string' ? body.cf_token.slice(0, 2048) : '';
+  } catch (e) { /* not JSON: no token */ }
+  if (!token) return false;
+  try {
+    const form = new FormData();
+    form.append('secret', env.TURNSTILE_SECRET);
+    form.append('response', token);
+    const ip = request.headers.get('CF-Connecting-IP');
+    if (ip) form.append('remoteip', ip);
+    const res = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: form });
+    const out = await res.json();
+    return out.success === true;
+  } catch (e) {
+    console.error('Turnstile check could not run; letting the signup through:', e?.message || e);
+    return true; // Cloudflare itself down: do not lose real signups
+  }
 }
 
 // ===========================================================================
@@ -1134,8 +1173,68 @@ async function handleAlertSignup(request, env) {
   const tasks = [logToSheet({ record_type: 'alert', timestamp: record.created_at, email, list, province: record.province, city: record.city, source: record.page, status: 'new' }, env)];
   if (env.RESEND_API_KEY) tasks.push(list === 'federal-hp' ? sendFederalAlertConfirmation(record, env) : sendProgramAlertConfirmation(record, ALERT_PROGRAMS.programs[list], env));
   const failures = (await Promise.allSettled(tasks)).filter(r => r.status === 'rejected');
-  if (failures.length) console.error('Alert signup partial failure:', failures.map(f => f.reason?.message || f.reason));
+  if (failures.length) {
+    const why = failures.map(f => String(f.reason?.message || f.reason).slice(0, 300));
+    console.error('Alert signup partial failure:', why);
+    // The visitor is told "check your inbox", so a failed send would otherwise go unseen. Tell ops, who can write to them by hand.
+    if (env.OPS_EMAIL && env.RESEND_API_KEY) {
+      await resendEmail(env.RESEND_API_KEY, {
+        from: 'HomePowerRebate <ops@homepowerrebate.com>',
+        to: env.OPS_EMAIL,
+        subject: `[Alert signup problem] ${list} ${record.province || ''}`.trim(),
+        html: `<p>A launch-alert signup was saved, but part of the follow-up failed. The visitor saw "You're on the list".</p>
+          <ul><li><strong>Email:</strong> ${escapeHtml(email)}</li><li><strong>List:</strong> ${escapeHtml(list)}</li>
+          <li><strong>Province:</strong> ${escapeHtml(record.province || '(none)')}</li><li><strong>Page:</strong> ${escapeHtml(record.page)}</li>
+          <li><strong>What failed:</strong> ${why.map(escapeHtml).join('; ')}</li></ul>`
+      }).catch(e => console.error('Could not email ops about the alert signup problem:', e?.message || e));
+    }
+  }
   return jsonResponse({ success: true }, 200);
+}
+
+// POST /webhooks/resend — Resend reports email events. For a launch-alert confirmation (subject "You're on the list...") that
+// bounced for good or was marked as spam, we stop emailing that address (alerts.unsubscribed = 1, so the launch-day list only holds
+// addresses that can receive mail) and tell ops, because the visitor was told "check your inbox" and never got anything.
+// Setup: Resend, Webhooks, add https://leads.homepowerrebate.com/webhooks/resend with events email.bounced and email.complained,
+// copy its signing secret, then `npx wrangler secret put RESEND_WEBHOOK_SECRET`. Without the secret the route refuses everything.
+async function handleResendWebhook(request, env) {
+  if (request.method !== 'POST') return jsonResponse({ error: 'Method not allowed' }, 405);
+  if (!env.RESEND_WEBHOOK_SECRET) return jsonResponse({ error: 'Not configured' }, 503);
+  const body = await request.text();
+  const ok = await verifyResendWebhook({
+    secret: env.RESEND_WEBHOOK_SECRET,
+    id: request.headers.get('svix-id'),
+    timestamp: request.headers.get('svix-timestamp'),
+    signature: request.headers.get('svix-signature'),
+    body
+  });
+  if (!ok) return jsonResponse({ error: 'Bad signature' }, 401);
+
+  const ev = readEvent(body);
+  if (!ev || !['email.bounced', 'email.complained'].includes(ev.type) || !isAlertConfirmation(ev.subject)) {
+    return jsonResponse({ success: true, handled: false }, 200); // some other email or event: nothing to do
+  }
+  if (ev.type === 'email.bounced' && !ev.permanent) return jsonResponse({ success: true, handled: false }, 200); // a full inbox may clear
+
+  const stopped = [];
+  for (const address of ev.to) {
+    if (env.OUTCOMES_DB) {
+      const res = await env.OUTCOMES_DB.prepare('UPDATE alerts SET unsubscribed = 1 WHERE email = ? AND unsubscribed = 0').bind(address).run();
+      if (res.meta?.changes) stopped.push(address);
+    }
+  }
+  if (env.OPS_EMAIL && env.RESEND_API_KEY) {
+    await resendEmail(env.RESEND_API_KEY, {
+      from: 'HomePowerRebate <ops@homepowerrebate.com>',
+      to: env.OPS_EMAIL,
+      subject: `[Alert confirmation ${ev.type === 'email.bounced' ? 'bounced' : 'marked as spam'}] ${ev.to.join(', ')}`.slice(0, 200),
+      html: `<p>A launch-alert confirmation ${ev.type === 'email.bounced' ? 'bounced for good' : 'was marked as spam'}. The visitor was told "check your inbox".</p>
+        <ul><li><strong>Address:</strong> ${ev.to.map(escapeHtml).join(', ')}</li><li><strong>Subject:</strong> ${escapeHtml(ev.subject)}</li>
+        <li><strong>Reason:</strong> ${escapeHtml(ev.reason || '(none given)')}</li>
+        <li><strong>Taken off the alert list:</strong> ${stopped.length ? stopped.map(escapeHtml).join(', ') : 'no matching row (already off, or not a list signup)'}</li></ul>`
+    }).catch(e => console.error('Could not email ops about a bounced alert confirmation:', e?.message || e));
+  }
+  return jsonResponse({ success: true, handled: true, stopped: stopped.length }, 200);
 }
 
 // GET /alert/count?list=federal-hp — how many people are on a list, for the "Join N Canadians" line on the box.
@@ -1231,6 +1330,7 @@ async function sendFederalAlertConfirmation(a, env) {
   const step = (n, text) => `<tr><td valign="top" style="padding:0 12px 10px 0;width:30px;"><div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#08363f;color:#faf7f2;text-align:center;font-weight:700;font-size:14px;">${n}</div></td><td valign="top" style="${li}padding-top:3px;">${text}</td></tr>`;
   const stat = (big, small) => `<td valign="top" width="50%" style="padding:14px;background:#ffffff;border:1px solid #e3dacb;border-radius:12px;"><div style="font-family:Georgia,serif;font-size:28px;color:#2d6a4f;font-weight:600;">${big}</div><div style="font-size:14px;line-height:1.45;color:#1a3d42;margin-top:4px;">${small}</div></td>`;
   const now = FED_ALERT_PROVINCE_NOW[a.province];
+  const fedLine = FED_INCOME_LINES[a.province] || null; // the same income line the site's alert box shows (data/federal-income-lines.json)
   const nowBlock = now ? `
     <h2 style="${h2}">Meanwhile, money you can claim today</h2>
     <p style="${p}">${now} Ottawa says the federal rebate can be combined with provincial programs, so today's money isn't something you have to give up.</p>` : '';
@@ -1251,7 +1351,7 @@ async function sendFederalAlertConfirmation(a, env) {
 
     <h2 style="${h2}">The rebate in 30 seconds</h2>
     <table role="presentation" width="100%" cellpadding="0" cellspacing="8" style="margin:0 -8px;"><tr>
-      ${stat('$10,000', 'Up to this much if your after-tax household income is at or below your province\'s line')}
+      ${stat('$10,000', fedLine ? `Up to this much if your household\'s after-tax income is at or below $${fedLine.one.toLocaleString('en-CA')} (1 person) or $${fedLine.four.toLocaleString('en-CA')} (4 people) in ${fedLine.name}` : 'Up to this much if your after-tax household income is at or below your province\'s line')}
       ${stat('$2,000', 'For other eligible homeowners, above the line')}
     </tr></table>
     <p style="${p}margin-top:10px;">It's a $2 billion program over eight years, aimed at up to 820,000 homes. Fun fact: Ottawa says homes moving off oil, propane or electric baseboard-style heat save over $1,400 a year on average. That's close to $120 a month back in your pocket.</p>

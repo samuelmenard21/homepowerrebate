@@ -591,6 +591,45 @@ document.addEventListener('DOMContentLoaded', function () {
   if (m) { regionSel.value = m[1].toUpperCase(); fill(regionSel.value, citySel.dataset.current); }
   regionSel.addEventListener('change', () => fill(regionSel.value));
 })();
+// Cloudflare Turnstile (added 2026-11-30 after 191 bot signups hit /newsletter): every list signup (/newsletter, /alert) gets a one-time
+// token from Cloudflare's bot check, added to the JSON body as cf_token. The Worker (turnstileOk in lead-router.js) rejects signups
+// without a valid one once TURNSTILE_SECRET is set. KEY is the public site key from the Cloudflare Turnstile widget; empty = off.
+// The widget is invisible unless Cloudflare needs the visitor to click; the script loads on the first signup, not on page load.
+(function () {
+  var KEY = '0x4AAAAAAGaU1vjcL9Tf-v1N';
+  if (!KEY || !window.fetch) return;
+  var native = window.fetch.bind(window), loading;
+  function api() {
+    return loading || (loading = new Promise(function (ok) {
+      var s = document.createElement('script');
+      s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      s.async = true; s.onload = function () { ok(window.turnstile); }; s.onerror = function () { ok(null); };
+      document.head.appendChild(s);
+    }));
+  }
+  function token() {
+    return api().then(function (t) {
+      if (!t) return '';
+      return new Promise(function (res) {
+        var box = document.createElement('div'), id, timer;
+        box.style.cssText = 'position:fixed;right:12px;bottom:12px;z-index:2147483000';
+        document.body.appendChild(box);
+        function done(v) { clearTimeout(timer); try { t.remove(id); } catch (e) {} box.remove(); res(v || ''); }
+        timer = setTimeout(function () { done(''); }, 20000);
+        id = t.render(box, { sitekey: KEY, appearance: 'interaction-only', callback: done, 'error-callback': function () { done(''); } });
+      });
+    });
+  }
+  window.fetch = function (url, opts) {
+    if (typeof url === 'string' && /^https:\/\/leads\.homepowerrebate\.com\/(newsletter|alert)$/.test(url) && opts && opts.method === 'POST' && typeof opts.body === 'string') {
+      return token().then(function (tk) {
+        try { var b = JSON.parse(opts.body); b.cf_token = tk; opts = Object.assign({}, opts, { body: JSON.stringify(b) }); } catch (e) {}
+        return native(url, opts);
+      });
+    }
+    return native(url, opts);
+  };
+})();
 document.getElementById('newsletter-form')?.addEventListener('submit', async (e) => {
   e.preventDefault();
   const email = document.getElementById('newsletter-email').value;

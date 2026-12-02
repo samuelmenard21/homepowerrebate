@@ -1,0 +1,212 @@
+# Awards 2026 winners (draft)
+
+Ratings collected 2026-10-09. Three equal winners per city and category.
+
+
+## Heat Pump (124 cities)
+
+- **Calgary, AB**: AJ Furnace and Air Conditioning (5.0, 668); Calgary Air Heating and Cooling Ltd (5.0, 979); Go Furnace Ltd. (5.0, 422)
+- **Edmonton, AB**: Hermes Plumbing & Heating Service Ltd (5.0, 236); K & R Plumbing and Heating (5.0, 215); Trust Home Comfort (5.0, 808)
+- **Fort McMurray, AB**: Expert Plumbing Fort Mcmurray (4.7, 117); Fort Mac HVAC (4.9, 74); True North Mechanical (4.8, 124) [replaced: Ice Age Mechanical: fewer than 50 reviews]
+- **Lethbridge, AB**: Airtech Heating & Air Conditioning Ltd. (4.9, 185); Bridge Air Systems Heating & Air Conditioning (4.9, 86); My Service Company (4.9, 219)
+- **Red Deer, AB**: RT Heating & Air Conditioning (4.9, 1815); The Gentlemen Pros Plumbing, Heating & Electrical (4.9, 1583); Ty The Tank Guy & Services (5.0, 106)
+- **St. Albert, AB**: A1 Heating & One Hour Plumbing (4.9, 1633); Heartland Plumbing and Heating ltd. (5.0, 102); True North Heating and Cooling Inc. (5.0, 180)
+- **Abbotsford, BC**: AirVantage Heating & Cooling (5.0, 1835); Laxton Plumbing and Heating (5.0, 338); TYS Plumbing & Heating (5.0, 240)
+- **Burnaby, BC**: A2B Plumbing and Heating (5.0, 116); Nation Furnace Heating & Air Conditioning HVAC Ltd. (5.0, 301); Techno Gas Heating & Cooling Services Ltd. (5.0, 216)
+- **Chilliwack, BC**: High Standard Heating & Cooling (4.9, 214); Promontory Plumbing & Heating (5.0, 745); Trium Mechanical Heating & Cooling (5.0, 67)
+- **Coquitlam, BC**: Hippo Plumbing and Heating (5.0, 122); Perfect Choice Heating & Cooling (5.0, 152); TAK Heating & Cooling Ltd. (5.0, 214)
+- **Kamloops, BC**: Full Spectrum Heating and Air Conditioning Ltd. (5.0, 184); Interior Plumbing & Heating Ltd (4.9, 1182); KDB HVAC (5.0, 186)
+- **Kelowna, BC**: Airtika Heating and Cooling Ltd. (5.0, 203); Triumph Heating & Air Conditioning (5.0, 738); Zoltera Mechanical Ltd. (5.0, 191)
+- **Langley, BC**: Cloudy Town Heating & Cooling (5.0, 90); Freestyle Plumbing and Heating Ltd. (5.0, 117); Willowbrook Plumbing, Heating & Hot Water Tank Installation Langley (5.0, 593)
+- **Maple Ridge, BC**: Eaton's Furnace Heating & Air Conditioning HVAC (5.0, 77); Heritage Mountain Heating and Cooling Inc. (5.0, 677); Ryan Heating & Air Conditioning (5.0, 128)
+- **Nanaimo, BC**: Coastal Energy Ltd (5.0, 775); Norm's Plumbing, Heating & Air Conditioning (4.9, 3431); Sparrow Mechanical Services Ltd. (5.0, 251)
+- **Penticton, BC**: Fehling's Sheet Metal Heating & Air Conditioning Ltd (4.9, 59); RPR Heating and Air Conditioning Ltd. (4.9, 2230); TruFinity Plumbing Heating & Cooling (4.9, 99)
+- **Prince George, BC**: Canuck Mechanical Ltd (4.9, 449); HVAC Strong Mechanical Ltd. (5.0, 151); Star Tek Mechanical Ltd - Plumbing Heating Gasfitting (5.0, 99)
+- **Richmond, BC**: Errington Mechanical - Plumbing & HVAC Richmond (5.0, 113); Impetus Plumbing and Heating (5.0, 517); Prime Plumbers Of Richmond (5.0, 83)
+- **Squamish, BC**: Matt Fanson Plumbing (5.0, 75); Newell Heating and Sheet Metal Ltd. (4.9, 79); Tech Two Mechanical Inc. (5.0, 159)
+- **Surrey, BC**: Bakerview Heating and Cooling (5.0, 95); Fraser Valley Heating Ltd (5.0, 194); John Sadler Plumbing & Heating (5.0, 261)
+- **Vancouver, BC**: Galaxy Plumbing & Heating (5.0, 159); Pacific Blue Mechanical & Plumbing (5.0, 588); Total Line Heating and Air Conditioning Ltd. (5.0, 262)
+- **Vernon, BC**: Air Tech Plumbing, Heating, Cooling & Electrical (4.9, 406); Vernon Air Conditioning, Plumbing & Electrical Services (5.0, 791); Xced Plumbing, Heating & A/C Ltd. (5.0, 75)
+- **Victoria, BC**: Coastal Heat Pumps (4.9, 928); Sasquatch Heat Pumps (4.9, 317); The Clear Choice Plumbing & Heating (4.9, 626)
+- **Bakersfield, CA**: All Heart Heating, Cooling & Plumbing (5.0, 205); South Valley AC & Heating LLC (5.0, 595); Xceptional Heating & Air (5.0, 423)
+- **Berkeley, CA**: 3rdGen Heating & Cooling (5.0, 207); Afterglow Heating and Plumbing (5.0, 106); Fuse Service (4.9, 402)
+- **Burbank, CA**: North Air (5.0, 103); Purified air heating and Air Conditioning Inc (5.0, 99); VHP AIR CONDITIONING & HEATING, Inc. (5.0, 91)
+- **Chula Vista, CA**: Agape Plumbing Service (5.0, 123); Air Pro Heating & Air (4.9, 393); All Aire Heating & Cooling (5.0, 189)
+- **Escondido, CA**: Free Air Mechanical Inc. (5.0, 97); Max Air HVAC (5.0, 151); Viking Heating & Air - AC Repair, Service & Installation of San Diego (5.0, 125)
+- **Folsom, CA**: American Energy Home Pros (5.0, 266); ICM Mechanical Inc (5.0, 221); Water Heaters Only, Inc (5.0, 145)
+- **Fremont, CA**: AIS Heating & Air Conditioning (4.9, 851); Durrani Plumbing (5.0, 74); Heating And Air Experts (5.0, 69)
+- **Fresno, CA**: Apex Air, Heating & Electric (5.0, 248); Maximum Air (5.0, 205); Mechanical Air LLC (5.0, 305)
+- **Glendale, CA**: All City Plumbing, Air & Electrical (5.0, 288); Ed & Ed Brothers (5.0, 422); So Cal Air (5.0, 345)
+- **Long Beach, CA**: Advantage Air (4.9, 131); Green Air Conditioning Service (4.8, 110); Monkey Wrench Plumbing, Heating, Air & Electric (4.9, 343) [replaced: Beach Coast Hvac LLC: fewer than 50 reviews]
+- **Los Angeles, CA**: LC Heating & Air Conditioning (5.0, 239); Service Genius Air Conditioning and Heating (5.0, 566); West-Hollywood HVAC Installation contractor (5.0, 106)
+- **Moreno Valley, CA**: Dependable Plumber Inc (5.0, 222); Faisal Heating and Air Conditioning (5.0, 66); It's No Sweat Heat & Air (5.0, 101)
+- **Oakland, CA**: Atlas Heating and Air Conditioning (4.9, 595); Breathable (4.9, 272); California HVAC (5.0, 61)
+- **Ontario, CA**: All Pro Cooling, Heating, Plumbing & Electrical (4.8, 8974); Diamond Air Services (5.0, 426); Monkey Wrench Plumbing, Heating, Air & Electric (5.0, 130)
+- **Pasadena, CA**: Dr Air Conditioning And Heating (5.0, 114); Pasadena HVAC Installation Contractor (5.0, 164); Purified Air Heating and Air Conditioning, Inc (5.0, 301)
+- **Rancho Cordova, CA**: Bonney Plumbing, Sewer, Electrical, Heating & Air (4.9, 10548); Fox Family Heating and Air Conditioning (5.0, 3334); Ray O. Cook Heating & Air (5.0, 415)
+- **Riverside, CA**: Eco Air Heating & Cooling (5.0, 400); Hush Air Heating & Air Conditioning (5.0, 730); Year Round Heating & Air Conditioning (5.0, 407)
+- **Roseville, CA**: Royalty Heating & Air (5.0, 437); T3 Energy Inc. (5.0, 175); Vasyl AC Heating & Air (5.0, 139)
+- **Sacramento, CA**: American Energy Home Pros (5.0, 529); Green Home Heating and Air (5.0, 307); Maverick Electric, Heating and Air (5.0, 292)
+- **San Bernardino, CA**: 4 Points A/C and Heating (4.9, 1053); Ballard Plumbing Heating & Air Conditioning (4.9, 2664); Superior Mechanical Heating & Air Inc. (5.0, 247)
+- **San Diego, CA**: EZ Breezy Heating & Air (5.0, 584); Morey Plumbing, Heating, & Cooling, Inc. (5.0, 226); Smith & Sons Heating and Air Inc. (5.0, 324)
+- **San Francisco, CA**: Heating And Air Experts (5.0, 801); Heise's Plumbing (4.9, 1782); Magic Plumbing Heating & Cooling (4.9, 1931)
+- **San Jose, CA**: Freon Service (5.0, 235); Golden Comfort AC & Heating Repair (5.0, 109); Precision Heating & Cooling (5.0, 250)
+- **Santa Monica, CA**: Monkey Wrench Plumbing, Heating, Air & Electric (4.9, 441); R&C Heating and Cooling Service (5.0, 121); Service Genius Air Conditioning and Heating (5.0, 327)
+- **Aurora, CO**: Dad’s Heating & AC (5.0, 209); Local Plumbing, Heating & Cooling (5.0, 233); Valiant Air (5.0, 197)
+- **Boulder, CO**: Bernie's Plumbing & Heating Company (4.9, 452); Canyon Plumbing & Heating, Inc (4.9, 290); Save Home Heat Company (4.9, 850)
+- **Colorado Springs, CO**: Berg's Heating & Air Conditioning, LLC (5.0, 427); Reliable Heating & Cooling LLC (5.0, 879); Steadfast Heating & Air (5.0, 411)
+- **Denver, CO**: Apex Clean Air AC & Heating Repair (4.9, 2200); Controlling Systems Heating, AC, and Electrical Repair (4.9, 640); Roots Heating & Air (5.0, 317)
+- **Fort Collins, CO**: Balance Point Heating, Cooling & Plumbing (5.0, 807); Homegrown Heating & Air Conditioning (5.0, 295); NOCO Energy Solutions (5.0, 192)
+- **Aurora, IL**: Andersen Plumbing, Heating and AC Repair (4.9, 2047); Buchner Heating, Air & Plumbing (4.9, 468); Custom Service Heating & Cooling Inc. (5.0, 219)
+- **Chicago, IL**: City & Suburban (5.0, 216); Deljo Heating, Cooling & Plumbing (4.9, 3443); Pro HVAC Heating and Cooling (5.0, 202)
+- **Naperville, IL**: First Care Heating & Air (5.0, 673); Hall of Fame HVAC (5.0, 236); Oncourse Heating, Cooling, Plumbing (5.0, 1814)
+- **Peoria, IL**: AAA NorthStar Heating & Cooling (4.9, 1920); AirAce Heating & Cooling (4.9, 740); Cool Tech Heating and Cooling (5.0, 226)
+- **Boston, MA**: EHC Inc Electrical Heating Cooling (4.8, 266); Horvitz Plumbing & Heating (5.0, 144); Presidential HVAC (4.9, 221)
+- **Brockton, MA**: Emma Plumbing and Drain Services (5.0, 261); J. W. HVAC (5.0, 179); Lambert's Plumbing, Heating, and Air Conditioning (4.7, 104) [replaced: Pedranti Mechanical LLC: fewer than 50 reviews]
+- **Fall River, MA**: Marc's Sheet Metal (4.9, 121); MJ Heating & Air Conditioning (4.6, 90); Platinum Home Services, Inc. (4.9, 966) [replaced: TJ Plumbing and Heating: fewer than 50 reviews]
+- **Lowell, MA**: Armory Plumbing Inc. (4.9, 120); Caron Heating & Cooling (4.9, 692); YurTek - Heating and Cooling (5.0, 94)
+- **Lynn, MA**: DeNardo Heating And Cooling (4.9, 180); Viscarello Plumbing And Heating LLC (4.9, 52); Waldman Plumbing & Heating (4.8, 503)
+- **Newton, MA**: Accurate Baker Elman (4.9, 666); Full Spectrum HVAC Service (4.9, 149); S.D.H. Plumbing & Heating (4.9, 458)
+- **Quincy, MA**: Blue Bear Plumbing, Heating & Air (4.9, 341); Casper Plumbing & Heating (5.0, 241); Home Comfort Solutions LLC (5.0, 93)
+- **Worcester, MA**: Domination Plumbing and Heating (4.8, 376); Mass Pike Plumbing & Heating (5.0, 107); Modern Energy (4.9, 198)
+- **Ann Arbor, MI**: Al's Water Heater Sales & Services (5.0, 1001); CMR Mechanical - Ann Arbor (5.0, 76); Indoor Comfort Heating & Cooling (5.0, 592)
+- **Detroit, MI**: A&H HVAC SERVICES (4.6, 222); Holiday Heating and Air Conditioning (4.9, 59); Manning Mechanical (4.7, 218) [replaced: WAYNE COUNTY HVAC LLC: fewer than 50 reviews, System Pros Heating & Cooling: fewer than 50 reviews]
+- **Grand Rapids, MI**: Delta T Heating & Cooling (5.0, 187); Godwin Heating & Cooling (5.0, 569); Klima Comfort Solutions (5.0, 184)
+- **Lansing, MI**: Doty Service Network (4.9, 633); Hager Fox Heating & Air Conditioning (4.9, 2252); Vredevoogd Heating & Cooling (4.9, 2586)
+- **Duluth, MN**: Kalkbrenner Plumbing & Heating Inc (5.0, 242); Krause Heating & Cooling (5.0, 99); Plumbing and Heating Solutions Inc (5.0, 83)
+- **Minneapolis, MN**: O'Boys Plumbing, Heating, Air (5.0, 825); Pronto Heating and Air Conditioning, Inc. (4.9, 5918); Standard Heating & Air Conditioning (4.9, 7786)
+- **Rochester, MN**: Blue Ox Heating & Air (4.9, 779); Haley Comfort - Heating, Air Conditioning & Fireplaces - 24/7 Service (4.9, 1327); Service Pros Plumbing and Heating (4.9, 110)
+- **Jersey City, NJ**: Aeromark Mechanical Inc (5.0, 212); Palomino Heating LLC (4.9, 221); Universal HVAC Services, LLC (4.9, 181)
+- **Newark, NJ**: Garcia Brothers Heating & Air Conditioning (4.8, 79); Garcia Brothers Heating & Air Conditioning (4.8, 67); Garcia Brothers Heating & Air Conditioning (4.8, 59) [replaced: HVAC Zone Inc: fewer than 50 reviews]
+- **Toms River, NJ**: All Systems Heating and Air Conditioning (5.0, 185); Atlantic Air Systems (5.0, 243); Shore Comfort Services (5.0, 284)
+- **Cape Breton, NS**: Dave the Plumber Plumbing and Heating Ltd. (4.7, 152); Greenfoot Energy Solutions (5.0, 101); Happy Home Assistant (5.0, 148) [replaced: BEST Heat Pump Solutions: fewer than 50 reviews]
+- **Halifax, NS**: Atmosphere Climate Control Specialists Ltd. (4.8, 911); Joe's Plumbing, Heating, & Air Conditioning Ltd. (4.8, 331); Trevor Wheatley's plumbing & heating Ltd (4.9, 122) [replaced: Nova Heat Pumps & Air Conditioning - Halifax: fewer than 50 reviews, Nova Heat Pumps: fewer than 50 reviews]
+- **Albany, NY**: Benjamin Franklin Plumbing of Albany (4.9, 925); Crisafulli Bros. Plumbing & Heating Contractors, Inc. (4.8, 6850); E.W. Tompkins Plumbing Heating Cooling (4.9, 979) [replaced: Duckwork Heating & Cooling: fewer than 50 reviews]
+- **Babylon, NY**: ALL Seasons Air Conditioning (4.8, 341); Climate Masters Heating & Air Conditioning (4.8, 100); GallettAir Inc. Heating & Air Conditioning (4.9, 436)
+- **Brookhaven, NY**: Airborne Heating & Air Conditioning - HVAC Contractor (5.0, 528); Mustang Heating & Air (5.0, 99); Soundview Heating & Air Conditioning (4.9, 1228)
+- **Buffalo, NY**: JP Heating & Cooling, LLC. (5.0, 212); The Cool Factory Heating & Cooling (5.0, 108); Zenner & Ritter Home Services (4.9, 5927)
+- **Huntington, NY**: FIX-A-LEAK Plumbing & Heating Inc. (4.8, 832); Gerken Plumbing and Heating (5.0, 164); Imperial Plumbing & Heating (4.9, 96)
+- **Islip, NY**: Cool Power LLC (5.0, 704); Dashing Dan's Plumbing & Heating Inc. (4.9, 943); Wilson's Plumbing Heating HVAC & Electric (5.0, 289)
+- **Kingston, NY**: A-Team Comfort Systems (4.9, 196); D. Rohde Home Services (4.9, 212); HWS, Inc. - Mitsubishi Heat Pumps, HVAC, Electrical, Plumbing (5.0, 746)
+- **Mount Vernon, NY**: All State Air Control (4.9, 87); Innovative Air Solutions Inc. (4.9, 1110); Yost & Campbell (4.8, 3095) [replaced: Lee Mechanical: fewer than 50 reviews]
+- **New Rochelle, NY**: Air Docs, Inc. (4.9, 133); Comfort Experts Heating And Cooling (5.0, 204); MJ Plumbing Heating Cooling (4.9, 148)
+- **New York City, NY**: MR. AIR NYC (5.0, 304); The Heating Cooling Doctor (5.0, 172); You and Us Heating & Air Conditioning (5.0, 166)
+- **Newburgh, NY**: Parker Plumbing Heating Cooling (5.0, 89); Uppercut Plumbing (4.9, 156); Valenza Plumbing, Heating and Air Conditioning, Inc (4.9, 104)
+- **Poughkeepsie, NY**: D. Rohde Home Services (4.8, 964); Fox Air Corporation (4.9, 671); Lambert Plumbing & Heating (4.7, 427) [replaced: JPV heating and cooling LLC: fewer than 50 reviews]
+- **Rochester, NY**: Halco (5.0, 943); JJB Mechanical, LLC (5.0, 170); John Betlem Heating & Cooling (4.9, 3522)
+- **Syracuse, NY**: Hummingbird Heating, Cooling, Plumbing & Electric (4.9, 1328); Isaac Heating & Air Conditioning (4.8, 1618); Syracuse Energy Systems, Inc. (5.0, 409)
+- **Yonkers, NY**: Expert Plumbing of Yonkers (5.0, 57); Multiflow HVAC & Appliances LLC (5.0, 96); Proflow Plumbing and Heating Corp. (5.0, 86)
+- **Barrie, ON**: Affordable Comfort (4.9, 3118); Custom Comfort Home Services (4.9, 841); Georgian Home Comfort - Heating and Cooling (4.9, 319)
+- **Brampton, ON**: North Star HVAC (5.0, 414); Northwest Gas Ltd (5.0, 223); Patel Heating and Air Conditioning (5.0, 252)
+- **Burlington, ON**: AirTemp HVAC (5.0, 329); AirTemp HVAC Furnace and Air Conditioner of Burlington (5.0, 334); Creature Comforts HVAC (5.0, 1052)
+- **Cambridge, ON**: Jambreeze Heating And Cooling (5.0, 128); Kelvinstar Heating and Cooling (5.0, 214); Trident Heating & Air Conditioning Inc. (5.0, 118)
+- **Greater Sudbury, ON**: Borts HVAC (4.8, 291); Climate Control (4.9, 175); Reliance Heating, Air Conditioning & Plumbing (4.8, 5424)
+- **Guelph, ON**: Aire One Heating & Cooling Guelph (4.9, 1329); Cornerstone Trade Solutions Inc. (4.9, 661); Superior HVAC Service, Heating & Air Conditioning (5.0, 89)
+- **Hamilton, ON**: Dynamic Heating & Cooling (5.0, 825); MDM Mechanical (5.0, 143); MY HVAC Guy (5.0, 100)
+- **Kingston, ON**: Kyro Mechanical (5.0, 382); Tozer Heating & Air (5.0, 503); YGK Heating & Cooling Inc. (5.0, 175)
+- **Kitchener, ON**: Able Air Conditioning & Heating (5.0, 1653); Advance Heating & Cooling KW (5.0, 514); Local Heating And Cooling (5.0, 424)
+- **London, ON**: Hawana HVAC Solutions Ac & Furnace Repair London ON (5.0, 224); Maxcare Heating And Cooling (5.0, 268); Virtue Heating and Air Conditioning (5.0, 135)
+- **Markham, ON**: ICare Home Comfort (4.9, 907); Rosewood Heating and Cooling Ltd. (5.0, 141); Royal Air Solutions (5.0, 301)
+- **Mississauga, ON**: HVAC-Group (5.0, 279); MH Heating and Cooling Solutions (5.0, 216); Real Deal HVAC (5.0, 180)
+- **Niagara Falls, ON**: Monties Heating & Cooling (4.9, 74); Superior Heating Cooling of Niagara Inc. (5.0, 67); Tropical Heating & Cooling - Niagara Falls (4.9, 487)
+- **Oakville, ON**: A1 Air Conditioning & Heating (4.9, 1765); ACM Mechanical Inc (5.0, 232); Oakville Home Comfort (5.0, 99)
+- **Oshawa, ON**: Cassar Heating & Air Conditioning (5.0, 57); LFZ Heating & Cooling (4.9, 206); Sentinel Heating & Cooling (5.0, 111)
+- **Ottawa, ON**: Apple HVAC (5.0, 254); Capital City Heating and Cooling Inc. (5.0, 449); Oria Heating and Cooling (5.0, 576)
+- **Peterborough, ON**: Boyd Heating And Cooling (5.0, 56); Bryans Heating & Air Ltd. (4.9, 239); Tom's Heating and Cooling (4.9, 948)
+- **Richmond Hill, ON**: Bay Tech Heating and Cooling (5.0, 278); CDP Plumbing of Richmond Hill (5.0, 258); Reliance Heating, Air Conditioning & Plumbing (4.9, 12471)
+- **Sault Ste Marie, ON**: Big Al's Plumbing (5.0, 51); STELLAR (5.0, 131); Tombari Electric & HVAC (4.9, 143)
+- **Toronto, ON**: Green Heating and Air Inc. (5.0, 190); Hudson Condominium Solutions Inc (4.9, 1073); SunCool HVAC of Toronto - Midtown (5.0, 90)
+- **Vaughan, ON**: Air Point Heating & Cooling (5.0, 495); ALP Heating (5.0, 157); Smile HVAC (5.0, 1383)
+- **Whitby, ON**: Lazzaro Gas HVAC (5.0, 173); Propel Heating and Cooling (5.0, 246); Sharpe Advantage Heating And Air Conditioning (5.0, 114)
+- **Windsor, ON**: AD Trades Mechanical Inc( heating & Cooling) (5.0, 216); Bubby's Plumbing & Heating (5.0, 1488); Pro Star HVAC (5.0, 187)
+- **Allentown, PA**: Edwin Stipe HVAC & Plumbing (4.9, 923); Jack Lehr Heating Cooling & Electric (4.9, 1576); Schuler Service, Inc. (4.9, 3794)
+- **Erie, PA**: Keep Heating & Cooling (4.9, 946); Nerthling’s Heating & Air Conditioning (4.9, 1691); T D'Albora Heating and Cooling (5.0, 108)
+- **Philadelphia, PA**: Delta T Heating & Cooling LLC (5.0, 106); Downtown Mechanical LLC (5.0, 278); Peter Mechanical LLC (5.0, 274)
+- **Pittsburgh, PA**: MRT HVAC Contracting (5.0, 111); PGX Heating And Cooling (5.0, 227); White Heating (4.9, 1576)
+- **Burlington, VT**: Call The Whale (Plumbing Heating Air Electrical) (4.8, 627); Green Heat (5.0, 529); Lloyd Plumbing Heating Air Electrical (4.9, 323) [replaced: A Cooper Mechanical, Inc.: fewer than 50 reviews]
+- **Bellevue, WA**: Agni Heating & Cooling (5.0, 75); Lumank Inc (5.0, 52); Tempra HVAC (5.0, 80)
+- **Seattle, WA**: Eco Electric, Plumbing, Heating and Air (4.9, 2461); Energy Saver Solutions Inc - HVAC & Insulation W Seattle (5.0, 186); Product Air Heating, Cooling, and Electric Seattle (5.0, 99)
+- **Spokane, WA**: Comfort Heating, Cooling, Electrical & Plumbing (5.0, 240); Holliday Heating + Cooling + Electric (4.9, 4271); Trademark Heating, Cooling & Electrical (5.0, 519)
+- **Tacoma, WA**: Energy Saver Solutions Inc - HVAC & Insulation Tacoma (5.0, 192); Four Seasons Comfort INC (5.0, 175); Pacific Heating, Cooling, Plumbing & Electrical (4.9, 7195)
+- **Vancouver, WA**: Area Heating & Cooling, Inc. (4.9, 3210); Precision Heating & Cooling (5.0, 705); Smart Choice Heating & Cooling, Inc. (4.9, 1311)
+
+## Home Battery (41 cities)
+
+- **Calgary, AB**: Mohali Electricals (5.0, 285); Rocky Mountain Solar Co. (5.0, 110); SureTek Electric & Technologies Ltd. (5.0, 378)
+- **Edmonton, AB**: Boreal Energy Solutions (5.0, 55); LightCo Solar Systems (5.0, 107); Pro West Solar Systems (5.0, 228) [replaced: Collide Solar Edmonton: no working phone or website]
+- **Lethbridge, AB**: Energy Smart Canada Ltd. (5.0, 148); Firefly Solar (4.8, 504); Lumin Electric (4.9, 140)
+- **Red Deer, AB**: CBI Solar (5.0, 128); Spark Electrical Services LTD. (5.0, 116); The Gentlemen Pros Plumbing, Heating & Electrical (4.9, 1583)
+- **Burnaby, BC**: ERM Electric Ltd. (5.0, 133); Pacific Total Electric Ltd (4.9, 162); Ready Solar Inc (4.9, 154)
+- **Chilliwack, BC**: Huntley Electrical (5.0, 174); Taurus Electric - Chilliwack Electrician (5.0, 100); Universal Electrical Services (5.0, 540)
+- **Coquitlam, BC**: Fusion Point Electric Ltd. (5.0, 87); Meta Electric Service (5.0, 122); Sole Electric Ltd. (5.0, 90)
+- **Kamloops, BC**: Apex Electrical Contracting Inc. (5.0, 83); Beacon Electric (5.0, 56); Riverside Energy Systems (4.9, 150)
+- **Maple Ridge, BC**: Elpro Electric - Electrician, Electrical Service Upgrade, Complete Home Electrical Services (4.9, 70); Influx Electric (5.0, 267); Redox Electric | Professional Electrical Service (4.9, 128) [replaced: Higherwire Electric ltd.: fewer than 50 reviews]
+- **Nanaimo, BC**: CNA Electric Ltd (5.0, 198); Coastal Energy Ltd (5.0, 775); Island Electric Company (5.0, 101)
+- **Penticton, BC**: Albs Electric Ltd (5.0, 125); Goldco Electric (5.0, 71); Wine Country Electric Ltd. - Penticton (5.0, 50)
+- **Vancouver, BC**: MJR Electric BC (4.9, 136); TCA Electric (5.0, 227); TDR Electric Inc. (4.9, 322)
+- **Victoria, BC**: Absolutely Electrical (4.9, 832); Hakai Energy Solutions (5.0, 82); Mr. Electric of Victoria (4.9, 446)
+- **Bakersfield, CA**: Discount Solar Solutions (4.7, 79); Jeff Periera Home Energy (4.8, 65); Next Phase Electric (4.8, 126) [replaced: Green Energy Services: fewer than 50 reviews]
+- **Escondido, CA**: Baker Home Energy (4.8, 3101); Electrical Insight (4.9, 237); SunVantage Solar (5.0, 75) [replaced: Option One Solar: fewer than 50 reviews]
+- **Fresno, CA**: EnergyAid (4.8, 592); Stellar Solar, Inc. (5.0, 80); Supreme Solar & Electric Fresno (5.0, 169)
+- **Long Beach, CA**: Electrical Land (5.0, 83); Mario Castillo Electric (4.9, 543); Solar Source (5.0, 112)
+- **Los Angeles, CA**: Celestial Solar & Water Systems, Inc (4.9, 94); Energy Time Solar (4.9, 57); Powerfull Solar, Inc (5.0, 106) [replaced: Electrician Santa Monica: fewer than 50 reviews]
+- **Riverside, CA**: RIV Solar (4.9, 98); Solar Service Professionals (4.8, 100); Trout Electric (4.9, 487)
+- **Roseville, CA**: California Renewable Energy (4.9, 102); Capital City Solar (4.9, 230); Sunrise Energy Solutions (5.0, 116)
+- **Sacramento, CA**: American Home Energy Savers (4.8, 546); EnergyAid (4.8, 771); Five Star Solar (4.8, 365)
+- **San Diego, CA**: Creative Energy Solutions (4.9, 170); Semper Solaris (4.8, 1575); Soltech Electric (5.0, 136) [replaced: Incentive Solar: fewer than 50 reviews]
+- **San Francisco, CA**: All Bay Solar Construction (4.9, 85); Art Electrical Services And More (5.0, 369); Max Electric (4.9, 645)
+- **Santa Monica, CA**: Electricians Service Team (5.0, 72); Rush Electrical Service (5.0, 68); Zoom Electricians (5.0, 91)
+- **Colorado Springs, CO**: National Solar Solutions (4.9, 98); Solar Guard (5.0, 70); The Electric Way (5.0, 880)
+- **Denver, CO**: ARE Solar (5.0, 153); Best Roof and Solar (5.0, 174); Solar RNR (5.0, 305)
+- **Fort Collins, CO**: Luminous Electric, Heating, & Cooling (4.9, 213); Sandbox Solar (4.9, 279); Titus Electrical Services (4.8, 296) [replaced: Collins Control & Electrical Inc.: fewer than 50 reviews]
+- **Chicago, IL**: Ailey Solar (4.8, 63); Midwest Electric, LLC (4.8, 83); Priority Solar Installation (4.9, 61) [replaced: Solarwerks: fewer than 50 reviews]
+- **Lansing, MI**: NovaTerra Energy (5.0, 51); Wire Works (5.0, 327); Wire Works Inc (4.9, 133)
+- **Duluth, MN**: Lotus Electric (4.9, 184); Midwest Electric and Generator (4.9, 115); Wescom, Inc (4.9, 81)
+- **Yonkers, NY**: DiMella Electric (5.0, 112); J & S Electrical Contractors NY (4.8, 80); Rella Electric (4.9, 344) [replaced: Freedom Solar Installation: fewer than 50 reviews]
+- **Barrie, ON**: Electrical Elite (4.9, 220); HGC Electric (5.0, 52); The Shock Doctors - Barrie Electricians (4.9, 132)
+- **Cambridge, ON**: Ferguson Electrical Solutions (4.9, 339); Mod Electrical Inc. (5.0, 104); Resolve Home Energy Ltd (5.0, 117)
+- **Kingston, ON**: Knapp's Electric (4.7, 50); SolarBuzz Jamaica (4.9, 70); Wieser Electric (4.9, 181) [replaced: Kode Electrical Services Ltd.: fewer than 50 reviews]
+- **Ottawa, ON**: Symmetry Electric (5.0, 222); True Beacon Solar (5.0, 169); VoltaPro Electric (5.0, 90)
+- **Peterborough, ON**: Cardinal Plumbing Electric & Septic (4.9, 1204); Grounded Electrical Co. (4.9, 54); Lancer Electric (4.6, 107) [replaced: Electricians Peterborough: fewer than 50 reviews]
+- **Richmond Hill, ON**: ElectricalService.ca (5.0, 55); KIYAN ELECTRIC INC (4.9, 177); PlugIn Electric Ltd (4.9, 72) [replaced: Near me electrician: fewer than 50 reviews]
+- **Whitby, ON**: Beetham Electric Inc (4.8, 60); North Electrik Inc | 24/7 Whitby Electrician (4.9, 337); Wilson Electric Installations Inc (5.0, 122) [replaced: GT electrical Inc: fewer than 50 reviews]
+- **Seattle, WA**: Evergreen Home Heating and Energy (4.8, 1007); In Charge Home Electric (5.0, 98); Puget Sound Solar (4.9, 95) [replaced: Sparkson Electrical: fewer than 50 reviews]
+- **Tacoma, WA**: Dependable Electric LLC (4.8, 54); Energy Saver Solutions Inc - HVAC & Insulation Tacoma (5.0, 192); Mr Electric of Tacoma (4.8, 58) [replaced: Sun's Eye Solar: fewer than 50 reviews, Mount Solar & Electric: fewer than 50 reviews]
+- **Vancouver, WA**: AGE Electric Inc (5.0, 90); Couve Electric LLC (5.0, 167); Wire Nutz Electric (5.0, 71)
+
+## Solar (27 cities)
+
+- **Calgary, AB**: Evalence Renewables (5.0, 96); LUMI Renewables - Alberta (5.0, 103); Rocky Mountain Solar Co. (5.0, 110)
+- **Edmonton, AB**: LightCo Solar Systems (5.0, 107); Pro West Solar Systems (5.0, 228); VA Electric Contracting & Maintenance (5.0, 105)
+- **Burnaby, BC**: ERM Electric Ltd. (5.0, 133); Ready Solar Inc (4.9, 154); Trigger Electric Ltd. (5.0, 96)
+- **Coquitlam, BC**: Fusion Point Electric Ltd. (5.0, 87); Meta Electric Service (5.0, 122); Sole Electric Ltd. (5.0, 90)
+- **Kelowna, BC**: New-Era Electric (5.0, 86); SkyFire Energy Inc (5.0, 83); Solar Centre (5.0, 54)
+- **Nanaimo, BC**: CNA Electric Ltd (5.0, 198); Coastal Energy Ltd (5.0, 775); Island Electric Company (5.0, 101)
+- **Penticton, BC**: Albs Electric Ltd (5.0, 125); Goldco Electric (5.0, 71); Next Phase Electric Ltd. (5.0, 50)
+- **Vancouver, BC**: Davis Electrical (5.0, 216); JZ Electric Ltd. (5.0, 151); TDR Electric Inc. (4.9, 322)
+- **Victoria, BC**: Grifflyn Electric Inc (5.0, 164); Hakai Energy Solutions (5.0, 82); Luminous Electrical (5.0, 82)
+- **Bakersfield, CA**: Discount Solar Solutions (4.7, 79); Fuzion Energy (4.8, 458); Jeff Periera Home Energy (4.8, 65) [replaced: Green Energy Services: fewer than 50 reviews]
+- **Escondido, CA**: Electrical Insight (4.9, 237); SunVantage Solar (5.0, 75); Viking Heating & Air - AC Repair, Service & Installation of San Diego (5.0, 125)
+- **Fresno, CA**: EnergyAid (4.8, 592); Stellar Solar, Inc. (5.0, 80); Supreme Solar & Electric Fresno (5.0, 169)
+- **Los Angeles, CA**: Celestial Solar & Water Systems, Inc (4.9, 94); Energy Time Solar (4.9, 57); Powerfull Solar, Inc (5.0, 106)
+- **Riverside, CA**: RIV Solar (4.9, 98); Semper Solaris (4.6, 370); Solar Service Professionals (4.8, 100) [replaced: Solar Pool Services, Inc.: fewer than 50 reviews]
+- **Roseville, CA**: Capital City Solar (4.9, 230); Sunrise Energy Solutions (5.0, 116); T3 Energy Inc. (5.0, 175)
+- **Sacramento, CA**: American Home Energy Savers (4.8, 546); EnergyAid (4.8, 771); Five Star Solar (4.8, 365)
+- **San Diego, CA**: Creative Energy Solutions (4.9, 170); EnergyAid (4.7, 501); Semper Solaris (4.8, 1575) [replaced: Incentive Solar: fewer than 50 reviews, SolarQuest - CSLB #992252: fewer than 50 reviews]
+- **San Francisco, CA**: All Bay Solar Construction (4.9, 85); Max Electric (4.9, 645); SolarUnion (4.6, 142) [replaced: Bundle, A Solar Company: fewer than 50 reviews]
+- **Colorado Springs, CO**: National Solar Solutions (4.9, 98); Solar Guard (5.0, 70); Solarise Solar (4.7, 473) [replaced: Solar Design of Colorado: fewer than 50 reviews]
+- **Denver, CO**: ARE Solar (5.0, 153); Best Roof and Solar (5.0, 174); Solar RNR (5.0, 305)
+- **Chicago, IL**: Ailey Solar (4.8, 63); Priority Solar Installation (4.9, 61); SmartEnergy Illinois (4.8, 3275) [replaced: Solarwerks: fewer than 50 reviews]
+- **Lansing, MI**: Vredevoogd Heating & Cooling (4.9, 2586); Wire Works (5.0, 327); Wire Works Inc (4.9, 133)
+- **Barrie, ON**: Electrical Elite (4.9, 220); Loudon Electric (5.0, 118); Solar Power Store Canada (4.5, 330) [replaced: Bros Home Services: fewer than 50 reviews]
+- **Markham, ON**: Constant Home Comfort (4.8, 605); Haneco Energy (4.8, 82); Imperial Energy (4.8, 128)
+- **Mississauga, ON**: AMM Electric Inc. (5.0, 71); Blue sky solar inc (5.0, 110); Green Solar World Inc (5.0, 241)
+- **Ottawa, ON**: LB Electric - Ottawa Electrician (4.9, 475); True Beacon Solar (5.0, 169); VoltaPro Electric (5.0, 90)
+- **Vancouver, WA**: AGE Electric Inc (5.0, 90); Unity Electrical Service (4.9, 64); Wire Nutz Electric (5.0, 71)
+
+## No award
+
+- Prince George, BC battery: only 1 eligible companies
+- Windsor, ON battery: only 2 eligible companies
+- Thunder Bay, ON heat-pump: only 2 eligible companies
+- Richmond Hill, ON solar: only 0 eligible companies

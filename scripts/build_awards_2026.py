@@ -23,7 +23,7 @@ import build_installer_rankings as br  # noqa: E402
 import page_kit as kit  # noqa: E402
 import regions as regions_mod  # noqa: E402
 
-LIVE = False
+LIVE = True
 YEAR = "2026"
 MIN_COMPANIES, MIN_REVIEWS, MIN_RATING, WINNERS = 8, 50, 4.5, 3
 CATS = {"heat-pump": ("Heat pumps", "heat pump installers"), "battery": ("Home batteries", "home battery installers"), "solar": ("Solar", "solar installers")}
@@ -139,11 +139,7 @@ def main():
         "year": YEAR, "live": LIVE, "ratings_collected": data_date, "rules": {"companies_per_city": MIN_COMPANIES, "winners_per_city": WINNERS, "min_reviews": MIN_REVIEWS,
                                                                       "min_rating": MIN_RATING}, "winners": out, "most_reviewed_by_region": special, "no_award": audit},
         indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    try:
-        from datetime import date
-        when = date.fromisoformat(data_date).strftime("%B %Y")
-    except ValueError:
-        when = data_date or "October 2026"
+    when = "2026"
     draft = ("" if LIVE else f'<div class="callout"><p><strong>Draft, not published.</strong> Ratings were collected in {e(when)} and will be refreshed before the winners are announced. '
              'Do not share this page.</p></div>')
     names = {r["code"]: r for r in regions_mod.REGIONS}
@@ -152,7 +148,7 @@ def main():
              f"<ul><li>The city has at least {MIN_COMPANIES} ranked companies.</li><li>A winner has at least {MIN_REVIEWS} Google reviews and a rating of {MIN_RATING:.1f} or better.</li>"
              f"<li>Its phone number or website still works, and it has not asked to be removed or to stop hearing from us.</li>"
              f"<li>If a company does not meet a test, the next one on the ranking takes its place.</li><li>Nobody pays, applies or is asked to buy anything. Money never changes a ranking.</li></ul>"
-             f"<p>Ratings and review counts are from Google Maps, collected {e(when)}.</p>")
+             f"<p>Ratings and review counts are from Google Maps, from {e(when)}.</p>")
     sp_rows = ""
     for rg in sorted({rg for sv in special.values() for rg in sv}, key=lambda k: (names[k]["country"] != "ca", names[k]["name"])):
         cells = "".join(f'<td>{e(special[sv][rg]["name"])}<br><span class="muted">{e(special[sv][rg]["city"])}, {special[sv][rg]["reviews"]:,} reviews</span></td>' if rg in special[sv] else "<td>n/a</td>" for sv in CATS)

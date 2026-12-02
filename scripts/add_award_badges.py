@@ -31,6 +31,13 @@ def block(items, year, prof):
     snippet = (f'<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600">Add this badge to your website</summary>'
                f'<p style="margin:6px 0">Paste this where you want the badge. It links visitors to this page.</p>'
                f'<textarea readonly rows="4" style="width:100%;font:12px monospace" onclick="this.select()">{esc}</textarea></details>')
+    first_sv = items[0]["sv"]
+    cap = (f'We just won a {year} HomePowerRebate Award as one of the Top 3 {LABEL[first_sv].title()} Installers in {items[0]["city"]}! '
+           f'Thank you to every customer who took the time to leave us a {items[0]["rating"]:.1f}-star review. https://homepowerrebate.com{prof}').replace("&", "&amp;").replace('"', "&quot;")
+    png = "".join(f'<a href="/assets/awards/share-{i["sv"]}-{year}.png" download style="margin-right:12px">Download the {LABEL[i["sv"]]} badge (PNG)</a>' for i in items)
+    snippet += (f'<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600">Share it on social media</summary>'
+                f'<p style="margin:6px 0">Save the badge image, then post it with this caption on Facebook, Instagram, LinkedIn or your Google Business Profile. The same image works in an email signature or on a quote.</p>'
+                f'<p style="margin:6px 0">{png}</p><textarea readonly rows="4" style="width:100%;font:13px sans-serif" onclick="this.select()">{cap}</textarea></details>')
     return (f'{S}<section aria-label="Award winner {year}" style="display:flex;gap:16px;align-items:center;margin:18px 0;padding:16px 18px;background:#f5efe5;'
             f'border:1px solid #d9d0c1;border-radius:14px;flex-wrap:wrap"><div style="display:flex;gap:8px">{badges}</div>'
             f'<div style="flex:1;min-width:220px"><b style="font-family:Fraunces,Georgia,serif;font-size:20px">{year} Award Winner</b>{lines}{snippet}</div></section>{E_}\n')
@@ -62,7 +69,7 @@ def main():
         for c in cities:
             for w in c["winners"]:
                 if w["profile"] and a.only in w["profile"]:
-                    by[w["profile"]].append({"sv": sv, "city": c["city"], "slug": c["slug"], "companies": c["companies"]})
+                    by[w["profile"]].append({"sv": sv, "city": c["city"], "slug": c["slug"], "companies": c["companies"], "rating": w["rating"]})
     done = missing = 0
     for prof, items in by.items():
         f = ROOT / prof.strip("/") / "index.html"

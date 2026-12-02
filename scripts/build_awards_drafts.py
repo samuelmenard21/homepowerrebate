@@ -52,6 +52,8 @@ out = [f"# Awards 2026: winner notice drafts (NOT SENT). Send Friday, December 4
 for (region, name), x in sorted(comp.items(), key=lambda i: (i[0][0], i[0][1].lower())):
     if "@" not in x["email"]:
         no_email.append([name, region, "; ".join(f"{SING[a['sv']]} {a['city']}" for a in x["awards"]), x["website"]]); continue
+    if not x["profile"]:
+        no_email.append([name, region, "NO PROFILE PAGE YET; " + "; ".join(f"{SING[a['sv']]} {a['city']}" for a in x["awards"]), x["website"]]); continue
     n_email += 1
     a = max(x["awards"], key=lambda a: a["reviews"])
     obs = f"{a['reviews']:,} Google reviews at {a['rating']:.1f} stars"
@@ -61,12 +63,32 @@ for (region, name), x in sorted(comp.items(), key=lambda i: (i[0][0], i[0][1].lo
     where = a["city"] if len({v["city"] for v in x["awards"]}) == 1 else f"{a['city']} and {len({v['city'] for v in x['awards']}) - 1} more"
     tag = " [ALREADY CONTACTED BY OUTREACH]" if x["email"].lower() in sent else ""
     already += bool(tag)
-    out.append(f"---\nTo: {x['email']}{tag}\nSubject: Congratulations, {name}: you're a 2026 Best Installer in {a['city']}\n\n"
-               f"Hi {name} team,\n\nGood news, and we mean it: the people of {a['city']} have spoken and you're on the podium.\n\n"
-               f"We ranked every {a['city']} {cats[0]} company by Google rating and number of reviews, and {name} landed in the top 3 with {obs}. That's a 2026 Best Installer award for {', '.join(cats)} ({where}). No fee, no application, nobody pays: your customers did this.\n\n"
-               f"The list went live on {LAUNCH}: https://homepowerrebate.com/installers/awards/2026/\nYour own page, with your badge: https://homepowerrebate.com{x['profile']}\n\n"
-               f"If you'd like to wear it, there's a copy-and-paste badge snippet on your page, under \"Add this badge to your website\". It links straight back to your page on our site, so customers who click it see your reviews and rating. Once it's up, reply and tell us where so we can say thanks.\n\n"
-               f"If anything on your listing looks off, tell us and we fix it. If you'd rather not be listed, say so and you're off the same day.\n\nCongratulations, and thank you for the great work,\nSam Menard, HomePowerRebate\n")
+    prof = "https://homepowerrebate.com" + x["profile"]
+    med_txt = f"The typical {a['city']} company has around {int(a['median'])} reviews. " if a["median"] else ""
+    svs = sorted({v["sv"] for v in x["awards"]})
+    first = svs[0]
+    title = ", ".join(f"Top 3 {SING[v].title()} Installers in {c}" for v, c in sorted({(v["sv"], v["city"]) for v in x["awards"]})[:2])
+    more = len({(v["sv"], v["city"]) for v in x["awards"]}) - 2
+    if more > 0:
+        title += f" (and {more} more)"
+    snippet = (f'<a href="{prof}" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-{first}-2026.svg" width="140" '
+               f'alt="HomePowerRebate 2026 Award Winner: {SING[first]} installers in {a["city"]}"></a>')
+    pngs = "\n".join(f"   {SING[v].title()} badge (PNG): https://homepowerrebate.com/assets/awards/share-{v}-2026.png" for v in svs)
+    caption = (f"We just won a 2026 HomePowerRebate Award as one of the Top 3 {SING[first].title()} Installers in {a['city']}! "
+               f"Thank you to every customer who took the time to leave us a {a['rating']:.1f}-star review. {prof}")
+    out.append(f"---\nTo: {x['email']}{tag}\nSubject: Congrats! {name} won a 2026 HomePowerRebate Award 🏆\n\n"
+               f"Hi {name} team,\n\n"
+               f"Great news: you just won a 2026 HomePowerRebate Award as one of the {title}.\n\n"
+               f"To pick the winners, we looked at Google ratings and review volume for every local installer. {med_txt}"
+               f"You have {a['reviews']:,} at {a['rating']:.1f} stars, which easily put you in the top three. Nobody pays or applies for this: your customers did it.\n\n"
+               f"Your official winner page is live right now:\n{prof}\n\n"
+               f"Want to show it off? Three quick ways, whichever you like:\n\n"
+               f"1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:\n\n{snippet}\n\n"
+               f"2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.\n{pngs}\n   Caption: {caption}\n\n"
+               f"3) In your email signature or on a truck, quote or invoice: the same badge image works anywhere.\n\n"
+               f"If you do add it, reply and tell me where, so I can say thanks.\n\n"
+               f"Take a quick look at your listing when you have a second. If anything needs a tweak, tell me and I'll fix it right away. If you'd rather not be listed, say the word and I'll remove you the same day.\n\n"
+               f"Congrats again to the whole crew,\nSam Menard\nPresident, HomePowerRebate\n")
 (ROOT / "data/awards/notices/2026-notices.md").write_text("\n".join(out))
 with (ROOT / "data/awards/notices/2026-no-email.csv").open("w", newline="") as f:
     w = csv.writer(f); w.writerow(["company", "region", "awards", "website"]); w.writerows(no_email)

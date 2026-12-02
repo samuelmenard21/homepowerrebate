@@ -64,7 +64,7 @@ for (region, name), x in sorted(comp.items(), key=lambda i: (i[0][0], i[0][1].lo
     out.append(f"---\nTo: {x['email']}{tag}\nSubject: Congratulations, {name}: you're a 2026 Best Installer in {a['city']}\n\n"
                f"Hi {name} team,\n\nGood news, and we mean it: the people of {a['city']} have spoken and you're on the podium.\n\n"
                f"We ranked every {a['city']} {cats[0]} company by Google rating and number of reviews, and {name} landed in the top 3 with {obs}. That's a 2026 Best Installer award for {', '.join(cats)} ({where}). No fee, no application, nobody pays: your customers did this.\n\n"
-               f"The list went live on {LAUNCH}: https://homepowerrebate.com/installers/awards/2026/\nYour own page, with your badge: {x['profile'] or 'n/a'}\n\n"
+               f"The list went live on {LAUNCH}: https://homepowerrebate.com/installers/awards/2026/\nYour own page, with your badge: https://homepowerrebate.com{x['profile']}\n\n"
                f"If you'd like to wear it, there's a copy-and-paste badge snippet on your page, under \"Add this badge to your website\". It links straight back to your page on our site, so customers who click it see your reviews and rating. Once it's up, reply and tell us where so we can say thanks.\n\n"
                f"If anything on your listing looks off, tell us and we fix it. If you'd rather not be listed, say so and you're off the same day.\n\nCongratulations, and thank you for the great work,\nSam Menard, HomePowerRebate\n")
 (ROOT / "data/awards/notices/2026-notices.md").write_text("\n".join(out))

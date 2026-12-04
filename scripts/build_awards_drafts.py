@@ -71,8 +71,6 @@ for (region, name), x in sorted(comp.items(), key=lambda i: (i[0][0], i[0][1].lo
     more = len({(v["sv"], v["city"]) for v in x["awards"]}) - 2
     if more > 0:
         title += f" (and {more} more)"
-    snippet = (f'<a href="{prof}" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-{first}-2026.svg" width="140" '
-               f'alt="HomePowerRebate 2026 Award Winner: {SING[first]} installers in {a["city"]}"></a>')
     pngs = "\n".join(f"   {SING[v].title()} badge (PNG): https://homepowerrebate.com/assets/awards/share-{v}-2026.png" for v in svs)
     caption = (f"We just won a 2026 HomePowerRebate Award as one of the Top 3 {SING[first].title()} Installers in {a['city']}! "
                f"Thank you to every customer who took the time to leave us a {a['rating']:.1f}-star review. {prof}")
@@ -83,7 +81,7 @@ for (region, name), x in sorted(comp.items(), key=lambda i: (i[0][0], i[0][1].lo
                f"You have {a['reviews']:,} at {a['rating']:.1f} stars, which easily put you in the top three. Nobody pays or applies for this: your customers did it.\n\n"
                f"Your official winner page is live right now:\n{prof}\n\n"
                f"Want to show it off? Three quick ways, whichever you like:\n\n"
-               f"1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:\n\n{snippet}\n\n"
+               f"1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.\n\n"
                f"2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.\n{pngs}\n   Caption: {caption}\n\n"
                f"3) In your email signature or on a truck, quote or invoice: the same badge image works anywhere.\n\n"
                f"If you do add it, reply and tell me where, so I can say thanks.\n\n"

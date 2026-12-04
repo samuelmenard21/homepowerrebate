@@ -15,9 +15,7 @@ https://homepowerrebate.com/installers/profiles/ab/st-albert/a1-heating-one-hour
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/st-albert/a1-heating-one-hour-plumbing/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in St. Albert"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -48,9 +46,7 @@ https://homepowerrebate.com/installers/profiles/ab/lethbridge/airtech-heating-ai
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/lethbridge/airtech-heating-air-conditioning-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Lethbridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -81,9 +77,7 @@ https://homepowerrebate.com/installers/profiles/ab/calgary/aj-furnace-and-air-co
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/calgary/aj-furnace-and-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Calgary"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -114,9 +108,7 @@ https://homepowerrebate.com/installers/profiles/ab/edmonton/boreal-energy-soluti
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/edmonton/boreal-energy-solutions/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Edmonton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -147,9 +139,7 @@ https://homepowerrebate.com/installers/profiles/ab/lethbridge/bridge-air-systems
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/lethbridge/bridge-air-systems-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Lethbridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -180,9 +170,7 @@ https://homepowerrebate.com/installers/profiles/ab/calgary/calgary-air-heating-a
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/calgary/calgary-air-heating-and-cooling-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Calgary"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -213,9 +201,7 @@ https://homepowerrebate.com/installers/profiles/ab/red-deer/cbi-solar/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/red-deer/cbi-solar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Red Deer"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -246,9 +232,7 @@ https://homepowerrebate.com/installers/profiles/ab/lethbridge/energy-smart-canad
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/lethbridge/energy-smart-canada-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Lethbridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -279,9 +263,7 @@ https://homepowerrebate.com/installers/profiles/ab/calgary/evalence-renewables/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/calgary/evalence-renewables/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Calgary"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -312,9 +294,7 @@ https://homepowerrebate.com/installers/profiles/ab/fort-mcmurray/expert-plumbing
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/fort-mcmurray/expert-plumbing-fort-mcmurray/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Fort McMurray"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -345,9 +325,7 @@ https://homepowerrebate.com/installers/profiles/ab/lethbridge/firefly-solar/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/lethbridge/firefly-solar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Lethbridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -378,9 +356,7 @@ https://homepowerrebate.com/installers/profiles/ab/fort-mcmurray/fort-mac-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/fort-mcmurray/fort-mac-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Fort McMurray"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -411,9 +387,7 @@ https://homepowerrebate.com/installers/profiles/ab/edmonton/hermes-plumbing-heat
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/edmonton/hermes-plumbing-heating-service-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Edmonton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -444,9 +418,7 @@ https://homepowerrebate.com/installers/profiles/ab/edmonton/k-r-plumbing-and-hea
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/edmonton/k-r-plumbing-and-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Edmonton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -477,9 +449,7 @@ https://homepowerrebate.com/installers/profiles/ab/edmonton/lightco-solar-system
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/edmonton/lightco-solar-systems/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Edmonton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -511,9 +481,7 @@ https://homepowerrebate.com/installers/profiles/ab/lethbridge/lumin-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/lethbridge/lumin-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Lethbridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -544,9 +512,7 @@ https://homepowerrebate.com/installers/profiles/ab/red-deer/spark-electrical-ser
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/red-deer/spark-electrical-services-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Red Deer"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -577,9 +543,7 @@ https://homepowerrebate.com/installers/profiles/ab/calgary/suretek-electric-tech
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/calgary/suretek-electric-technologies-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Calgary"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -610,9 +574,7 @@ https://homepowerrebate.com/installers/profiles/ab/st-albert/true-north-heating-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/st-albert/true-north-heating-and-cooling-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in St. Albert"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -643,9 +605,7 @@ https://homepowerrebate.com/installers/profiles/ab/edmonton/trust-home-comfort/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/edmonton/trust-home-comfort/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Edmonton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -676,9 +636,7 @@ https://homepowerrebate.com/installers/profiles/ab/red-deer/ty-the-tank-guy-serv
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/red-deer/ty-the-tank-guy-services/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Red Deer"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -709,9 +667,7 @@ https://homepowerrebate.com/installers/profiles/ab/edmonton/va-electric-contract
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ab/edmonton/va-electric-contracting-maintenance/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Edmonton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -742,9 +698,7 @@ https://homepowerrebate.com/installers/profiles/bc/victoria/absolutely-electrica
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/victoria/absolutely-electrical/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Victoria"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -775,9 +729,7 @@ https://homepowerrebate.com/installers/profiles/kelowna/airtika-heating-and-cool
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/kelowna/airtika-heating-and-cooling-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Kelowna"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -808,9 +760,7 @@ https://homepowerrebate.com/installers/profiles/abbotsford/airvantage-heating-co
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/abbotsford/airvantage-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Abbotsford"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -841,9 +791,7 @@ https://homepowerrebate.com/installers/profiles/bc/kamloops/apex-electrical-cont
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/kamloops/apex-electrical-contracting-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Kamloops"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -874,9 +822,7 @@ https://homepowerrebate.com/installers/profiles/surrey/bakerview-heating-and-coo
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/surrey/bakerview-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Surrey"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -907,9 +853,7 @@ https://homepowerrebate.com/installers/profiles/bc/kamloops/beacon-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/kamloops/beacon-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Kamloops"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -940,9 +884,7 @@ https://homepowerrebate.com/installers/profiles/prince-george/canuck-mechanical-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/prince-george/canuck-mechanical-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Prince George"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -973,9 +915,7 @@ https://homepowerrebate.com/installers/profiles/langley/cloudy-town-heating-cool
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/langley/cloudy-town-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Langley"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1006,9 +946,7 @@ https://homepowerrebate.com/installers/profiles/vancouver/davis-electrical/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/vancouver/davis-electrical/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -1039,9 +977,7 @@ https://homepowerrebate.com/installers/profiles/maple-ridge/eatons-furnace-heati
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/maple-ridge/eatons-furnace-heating-air-conditioning-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Maple Ridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1072,9 +1008,7 @@ https://homepowerrebate.com/installers/profiles/bc/maple-ridge/elpro-electric-el
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/maple-ridge/elpro-electric-electrician-electrical-service-upgrade-complete-home-electrical-services/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Maple Ridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -1105,9 +1039,7 @@ https://homepowerrebate.com/installers/profiles/burnaby/erm-electric-ltd/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/burnaby/erm-electric-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Burnaby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -1139,9 +1071,7 @@ https://homepowerrebate.com/installers/profiles/richmond/errington-mechanical-pl
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/richmond/errington-mechanical-plumbing-hvac-richmond/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Richmond"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1172,9 +1102,7 @@ https://homepowerrebate.com/installers/profiles/penticton/fehlings-sheet-metal-h
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/penticton/fehlings-sheet-metal-heating-air-conditioning-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Penticton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1205,9 +1133,7 @@ https://homepowerrebate.com/installers/profiles/langley/freestyle-plumbing-and-h
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/langley/freestyle-plumbing-and-heating-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Langley"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1238,9 +1164,7 @@ https://homepowerrebate.com/installers/profiles/penticton/goldco-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/penticton/goldco-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Penticton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -1272,9 +1196,7 @@ https://homepowerrebate.com/installers/profiles/victoria/grifflyn-electric-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/victoria/grifflyn-electric-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Victoria"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -1305,9 +1227,7 @@ https://homepowerrebate.com/installers/profiles/victoria/hakai-energy-solutions/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/victoria/hakai-energy-solutions/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Victoria"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -1339,9 +1259,7 @@ https://homepowerrebate.com/installers/profiles/bc/chilliwack/high-standard-heat
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/chilliwack/high-standard-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Chilliwack"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1372,9 +1290,7 @@ https://homepowerrebate.com/installers/profiles/bc/coquitlam/hippo-plumbing-and-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/coquitlam/hippo-plumbing-and-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Coquitlam"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1405,9 +1321,7 @@ https://homepowerrebate.com/installers/profiles/bc/chilliwack/huntley-electrical
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/chilliwack/huntley-electrical/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Chilliwack"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -1438,9 +1352,7 @@ https://homepowerrebate.com/installers/profiles/richmond/impetus-plumbing-and-he
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/richmond/impetus-plumbing-and-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Richmond"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1471,9 +1383,7 @@ https://homepowerrebate.com/installers/profiles/maple-ridge/influx-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/maple-ridge/influx-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Maple Ridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -1504,9 +1414,7 @@ https://homepowerrebate.com/installers/profiles/nanaimo/island-electric-company/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/nanaimo/island-electric-company/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Nanaimo"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -1538,9 +1446,7 @@ https://homepowerrebate.com/installers/profiles/bc/surrey/john-sadler-plumbing-h
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/surrey/john-sadler-plumbing-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Surrey"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1571,9 +1477,7 @@ https://homepowerrebate.com/installers/profiles/vancouver/jz-electric-ltd/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/vancouver/jz-electric-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -1604,9 +1508,7 @@ https://homepowerrebate.com/installers/profiles/bc/abbotsford/laxton-plumbing-an
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/abbotsford/laxton-plumbing-and-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Abbotsford"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1637,9 +1539,7 @@ https://homepowerrebate.com/installers/profiles/victoria/luminous-electrical/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/victoria/luminous-electrical/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Victoria"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -1670,9 +1570,7 @@ https://homepowerrebate.com/installers/profiles/squamish/matt-fanson-plumbing/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/squamish/matt-fanson-plumbing/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Squamish"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1703,9 +1601,7 @@ https://homepowerrebate.com/installers/profiles/bc/coquitlam/meta-electric-servi
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/coquitlam/meta-electric-service/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Coquitlam"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -1737,9 +1633,7 @@ https://homepowerrebate.com/installers/profiles/bc/vancouver/mjr-electric-bc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/vancouver/mjr-electric-bc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -1770,9 +1664,7 @@ https://homepowerrebate.com/installers/profiles/burnaby/nation-furnace-heating-a
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/burnaby/nation-furnace-heating-air-conditioning-hvac-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Burnaby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1803,9 +1695,7 @@ https://homepowerrebate.com/installers/profiles/kelowna/new-era-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/kelowna/new-era-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Kelowna"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -1836,9 +1726,7 @@ https://homepowerrebate.com/installers/profiles/bc/squamish/newell-heating-and-s
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/squamish/newell-heating-and-sheet-metal-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Squamish"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1869,9 +1757,7 @@ https://homepowerrebate.com/installers/profiles/penticton/next-phase-electric-lt
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/penticton/next-phase-electric-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Penticton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -1902,9 +1788,7 @@ https://homepowerrebate.com/installers/profiles/bc/nanaimo/norms-plumbing-heatin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/nanaimo/norms-plumbing-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Nanaimo"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1935,9 +1819,7 @@ https://homepowerrebate.com/installers/profiles/vancouver/pacific-blue-mechanica
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/vancouver/pacific-blue-mechanical-plumbing/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -1968,9 +1850,7 @@ https://homepowerrebate.com/installers/profiles/bc/burnaby/pacific-total-electri
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/burnaby/pacific-total-electric-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Burnaby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -2001,9 +1881,7 @@ https://homepowerrebate.com/installers/profiles/coquitlam/perfect-choice-heating
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/coquitlam/perfect-choice-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Coquitlam"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2034,9 +1912,7 @@ https://homepowerrebate.com/installers/profiles/richmond/prime-plumbers-of-richm
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/richmond/prime-plumbers-of-richmond/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Richmond"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2067,9 +1943,7 @@ https://homepowerrebate.com/installers/profiles/bc/burnaby/ready-solar-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/burnaby/ready-solar-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Burnaby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -2101,9 +1975,7 @@ https://homepowerrebate.com/installers/profiles/kamloops/riverside-energy-system
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/kamloops/riverside-energy-systems/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Kamloops"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -2134,9 +2006,7 @@ https://homepowerrebate.com/installers/profiles/penticton/rpr-heating-and-air-co
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/penticton/rpr-heating-and-air-conditioning-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Penticton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2167,9 +2037,7 @@ https://homepowerrebate.com/installers/profiles/bc/victoria/sasquatch-heat-pumps
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/victoria/sasquatch-heat-pumps/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Victoria"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2200,9 +2068,7 @@ https://homepowerrebate.com/installers/profiles/kelowna/skyfire-energy-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/kelowna/skyfire-energy-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Kelowna"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -2233,9 +2099,7 @@ https://homepowerrebate.com/installers/profiles/kelowna/solar-centre/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/kelowna/solar-centre/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Kelowna"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -2266,9 +2130,7 @@ https://homepowerrebate.com/installers/profiles/bc/coquitlam/sole-electric-ltd/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/coquitlam/sole-electric-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Coquitlam"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -2300,9 +2162,7 @@ https://homepowerrebate.com/installers/profiles/nanaimo/sparrow-mechanical-servi
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/nanaimo/sparrow-mechanical-services-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Nanaimo"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2333,9 +2193,7 @@ https://homepowerrebate.com/installers/profiles/prince-george/star-tek-mechanica
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/prince-george/star-tek-mechanical-ltd-plumbing-heating-gasfitting/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Prince George"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2366,9 +2224,7 @@ https://homepowerrebate.com/installers/profiles/coquitlam/tak-heating-cooling-lt
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/coquitlam/tak-heating-cooling-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Coquitlam"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2399,9 +2255,7 @@ https://homepowerrebate.com/installers/profiles/chilliwack/taurus-electric-chill
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/chilliwack/taurus-electric-chilliwack-electrician/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Chilliwack"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -2432,9 +2286,7 @@ https://homepowerrebate.com/installers/profiles/bc/vancouver/tdr-electric-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/vancouver/tdr-electric-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -2466,9 +2318,7 @@ https://homepowerrebate.com/installers/profiles/burnaby/techno-gas-heating-cooli
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/burnaby/techno-gas-heating-cooling-services-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Burnaby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2499,9 +2349,7 @@ https://homepowerrebate.com/installers/profiles/victoria/the-clear-choice-plumbi
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/victoria/the-clear-choice-plumbing-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Victoria"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2532,9 +2380,7 @@ https://homepowerrebate.com/installers/profiles/vancouver/total-line-heating-and
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/vancouver/total-line-heating-and-air-conditioning-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2565,9 +2411,7 @@ https://homepowerrebate.com/installers/profiles/burnaby/trigger-electric-ltd/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/burnaby/trigger-electric-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Burnaby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -2598,9 +2442,7 @@ https://homepowerrebate.com/installers/profiles/chilliwack/trium-mechanical-heat
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/chilliwack/trium-mechanical-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Chilliwack"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2631,9 +2473,7 @@ https://homepowerrebate.com/installers/profiles/kelowna/triumph-heating-air-cond
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/kelowna/triumph-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Kelowna"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2664,9 +2504,7 @@ https://homepowerrebate.com/installers/profiles/penticton/trufinity-plumbing-hea
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/penticton/trufinity-plumbing-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Penticton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2697,9 +2535,7 @@ https://homepowerrebate.com/installers/profiles/bc/abbotsford/tys-plumbing-heati
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/bc/abbotsford/tys-plumbing-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Abbotsford"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2730,9 +2566,7 @@ https://homepowerrebate.com/installers/profiles/vernon/vernon-air-conditioning-p
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/vernon/vernon-air-conditioning-plumbing-electrical-services/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Vernon"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2763,9 +2597,7 @@ https://homepowerrebate.com/installers/profiles/langley/willowbrook-plumbing-hea
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/langley/willowbrook-plumbing-heating-hot-water-tank-installation-langley/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Langley"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2796,9 +2628,7 @@ https://homepowerrebate.com/installers/profiles/vernon/xced-plumbing-heating-a-c
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/vernon/xced-plumbing-heating-a-c-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Vernon"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2829,9 +2659,7 @@ https://homepowerrebate.com/installers/profiles/kelowna/zoltera-mechanical-ltd/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/kelowna/zoltera-mechanical-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Kelowna"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2862,9 +2690,7 @@ https://homepowerrebate.com/installers/profiles/ca/berkeley/3rdgen-heating-cooli
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/berkeley/3rdgen-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Berkeley"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2895,9 +2721,7 @@ https://homepowerrebate.com/installers/profiles/ca/berkeley/afterglow-heating-an
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/berkeley/afterglow-heating-and-plumbing/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Berkeley"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2928,9 +2752,7 @@ https://homepowerrebate.com/installers/profiles/ca/chula-vista/agape-plumbing-se
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/chula-vista/agape-plumbing-service/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Chula Vista"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2961,9 +2783,7 @@ https://homepowerrebate.com/installers/profiles/ca/fremont/ais-heating-air-condi
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/fremont/ais-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Fremont"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -2994,9 +2814,7 @@ https://homepowerrebate.com/installers/profiles/ca/chula-vista/all-aire-heating-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/chula-vista/all-aire-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Chula Vista"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3027,9 +2845,7 @@ https://homepowerrebate.com/installers/profiles/ca/san-francisco/all-bay-solar-c
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/san-francisco/all-bay-solar-construction/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in San Francisco"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3061,9 +2877,7 @@ https://homepowerrebate.com/installers/profiles/ca/folsom/american-energy-home-p
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/folsom/american-energy-home-pros/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Sacramento"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3094,9 +2908,7 @@ https://homepowerrebate.com/installers/profiles/ca/sacramento/american-home-ener
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/sacramento/american-home-energy-savers/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Sacramento"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3128,9 +2940,7 @@ https://homepowerrebate.com/installers/profiles/ca/oakland/breathable/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/oakland/breathable/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Oakland"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3161,9 +2971,7 @@ https://homepowerrebate.com/installers/profiles/ca/roseville/california-renewabl
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/roseville/california-renewable-energy/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Roseville"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3194,9 +3002,7 @@ https://homepowerrebate.com/installers/profiles/ca/roseville/capital-city-solar/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/roseville/capital-city-solar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Roseville"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3228,9 +3034,7 @@ https://homepowerrebate.com/installers/profiles/ca/pasadena/dr-air-conditioning-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/pasadena/dr-air-conditioning-and-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Pasadena"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3261,9 +3065,7 @@ https://homepowerrebate.com/installers/profiles/ca/escondido/electrical-insight/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/escondido/electrical-insight/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Escondido"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3295,9 +3097,7 @@ https://homepowerrebate.com/installers/profiles/ca/long-beach/electrical-land/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/long-beach/electrical-land/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Long Beach"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3328,9 +3128,7 @@ https://homepowerrebate.com/installers/profiles/ca/santa-monica/electricians-ser
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/santa-monica/electricians-service-team/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Santa Monica"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3361,9 +3159,7 @@ https://homepowerrebate.com/installers/profiles/ca/los-angeles/energy-time-solar
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/los-angeles/energy-time-solar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Los Angeles"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3395,9 +3191,7 @@ https://homepowerrebate.com/installers/profiles/ca/fresno/energyaid/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/fresno/energyaid/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Sacramento"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3429,9 +3223,7 @@ https://homepowerrebate.com/installers/profiles/ca/san-diego/ez-breezy-heating-a
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/san-diego/ez-breezy-heating-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in San Diego"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3462,9 +3254,7 @@ https://homepowerrebate.com/installers/profiles/ca/rancho-cordova/fox-family-hea
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/rancho-cordova/fox-family-heating-and-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Rancho Cordova"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3495,9 +3285,7 @@ https://homepowerrebate.com/installers/profiles/ca/san-jose/freon-service/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/san-jose/freon-service/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in San Jose"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3528,9 +3316,7 @@ https://homepowerrebate.com/installers/profiles/ca/berkeley/fuse-service/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/berkeley/fuse-service/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Berkeley"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3561,9 +3347,7 @@ https://homepowerrebate.com/installers/profiles/ca/bakersfield/fuzion-energy/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/bakersfield/fuzion-energy/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Bakersfield"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -3594,9 +3378,7 @@ https://homepowerrebate.com/installers/profiles/ca/san-jose/golden-comfort-ac-he
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/san-jose/golden-comfort-ac-heating-repair/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in San Jose"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3627,9 +3409,7 @@ https://homepowerrebate.com/installers/profiles/ca/fremont/heating-and-air-exper
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/fremont/heating-and-air-experts/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in San Francisco"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3660,9 +3440,7 @@ https://homepowerrebate.com/installers/profiles/ca/san-francisco/heises-plumbing
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/san-francisco/heises-plumbing/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in San Francisco"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3693,9 +3471,7 @@ https://homepowerrebate.com/installers/profiles/ca/moreno-valley/its-no-sweat-he
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/moreno-valley/its-no-sweat-heat-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Moreno Valley"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3726,9 +3502,7 @@ https://homepowerrebate.com/installers/profiles/ca/los-angeles/lc-heating-air-co
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/los-angeles/lc-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Los Angeles"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3759,9 +3533,7 @@ https://homepowerrebate.com/installers/profiles/ca/long-beach/mario-castillo-ele
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/long-beach/mario-castillo-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Long Beach"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3792,9 +3564,7 @@ https://homepowerrebate.com/installers/profiles/ca/sacramento/maverick-electric-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/sacramento/maverick-electric-heating-and-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Sacramento"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3825,9 +3595,7 @@ https://homepowerrebate.com/installers/profiles/ca/escondido/max-air-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/escondido/max-air-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Escondido"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3858,9 +3626,7 @@ https://homepowerrebate.com/installers/profiles/ca/san-francisco/max-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/san-francisco/max-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in San Francisco"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3892,9 +3658,7 @@ https://homepowerrebate.com/installers/profiles/ca/bakersfield/next-phase-electr
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/bakersfield/next-phase-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Bakersfield"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3925,9 +3689,7 @@ https://homepowerrebate.com/installers/profiles/ca/los-angeles/powerfull-solar-i
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/los-angeles/powerfull-solar-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Los Angeles"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -3959,9 +3721,7 @@ https://homepowerrebate.com/installers/profiles/ca/san-jose/precision-heating-co
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/san-jose/precision-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in San Jose"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -3992,9 +3752,7 @@ https://homepowerrebate.com/installers/profiles/ca/burbank/purified-air-heating-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/burbank/purified-air-heating-and-air-conditioning-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Burbank"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4025,9 +3783,7 @@ https://homepowerrebate.com/installers/profiles/ca/pasadena/purified-air-heating
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/pasadena/purified-air-heating-and-air-conditioning-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Pasadena"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4058,9 +3814,7 @@ https://homepowerrebate.com/installers/profiles/ca/santa-monica/rc-heating-and-c
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/santa-monica/rc-heating-and-cooling-service/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Santa Monica"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4091,9 +3845,7 @@ https://homepowerrebate.com/installers/profiles/ca/rancho-cordova/ray-o-cook-hea
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/rancho-cordova/ray-o-cook-heating-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Rancho Cordova"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4124,9 +3876,7 @@ https://homepowerrebate.com/installers/profiles/ca/riverside/riv-solar/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/riverside/riv-solar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Riverside"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -4158,9 +3908,7 @@ https://homepowerrebate.com/installers/profiles/ca/roseville/royalty-heating-air
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/roseville/royalty-heating-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Roseville"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4191,9 +3939,7 @@ https://homepowerrebate.com/installers/profiles/ca/glendale/so-cal-air/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/glendale/so-cal-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Glendale"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4224,9 +3970,7 @@ https://homepowerrebate.com/installers/profiles/ca/san-diego/soltech-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/san-diego/soltech-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in San Diego"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -4257,9 +4001,7 @@ https://homepowerrebate.com/installers/profiles/ca/bakersfield/south-valley-ac-h
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/bakersfield/south-valley-ac-heating-llc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Bakersfield"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4290,9 +4032,7 @@ https://homepowerrebate.com/installers/profiles/ca/fresno/stellar-solar-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/fresno/stellar-solar-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Fresno"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -4324,9 +4064,7 @@ https://homepowerrebate.com/installers/profiles/ca/escondido/sunvantage-solar/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/escondido/sunvantage-solar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Escondido"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -4358,9 +4096,7 @@ https://homepowerrebate.com/installers/profiles/ca/san-bernardino/superior-mecha
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/san-bernardino/superior-mechanical-heating-air-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in San Bernardino"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4391,9 +4127,7 @@ https://homepowerrebate.com/installers/profiles/ca/roseville/t3-energy-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/roseville/t3-energy-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Roseville"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4425,9 +4159,7 @@ https://homepowerrebate.com/installers/profiles/ca/roseville/vasyl-ac-heating-ai
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/roseville/vasyl-ac-heating-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Roseville"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4458,9 +4190,7 @@ https://homepowerrebate.com/installers/profiles/ca/escondido/viking-heating-air-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/escondido/viking-heating-air-ac-repair-service-installation-of-san-diego/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Escondido"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4492,9 +4222,7 @@ https://homepowerrebate.com/installers/profiles/ca/folsom/water-heaters-only-inc
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/folsom/water-heaters-only-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Folsom"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4525,9 +4253,7 @@ https://homepowerrebate.com/installers/profiles/ca/bakersfield/xceptional-heatin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/bakersfield/xceptional-heating-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Bakersfield"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4558,9 +4284,7 @@ https://homepowerrebate.com/installers/profiles/ca/riverside/year-round-heating-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ca/riverside/year-round-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Riverside"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4591,9 +4315,7 @@ https://homepowerrebate.com/installers/profiles/co/denver/apex-clean-air-ac-and-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/denver/apex-clean-air-ac-and-heating-repair/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Denver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4624,9 +4346,7 @@ https://homepowerrebate.com/installers/profiles/co/fort-collins/balance-point-he
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/fort-collins/balance-point-heating-cooling-and-plumbing/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Fort Collins"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4657,9 +4377,7 @@ https://homepowerrebate.com/installers/profiles/co/boulder/bernies-plumbing-heat
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/boulder/bernies-plumbing-heating-company/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Boulder"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4690,9 +4408,7 @@ https://homepowerrebate.com/installers/profiles/co/denver/best-roof-and-solar/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/denver/best-roof-and-solar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Denver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -4724,9 +4440,7 @@ https://homepowerrebate.com/installers/profiles/co/boulder/canyon-plumbing-and-h
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/boulder/canyon-plumbing-and-heating-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Boulder"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4757,9 +4471,7 @@ https://homepowerrebate.com/installers/profiles/co/fort-collins/homegrown-heatin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/fort-collins/homegrown-heating-and-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Fort Collins"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4790,9 +4502,7 @@ https://homepowerrebate.com/installers/profiles/co/aurora/local-plumbing-heating
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/aurora/local-plumbing-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Aurora"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4823,9 +4533,7 @@ https://homepowerrebate.com/installers/profiles/co/colorado-springs/national-sol
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/colorado-springs/national-solar-solutions/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Colorado Springs"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -4857,9 +4565,7 @@ https://homepowerrebate.com/installers/profiles/co/fort-collins/noco-energy-solu
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/fort-collins/noco-energy-solutions/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Fort Collins"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4890,9 +4596,7 @@ https://homepowerrebate.com/installers/profiles/co/colorado-springs/reliable-hea
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/colorado-springs/reliable-heating-and-cooling-llc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Colorado Springs"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4923,9 +4627,7 @@ https://homepowerrebate.com/installers/profiles/co/denver/roots-heating-and-air/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/denver/roots-heating-and-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Denver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -4956,9 +4658,7 @@ https://homepowerrebate.com/installers/profiles/co/fort-collins/sandbox-solar/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/fort-collins/sandbox-solar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Fort Collins"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -4989,9 +4689,7 @@ https://homepowerrebate.com/installers/profiles/co/colorado-springs/solar-guard/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/colorado-springs/solar-guard/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Colorado Springs"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -5023,9 +4721,7 @@ https://homepowerrebate.com/installers/profiles/co/denver/solar-rnr/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/denver/solar-rnr/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Denver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -5057,9 +4753,7 @@ https://homepowerrebate.com/installers/profiles/co/colorado-springs/steadfast-he
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/colorado-springs/steadfast-heating-and-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Colorado Springs"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5090,9 +4784,7 @@ https://homepowerrebate.com/installers/profiles/co/colorado-springs/the-electric
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/colorado-springs/the-electric-way/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Colorado Springs"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -5123,9 +4815,7 @@ https://homepowerrebate.com/installers/profiles/co/aurora/valiant-air/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/co/aurora/valiant-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Aurora"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5156,9 +4846,7 @@ https://homepowerrebate.com/installers/profiles/il/chicago/ailey-solar/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/il/chicago/ailey-solar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Chicago"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -5190,9 +4878,7 @@ https://homepowerrebate.com/installers/profiles/il/peoria/cool-tech-heating-and-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/il/peoria/cool-tech-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Peoria"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5223,9 +4909,7 @@ https://homepowerrebate.com/installers/profiles/ma/newton/accurate-baker-elman/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/newton/accurate-baker-elman/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Newton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5256,9 +4940,7 @@ https://homepowerrebate.com/installers/profiles/ma/lowell/armory-plumbing-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/lowell/armory-plumbing-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Lowell"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5289,9 +4971,7 @@ https://homepowerrebate.com/installers/profiles/ma/quincy/casper-plumbing-heatin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/quincy/casper-plumbing-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Quincy"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5322,9 +5002,7 @@ https://homepowerrebate.com/installers/profiles/ma/lynn/denardo-heating-and-cool
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/lynn/denardo-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Lynn"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5355,9 +5033,7 @@ https://homepowerrebate.com/installers/profiles/ma/worcester/domination-plumbing
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/worcester/domination-plumbing-and-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Worcester"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5388,9 +5064,7 @@ https://homepowerrebate.com/installers/profiles/ma/boston/ehc-inc-electrical-hea
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/boston/ehc-inc-electrical-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Boston"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5421,9 +5095,7 @@ https://homepowerrebate.com/installers/profiles/ma/quincy/home-comfort-solutions
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/quincy/home-comfort-solutions-llc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Quincy"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5454,9 +5126,7 @@ https://homepowerrebate.com/installers/profiles/ma/boston/horvitz-plumbing-heati
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/boston/horvitz-plumbing-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Boston"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5487,9 +5157,7 @@ https://homepowerrebate.com/installers/profiles/ma/brockton/j-w-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/brockton/j-w-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Brockton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5520,9 +5188,7 @@ https://homepowerrebate.com/installers/profiles/ma/brockton/lamberts-plumbing-he
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/brockton/lamberts-plumbing-heating-and-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Brockton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5553,9 +5219,7 @@ https://homepowerrebate.com/installers/profiles/ma/worcester/mass-pike-plumbing-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/worcester/mass-pike-plumbing-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Worcester"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5586,9 +5250,7 @@ https://homepowerrebate.com/installers/profiles/ma/worcester/modern-energy/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/worcester/modern-energy/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Worcester"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5619,9 +5281,7 @@ https://homepowerrebate.com/installers/profiles/ma/boston/presidential-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/boston/presidential-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Boston"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5652,9 +5312,7 @@ https://homepowerrebate.com/installers/profiles/ma/newton/s-d-h-plumbing-heating
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/newton/s-d-h-plumbing-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Newton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5685,9 +5343,7 @@ https://homepowerrebate.com/installers/profiles/ma/lowell/yurtek-heating-and-coo
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ma/lowell/yurtek-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Lowell"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5718,9 +5374,7 @@ https://homepowerrebate.com/installers/profiles/mi/detroit/ah-hvac-services/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/detroit/ah-hvac-services/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Detroit"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5751,9 +5405,7 @@ https://homepowerrebate.com/installers/profiles/mi/ann-arbor/als-water-heater-sa
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/ann-arbor/als-water-heater-sales-services/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Ann Arbor"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5784,9 +5436,7 @@ https://homepowerrebate.com/installers/profiles/mi/ann-arbor/cmr-mechanical-ann-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/ann-arbor/cmr-mechanical-ann-arbor/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Ann Arbor"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5817,9 +5467,7 @@ https://homepowerrebate.com/installers/profiles/mi/lansing/doty-service-network/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/lansing/doty-service-network/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Lansing"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5850,9 +5498,7 @@ https://homepowerrebate.com/installers/profiles/mi/lansing/hager-fox-heating-air
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/lansing/hager-fox-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Lansing"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5883,9 +5529,7 @@ https://homepowerrebate.com/installers/profiles/mi/ann-arbor/indoor-comfort-heat
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/ann-arbor/indoor-comfort-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Ann Arbor"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5916,9 +5560,7 @@ https://homepowerrebate.com/installers/profiles/mi/grand-rapids/klima-comfort-so
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/grand-rapids/klima-comfort-solutions/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Grand Rapids"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5949,9 +5591,7 @@ https://homepowerrebate.com/installers/profiles/mi/detroit/manning-mechanical/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/detroit/manning-mechanical/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Detroit"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -5982,9 +5622,7 @@ https://homepowerrebate.com/installers/profiles/mi/lansing/wire-works/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/lansing/wire-works/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Lansing"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -6016,9 +5654,7 @@ https://homepowerrebate.com/installers/profiles/mi/lansing/wire-works-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mi/lansing/wire-works-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Lansing"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -6050,9 +5686,7 @@ https://homepowerrebate.com/installers/profiles/mn/duluth/lotus-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mn/duluth/lotus-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Duluth"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -6083,9 +5717,7 @@ https://homepowerrebate.com/installers/profiles/mn/duluth/plumbing-and-heating-s
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mn/duluth/plumbing-and-heating-solutions-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Duluth"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6116,9 +5748,7 @@ https://homepowerrebate.com/installers/profiles/mn/minneapolis/pronto-heating-an
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mn/minneapolis/pronto-heating-and-air-conditioning-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Minneapolis"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6149,9 +5779,7 @@ https://homepowerrebate.com/installers/profiles/mn/duluth/wescom-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/mn/duluth/wescom-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Duluth"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -6182,9 +5810,7 @@ https://homepowerrebate.com/installers/profiles/nj/toms-river/shore-comfort-serv
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/nj/toms-river/shore-comfort-services/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Toms River"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6215,9 +5841,7 @@ https://homepowerrebate.com/installers/profiles/ns/cape-breton/greenfoot-energy-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ns/cape-breton/greenfoot-energy-solutions/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Cape Breton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6248,9 +5872,7 @@ https://homepowerrebate.com/installers/profiles/ns/cape-breton/happy-home-assist
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ns/cape-breton/happy-home-assistant/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Cape Breton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6281,9 +5903,7 @@ https://homepowerrebate.com/installers/profiles/ny/brookhaven/airborne-heating-a
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/brookhaven/airborne-heating-air-conditioning-hvac-contractor/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Brookhaven"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6314,9 +5934,7 @@ https://homepowerrebate.com/installers/profiles/ny/babylon/all-seasons-air-condi
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/babylon/all-seasons-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Babylon"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6347,9 +5965,7 @@ https://homepowerrebate.com/installers/profiles/ny/albany/benjamin-franklin-plum
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/albany/benjamin-franklin-plumbing-of-albany/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Albany"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6380,9 +5996,7 @@ https://homepowerrebate.com/installers/profiles/ny/islip/cool-power-llc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/islip/cool-power-llc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Islip"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6413,9 +6027,7 @@ https://homepowerrebate.com/installers/profiles/ny/kingston/d-rohde-home-service
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/kingston/d-rohde-home-services/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Poughkeepsie"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6446,9 +6058,7 @@ https://homepowerrebate.com/installers/profiles/ny/islip/dashing-dans-plumbing-h
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/islip/dashing-dans-plumbing-heating-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Islip"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6479,9 +6089,7 @@ https://homepowerrebate.com/installers/profiles/ny/yonkers/expert-plumbing-of-yo
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/yonkers/expert-plumbing-of-yonkers/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Yonkers"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6512,9 +6120,7 @@ https://homepowerrebate.com/installers/profiles/ny/huntington/fix-a-leak-plumbin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/huntington/fix-a-leak-plumbing-heating-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Huntington"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6545,9 +6151,7 @@ https://homepowerrebate.com/installers/profiles/ny/poughkeepsie/fox-air-corporat
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/poughkeepsie/fox-air-corporation/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Poughkeepsie"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6578,9 +6182,7 @@ https://homepowerrebate.com/installers/profiles/ny/babylon/gallettair-inc-heatin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/babylon/gallettair-inc-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Babylon"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6611,9 +6213,7 @@ https://homepowerrebate.com/installers/profiles/ny/huntington/gerken-plumbing-an
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/huntington/gerken-plumbing-and-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Huntington"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6644,9 +6244,7 @@ https://homepowerrebate.com/installers/profiles/ny/syracuse/hummingbird-heating-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/syracuse/hummingbird-heating-cooling-plumbing-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Syracuse"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6677,9 +6275,7 @@ https://homepowerrebate.com/installers/profiles/ny/kingston/hws-inc-mitsubishi-h
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/kingston/hws-inc-mitsubishi-heat-pumps-hvac-electrical-plumbing/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Kingston"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6710,9 +6306,7 @@ https://homepowerrebate.com/installers/profiles/ny/rochester/jjb-mechanical-llc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/rochester/jjb-mechanical-llc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Rochester"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6743,9 +6337,7 @@ https://homepowerrebate.com/installers/profiles/ny/new-rochelle/mj-plumbing-heat
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/new-rochelle/mj-plumbing-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in New Rochelle"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6776,9 +6368,7 @@ https://homepowerrebate.com/installers/profiles/ny/new-york-city/mr-air-nyc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/new-york-city/mr-air-nyc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in New York City"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6809,9 +6399,7 @@ https://homepowerrebate.com/installers/profiles/ny/yonkers/multiflow-hvac-applia
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/yonkers/multiflow-hvac-appliances-llc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Yonkers"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6842,9 +6430,7 @@ https://homepowerrebate.com/installers/profiles/ny/brookhaven/mustang-heating-ai
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/brookhaven/mustang-heating-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Brookhaven"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6875,9 +6461,7 @@ https://homepowerrebate.com/installers/profiles/ny/newburgh/parker-plumbing-heat
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/newburgh/parker-plumbing-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Newburgh"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6908,9 +6492,7 @@ https://homepowerrebate.com/installers/profiles/ny/yonkers/proflow-plumbing-and-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/yonkers/proflow-plumbing-and-heating-corp/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Yonkers"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -6941,9 +6523,7 @@ https://homepowerrebate.com/installers/profiles/ny/yonkers/rella-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/yonkers/rella-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Yonkers"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -6974,9 +6554,7 @@ https://homepowerrebate.com/installers/profiles/ny/brookhaven/soundview-heating-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/brookhaven/soundview-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Brookhaven"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7007,9 +6585,7 @@ https://homepowerrebate.com/installers/profiles/ny/syracuse/syracuse-energy-syst
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/syracuse/syracuse-energy-systems-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Syracuse"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7040,9 +6616,7 @@ https://homepowerrebate.com/installers/profiles/ny/new-york-city/the-heating-coo
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/new-york-city/the-heating-cooling-doctor/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in New York City"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7073,9 +6647,7 @@ https://homepowerrebate.com/installers/profiles/ny/newburgh/uppercut-plumbing/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/newburgh/uppercut-plumbing/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Newburgh"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7106,9 +6678,7 @@ https://homepowerrebate.com/installers/profiles/ny/newburgh/valenza-plumbing-hea
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/newburgh/valenza-plumbing-heating-and-air-conditioning-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Newburgh"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7139,9 +6709,7 @@ https://homepowerrebate.com/installers/profiles/ny/islip/wilsons-plumbing-heatin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/islip/wilsons-plumbing-heating-hvac-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Islip"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7172,9 +6740,7 @@ https://homepowerrebate.com/installers/profiles/ny/new-york-city/you-and-us-heat
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/new-york-city/you-and-us-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in New York City"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7205,9 +6771,7 @@ https://homepowerrebate.com/installers/profiles/ny/buffalo/zenner-ritter-home-se
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/ny/buffalo/zenner-ritter-home-services/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Buffalo"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7238,9 +6802,7 @@ https://homepowerrebate.com/installers/profiles/on/oakville/a1-air-conditioning-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/oakville/a1-air-conditioning-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Oakville"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7271,9 +6833,7 @@ https://homepowerrebate.com/installers/profiles/on/oakville/acm-mechanical-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/oakville/acm-mechanical-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Oakville"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7304,9 +6864,7 @@ https://homepowerrebate.com/installers/profiles/on/windsor/ad-trades-mechanical-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/windsor/ad-trades-mechanical-inc-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Windsor"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7337,9 +6895,7 @@ https://homepowerrebate.com/installers/profiles/on/kitchener/advance-heating-coo
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/kitchener/advance-heating-cooling-kw/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Kitchener"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7370,9 +6926,7 @@ https://homepowerrebate.com/installers/profiles/on/vaughan/air-point-heating-coo
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/vaughan/air-point-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Vaughan"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7403,9 +6957,7 @@ https://homepowerrebate.com/installers/profiles/on/guelph/aire-one-heating-cooli
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/guelph/aire-one-heating-cooling-guelph/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Guelph"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7436,9 +6988,7 @@ https://homepowerrebate.com/installers/profiles/on/burlington/airtemp-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/burlington/airtemp-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Burlington"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7469,9 +7019,7 @@ https://homepowerrebate.com/installers/profiles/on/burlington/airtemp-hvac-furna
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/burlington/airtemp-hvac-furnace-and-air-conditioner-of-burlington/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Burlington"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7502,9 +7050,7 @@ https://homepowerrebate.com/installers/profiles/on/vaughan/alp-heating/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/vaughan/alp-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Vaughan"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7535,9 +7081,7 @@ https://homepowerrebate.com/installers/profiles/on/mississauga/amm-electric-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/mississauga/amm-electric-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Mississauga"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -7568,9 +7112,7 @@ https://homepowerrebate.com/installers/profiles/on/ottawa/apple-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/ottawa/apple-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Ottawa"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7601,9 +7143,7 @@ https://homepowerrebate.com/installers/profiles/on/richmond-hill/bay-tech-heatin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/richmond-hill/bay-tech-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Richmond Hill"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7634,9 +7174,7 @@ https://homepowerrebate.com/installers/profiles/on/whitby/beetham-electric-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/whitby/beetham-electric-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Whitby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -7667,9 +7205,7 @@ https://homepowerrebate.com/installers/profiles/on/greater-sudbury/borts-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/greater-sudbury/borts-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Greater Sudbury"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7700,9 +7236,7 @@ https://homepowerrebate.com/installers/profiles/on/peterborough/boyd-heating-and
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/peterborough/boyd-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Peterborough"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7733,9 +7267,7 @@ https://homepowerrebate.com/installers/profiles/on/windsor/bubbys-plumbing-heati
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/windsor/bubbys-plumbing-heating/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Windsor"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7766,9 +7298,7 @@ https://homepowerrebate.com/installers/profiles/on/peterborough/cardinal-plumbin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/peterborough/cardinal-plumbing-electric-septic/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Peterborough"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -7799,9 +7329,7 @@ https://homepowerrebate.com/installers/profiles/on/oshawa/cassar-heating-air-con
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/oshawa/cassar-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Oshawa"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7832,9 +7360,7 @@ https://homepowerrebate.com/installers/profiles/on/markham/constant-home-comfort
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/markham/constant-home-comfort/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Markham"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -7865,9 +7391,7 @@ https://homepowerrebate.com/installers/profiles/on/burlington/creature-comforts-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/burlington/creature-comforts-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Burlington"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7898,9 +7422,7 @@ https://homepowerrebate.com/installers/profiles/on/hamilton/dynamic-heating-cool
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/hamilton/dynamic-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Hamilton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -7931,9 +7453,7 @@ https://homepowerrebate.com/installers/profiles/on/barrie/electrical-elite/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/barrie/electrical-elite/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Barrie"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -7965,9 +7485,7 @@ https://homepowerrebate.com/installers/profiles/on/richmond-hill/electricalservi
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/richmond-hill/electricalservice-ca/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Richmond Hill"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -7998,9 +7516,7 @@ https://homepowerrebate.com/installers/profiles/on/cambridge/ferguson-electrical
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/cambridge/ferguson-electrical-solutions/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Cambridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8031,9 +7547,7 @@ https://homepowerrebate.com/installers/profiles/on/toronto/green-heating-and-air
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/toronto/green-heating-and-air-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Toronto"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8064,9 +7578,7 @@ https://homepowerrebate.com/installers/profiles/on/mississauga/green-solar-world
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/mississauga/green-solar-world-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Mississauga"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -8097,9 +7609,7 @@ https://homepowerrebate.com/installers/profiles/on/peterborough/grounded-electri
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/peterborough/grounded-electrical-co/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Peterborough"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8130,9 +7640,7 @@ https://homepowerrebate.com/installers/profiles/on/markham/haneco-energy/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/markham/haneco-energy/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Markham"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -8163,9 +7671,7 @@ https://homepowerrebate.com/installers/profiles/on/london/hawana-hvac-solutions-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/london/hawana-hvac-solutions-ac-furnace-repair-london-on/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in London"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8196,9 +7702,7 @@ https://homepowerrebate.com/installers/profiles/on/barrie/hgc-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/barrie/hgc-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Barrie"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8229,9 +7733,7 @@ https://homepowerrebate.com/installers/profiles/on/toronto/hudson-condominium-so
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/toronto/hudson-condominium-solutions-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Toronto"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8262,9 +7764,7 @@ https://homepowerrebate.com/installers/profiles/on/mississauga/hvac-group/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/mississauga/hvac-group/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Mississauga"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8295,9 +7795,7 @@ https://homepowerrebate.com/installers/profiles/on/markham/icare-home-comfort/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/markham/icare-home-comfort/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Markham"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8328,9 +7826,7 @@ https://homepowerrebate.com/installers/profiles/on/cambridge/jambreeze-heating-a
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/cambridge/jambreeze-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Cambridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8361,9 +7857,7 @@ https://homepowerrebate.com/installers/profiles/on/cambridge/kelvinstar-heating-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/cambridge/kelvinstar-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Cambridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8394,9 +7888,7 @@ https://homepowerrebate.com/installers/profiles/on/richmond-hill/kiyan-electric-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/richmond-hill/kiyan-electric-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Richmond Hill"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8427,9 +7919,7 @@ https://homepowerrebate.com/installers/profiles/on/kingston/knapps-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/kingston/knapps-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Kingston"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8460,9 +7950,7 @@ https://homepowerrebate.com/installers/profiles/on/peterborough/lancer-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/peterborough/lancer-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Peterborough"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8493,9 +7981,7 @@ https://homepowerrebate.com/installers/profiles/on/whitby/lazzaro-gas-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/whitby/lazzaro-gas-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Whitby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8526,9 +8012,7 @@ https://homepowerrebate.com/installers/profiles/on/oshawa/lfz-heating-cooling/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/oshawa/lfz-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Oshawa"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8559,9 +8043,7 @@ https://homepowerrebate.com/installers/profiles/on/kitchener/local-heating-and-c
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/kitchener/local-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Kitchener"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8592,9 +8074,7 @@ https://homepowerrebate.com/installers/profiles/on/london/maxcare-heating-and-co
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/london/maxcare-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in London"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8625,9 +8105,7 @@ https://homepowerrebate.com/installers/profiles/on/mississauga/mh-heating-and-co
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/mississauga/mh-heating-and-cooling-solutions/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Mississauga"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8658,9 +8136,7 @@ https://homepowerrebate.com/installers/profiles/on/cambridge/mod-electrical-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/cambridge/mod-electrical-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Cambridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8691,9 +8167,7 @@ https://homepowerrebate.com/installers/profiles/on/hamilton/my-hvac-guy/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/hamilton/my-hvac-guy/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Hamilton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8724,9 +8198,7 @@ https://homepowerrebate.com/installers/profiles/on/whitby/north-electrik-inc-24-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/whitby/north-electrik-inc-24-7-whitby-electrician/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Whitby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8757,9 +8229,7 @@ https://homepowerrebate.com/installers/profiles/on/brampton/north-star-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/brampton/north-star-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Brampton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8790,9 +8260,7 @@ https://homepowerrebate.com/installers/profiles/on/brampton/northwest-gas-ltd/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/brampton/northwest-gas-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Brampton"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8823,9 +8291,7 @@ https://homepowerrebate.com/installers/profiles/on/ottawa/oria-heating-and-cooli
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/ottawa/oria-heating-and-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Ottawa"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8856,9 +8322,7 @@ https://homepowerrebate.com/installers/profiles/on/richmond-hill/plugin-electric
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/richmond-hill/plugin-electric-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Richmond Hill"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8889,9 +8353,7 @@ https://homepowerrebate.com/installers/profiles/on/mississauga/real-deal-hvac/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/mississauga/real-deal-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Mississauga"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8922,9 +8384,7 @@ https://homepowerrebate.com/installers/profiles/on/cambridge/resolve-home-energy
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/cambridge/resolve-home-energy-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Cambridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -8955,9 +8415,7 @@ https://homepowerrebate.com/installers/profiles/on/markham/rosewood-heating-and-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/markham/rosewood-heating-and-cooling-ltd/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Markham"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -8988,9 +8446,7 @@ https://homepowerrebate.com/installers/profiles/on/oshawa/sentinel-heating-cooli
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/oshawa/sentinel-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Oshawa"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9021,9 +8477,7 @@ https://homepowerrebate.com/installers/profiles/on/whitby/sharpe-advantage-heati
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/whitby/sharpe-advantage-heating-and-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Whitby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9054,9 +8508,7 @@ https://homepowerrebate.com/installers/profiles/on/barrie/solar-power-store-cana
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/barrie/solar-power-store-canada/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-solar-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: solar installers in Barrie"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Solar badge (PNG): https://homepowerrebate.com/assets/awards/share-solar-2026.png
@@ -9087,9 +8539,7 @@ https://homepowerrebate.com/installers/profiles/on/kingston/solarbuzz-jamaica/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/kingston/solarbuzz-jamaica/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Kingston"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -9120,9 +8570,7 @@ https://homepowerrebate.com/installers/profiles/on/sault-ste-marie/stellar/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/sault-ste-marie/stellar/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Sault Ste Marie"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9153,9 +8601,7 @@ https://homepowerrebate.com/installers/profiles/on/guelph/superior-hvac-service-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/guelph/superior-hvac-service-heating-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Guelph"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9186,9 +8632,7 @@ https://homepowerrebate.com/installers/profiles/on/barrie/the-shock-doctors-barr
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/barrie/the-shock-doctors-barrie-electricians/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Barrie"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -9219,9 +8663,7 @@ https://homepowerrebate.com/installers/profiles/on/sault-ste-marie/tombari-elect
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/sault-ste-marie/tombari-electric-hvac/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Sault Ste Marie"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9252,9 +8694,7 @@ https://homepowerrebate.com/installers/profiles/on/cambridge/trident-heating-air
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/cambridge/trident-heating-air-conditioning-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Cambridge"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9285,9 +8725,7 @@ https://homepowerrebate.com/installers/profiles/on/london/virtue-heating-and-air
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/london/virtue-heating-and-air-conditioning/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in London"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9318,9 +8756,7 @@ https://homepowerrebate.com/installers/profiles/on/kingston/wieser-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/kingston/wieser-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Kingston"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -9351,9 +8787,7 @@ https://homepowerrebate.com/installers/profiles/on/whitby/wilson-electric-instal
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/whitby/wilson-electric-installations-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Whitby"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -9384,9 +8818,7 @@ https://homepowerrebate.com/installers/profiles/on/kingston/ygk-heating-cooling-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/on/kingston/ygk-heating-cooling-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Kingston"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9417,9 +8849,7 @@ https://homepowerrebate.com/installers/profiles/pa/philadelphia/delta-t-heating-
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/pa/philadelphia/delta-t-heating-and-cooling-llc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Philadelphia"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9450,9 +8880,7 @@ https://homepowerrebate.com/installers/profiles/pa/allentown/jack-lehr-heating-c
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/pa/allentown/jack-lehr-heating-cooling-and-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Allentown"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9483,9 +8911,7 @@ https://homepowerrebate.com/installers/profiles/pa/pittsburgh/mrt-hvac-contracti
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/pa/pittsburgh/mrt-hvac-contracting/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Pittsburgh"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9516,9 +8942,7 @@ https://homepowerrebate.com/installers/profiles/vt/burlington/call-the-whale-plu
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/vt/burlington/call-the-whale-plumbing-heating-air-electrical/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Burlington"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9549,9 +8973,7 @@ https://homepowerrebate.com/installers/profiles/vt/burlington/lloyd-plumbing-hea
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/vt/burlington/lloyd-plumbing-heating-air-electrical/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Burlington"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9582,9 +9004,7 @@ https://homepowerrebate.com/installers/profiles/wa/vancouver/age-electric-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/vancouver/age-electric-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -9616,9 +9036,7 @@ https://homepowerrebate.com/installers/profiles/wa/bellevue/agni-heating-cooling
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/bellevue/agni-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Bellevue"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9649,9 +9067,7 @@ https://homepowerrebate.com/installers/profiles/wa/tacoma/dependable-electric-ll
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/tacoma/dependable-electric-llc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Tacoma"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -9682,9 +9098,7 @@ https://homepowerrebate.com/installers/profiles/wa/seattle/eco-electric-plumbing
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/seattle/eco-electric-plumbing-heating-and-air/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Seattle"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9715,9 +9129,7 @@ https://homepowerrebate.com/installers/profiles/wa/spokane/holliday-heating-cool
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/spokane/holliday-heating-cooling-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Spokane"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9748,9 +9160,7 @@ https://homepowerrebate.com/installers/profiles/wa/seattle/in-charge-home-electr
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/seattle/in-charge-home-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Seattle"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png
@@ -9781,9 +9191,7 @@ https://homepowerrebate.com/installers/profiles/wa/bellevue/lumank-inc/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/bellevue/lumank-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Bellevue"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9814,9 +9222,7 @@ https://homepowerrebate.com/installers/profiles/wa/vancouver/precision-heating-c
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/vancouver/precision-heating-cooling/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9847,9 +9253,7 @@ https://homepowerrebate.com/installers/profiles/wa/seattle/product-air-heating-c
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/seattle/product-air-heating-cooling-and-electric-seattle/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Seattle"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9880,9 +9284,7 @@ https://homepowerrebate.com/installers/profiles/wa/vancouver/smart-choice-heatin
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/vancouver/smart-choice-heating-cooling-inc/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9913,9 +9315,7 @@ https://homepowerrebate.com/installers/profiles/wa/spokane/trademark-heating-coo
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/spokane/trademark-heating-cooling-electrical/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-heat-pump-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: heat pump installers in Spokane"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Heat Pump badge (PNG): https://homepowerrebate.com/assets/awards/share-heat-pump-2026.png
@@ -9946,9 +9346,7 @@ https://homepowerrebate.com/installers/profiles/wa/vancouver/wire-nutz-electric/
 
 Want to show it off? Three quick ways, whichever you like:
 
-1) On your website: paste this where you want the badge (your web person can do it in a minute). It links straight to your winner page:
-
-<a href="https://homepowerrebate.com/installers/profiles/wa/vancouver/wire-nutz-electric/" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-battery-2026.svg" width="140" alt="HomePowerRebate 2026 Award Winner: home battery installers in Vancouver"></a>
+1) On your website (no coding): open your winner page above, press the Copy badge button, then paste it into your website editor where you want it, like your home page or footer. The page also has an Email this to my web person button if someone else looks after your site.
 
 2) On social media (Facebook, Instagram, LinkedIn, Google Business Profile): save the badge image and post it with this caption.
    Home Battery badge (PNG): https://homepowerrebate.com/assets/awards/share-battery-2026.png

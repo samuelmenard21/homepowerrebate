@@ -18,7 +18,7 @@ Good news. Based on Google reviews, {company} is one of the top 3 {category} ins
 The 2026 winners go public on {launch date}. Until then please keep it quiet.
 
 On that day your profile page will carry a 2026 Award Winner badge: {profile url}
-If you'd like to show it on your own website, there's a snippet to paste under "Add this badge to your website" on that page. It links visitors back to your profile. Once it's up, reply and tell us where, so we can say thanks.
+If you'd like to show it on your own website, there is a "Copy badge" button on that page (no code; paste it into your website editor, or use "Email this to my web person"). It links visitors back to your profile. Once it's up, reply and tell us where, so we can say thanks.
 
 Congratulations,
 Sam, HomePowerRebate.com
@@ -26,7 +26,7 @@ Sam, HomePowerRebate.com
 Track replies in a sheet (company, date sent, replied, badge live). Suppressed addresses are already excluded from winners.
 
 ## 2. Reminder (launch day, only to winners without a link-back)
-Short: "Your 2026 badge is live: {profile url}. Paste the snippet on your site when you can."
+Short: "Your 2026 badge is live: {profile url}. Press Copy badge on that page and paste it into your site when you can."
 
 ## 3. Local press line (after winners are notified; reporter list is in data/link-targets)
 Subject: Who are the top-rated heat pump installers in {city}? 2026 list

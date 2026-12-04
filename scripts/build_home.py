@@ -226,6 +226,7 @@ def hero(regs, total, picker):
     popular = " ".join(f'<a href="{u}">{n}</a>' for u, n in [("/ca/on/toronto/", "Toronto"), ("/ca/bc/vancouver/", "Vancouver"), ("/ca/ab/calgary/", "Calgary"), ("/us/ma/boston/", "Boston"),
                                                              ("/us/ca/los-angeles/", "Los Angeles"), ("/us/co/denver/", "Denver")])  # the biggest cities we cover
     return f'''<!-- HOME-HERO-START -->
+<a class="hm-awards" href="/installers/awards/2026/"><span class="hm-awards-tag">2026 Awards</span> <span class="hm-awards-text">The Best Installers of 2026 are here. Meet the top three in your city.</span> <span class="hm-awards-go">See the winners</span></a>
 <section class="hm-hero" aria-labelledby="hm-h1">
   <div class="hm-wrap hm-hero-grid">
     <div class="hm-hero-copy">

@@ -7,6 +7,7 @@ It does NOTHING until the awards JSON has "live": true (set LIVE = True in build
 --preview applies it anyway (for a look, then git checkout the pages); --only <text> limits it to profile URLs containing the text; --remove strips every block.
 Usage: python3 scripts/add_award_badges.py [--preview] [--only on/hamilton] [--remove]"""
 import argparse
+from urllib.parse import quote
 import json
 import re
 from collections import defaultdict
@@ -24,13 +25,29 @@ def block(items, year, prof):
     lines = "".join(f'<p style="margin:4px 0 0">One of the top 3 {LABEL[i["sv"]]} installers in {i["city"]}, picked from {i["companies"]} companies ranked by Google reviews. '
                     f'<a href="/installers/awards/{year}/{i["sv"]}/#{i["slug"]}">See all the {i["city"]} winners</a>.</p>' for i in items)
     first = items[0]
-    code = (f'<a href="https://homepowerrebate.com{{prof}}" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-{first["sv"]}-{year}.svg" '
-            f'width="120" alt="HomePowerRebate.com {year} Award Winner: {LABEL[first["sv"]]} installers in {first["city"]}"></a>')
-    code = code.replace("{prof}", prof)
-    esc = code.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-    snippet = (f'<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600">Add this badge to your website</summary>'
-               f'<p style="margin:6px 0">Paste this where you want the badge. It links visitors to this page.</p>'
-               f'<textarea readonly rows="4" style="width:100%;font:12px monospace" onclick="this.select()">{esc}</textarea></details>')
+    # Link-back target: the winners page (indexable), not the noindex profile. The pasted badge uses the PNG, which every site builder accepts (SVG is often refused).
+    sv0, city0 = first["sv"], first["city"]
+    target = f"https://homepowerrebate.com/installers/awards/{year}/{sv0}/#{first['slug']}"
+    alt = f"HomePowerRebate.com {year} Award Winner: top 3 {LABEL[sv0]} installers in {city0}"
+    badge = (f'<a href="{target}" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-{sv0}-{year}.png" width="150" height="162" alt="{alt}" style="border:0"></a>')
+    esc = badge.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    mail_body = (f"Hi,\n\nWe were named one of the top 3 {LABEL[sv0]} installers in {city0} in the {year} HomePowerRebate Best Installers awards. "
+                 f"Could you add the badge below to our website (home page or footer is perfect)? It links to {target}\n\n"
+                 f"Easiest way: open {{prof_url}}, press the Copy badge button, then paste it into the page editor where you want it.\n\n"
+                 f"Or paste this code into an HTML block:\n{badge}\n")
+    mailto = "mailto:?subject=" + quote(f"Please add our {year} award badge to the website") + "&body=" + quote(mail_body.replace("{prof_url}", "https://homepowerrebate.com" + prof))
+    copy_js = ("var d=document.getElementById('award-badge-copy'),b=this,h=d.innerHTML;function done(ok){b.textContent=ok?'Copied! Now paste it into your website':'Press Ctrl+C (or Cmd+C) to copy';if(window.gtag&&ok)gtag('event','award_badge_copy',{page_path:location.pathname})}"
+               "function sel(){var r=document.createRange();r.selectNodeContents(d);var s=getSelection();s.removeAllRanges();s.addRange(r);var ok=false;try{ok=document.execCommand('copy')}catch(e){}if(ok)s.removeAllRanges();done(ok)}"
+               "if(navigator.clipboard&&window.ClipboardItem){navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([h],{type:'text/html'}),'text/plain':new Blob([d.querySelector('a').href],{type:'text/plain'})})]).then(function(){done(true)},sel)}else{sel()}")
+    btn = "display:inline-block;margin:8px 8px 0 0;padding:12px 18px;border:0;border-radius:999px;background:#0d4f5c;color:#fff;font:700 15px 'Inter Tight',sans-serif;cursor:pointer;text-decoration:none"
+    snippet = (f'<div style="margin-top:12px;padding:14px;background:#fff;border:1px solid #d9d0c1;border-radius:12px"><b>Show it on your website. No coding.</b>'
+               f'<p style="margin:6px 0">1. Press <b>Copy badge</b>. 2. Open your website editor (Wix, Squarespace, WordPress, GoDaddy and others). 3. Paste it where you want it, like your home page or footer. It also works pasted into an email signature.</p>'
+               f'<div id="award-badge-copy" style="display:inline-block;padding:6px;background:#fff">{badge}</div><br>'
+               f'<button type="button" style="{btn}" onclick="{copy_js}">Copy badge</button>'
+               f'<a href="{mailto}" style="{btn.replace("#0d4f5c", "#d4751c")}">Email this to my web person</a>'
+               f'<a href="/assets/awards/shield-{sv0}-{year}.png" download style="{btn.replace("#0d4f5c", "#6b8e7f")}">Download the image</a>'
+               f'<details style="margin-top:10px"><summary style="cursor:pointer">For web developers: the HTML code</summary>'
+               f'<textarea readonly rows="4" style="width:100%;font:12px monospace" onclick="this.select()">{esc}</textarea></details></div>')
     first_sv = items[0]["sv"]
     cap = (f'We just won a {year} HomePowerRebate Award as one of the Top 3 {LABEL[first_sv].title()} Installers in {items[0]["city"]}! '
            f'Thank you to every customer who took the time to leave us a {items[0]["rating"]:.1f}-star review. https://homepowerrebate.com{prof}').replace("&", "&amp;").replace('"', "&quot;")

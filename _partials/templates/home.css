@@ -388,3 +388,11 @@ html[data-country="US"] .tpl-home .hm-col-us, html[data-country="US"] .tpl-home 
   .tpl-home .hm-mx td::before { content: attr(data-label); display: block; font-size: 13px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); }
   .tpl-home .hm-mx td a { font-size: 18px; white-space: normal; }
 }
+
+/* Awards banner (2026-12-04): slim strip above the hero linking the 2026 Best Installers winners page. */
+.tpl-home .hm-awards { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 12px; padding: 10px 16px; background: var(--amber-bright); color: var(--ink); font-size: 15px; line-height: 1.4; text-align: center; text-decoration: none; }
+.tpl-home .hm-awards:hover { background: var(--amber); color: var(--paper); }
+.tpl-home .hm-awards-tag { padding: 2px 10px; border-radius: 999px; background: var(--ink); color: var(--paper); font-size: 13px; font-weight: 700; }
+.tpl-home .hm-awards-go { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 700px) { .tpl-home .hm-awards { font-size: 14px; } }
+html[data-country] .tpl-home main.layout-home > .hm-awards { order: -1; }

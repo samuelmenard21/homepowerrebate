@@ -87,7 +87,8 @@ def build(name, x):
     caption = (f"We won a 2026 HomePowerRebate Award! 🏆 {ONE} picked from Google reviews. "
                f"Thank you to every customer who left us a {a['rating']:.1f}-star review! {win_url}")
     subject = f"🏆 You won! {name} is a {HEAD}"
-    med = f"The typical {city} company has about {int(a['median'])}. " if a["median"] else ""
+    # only brag about the median when the winner is above it (a winner with 55 reviews in a city that typically has 107 reads badly)
+    med = f"The typical {city} company has about {int(a['median'])}. " if a["median"] and a["reviews"] >= a["median"] else ""
     from urllib.parse import quote
     alt = f"HomePowerRebate.com 2026 Award Winner: {HEAD.lower()}"
     code = (f'<a href="{win_url}" rel="noopener"><img src="{SITE}/assets/awards/shield-{sv}-2026.png" width="150" height="162" alt="{alt}" style="border:0"></a>')
@@ -127,7 +128,7 @@ def build(name, x):
 <td align="center" style="padding:14px 6px;color:#0a2a2e"><b style="font-size:24px">1 of {a['n']}</b><br><span style="font-size:13px">picked in {e(city)}</span></td></tr></table></td></tr>
 <tr><td class="pg tx" bgcolor="#faf7f2" style="background:#faf7f2;padding:24px 28px 8px;color:#0a2a2e;font-size:17px;line-height:1.55">
 <p style="margin:0 0 6px">Hi {e(name)} team,</p>
-<p style="margin:0 0 6px">Customers pick winners here, not us: we ranked every installer on Google reviews. Nobody paid and nobody applied. {med}You have {a['reviews']:,}. {rest_inline}</p>
+<p style="margin:0 0 6px">Customers pick winners here, not us: we ranked every installer on Google reviews. Nobody paid and nobody applied. {med}{('You have ' + format(a['reviews'], ',') + '. ') if med else ''}{rest_inline}</p>
 <h2 class="hd" style="margin:20px 0 4px;font-family:Georgia,serif;font-size:26px;color:#08363f">Three things to do today (5 minutes)</h2>
 <p class="mu" style="margin:0 0 14px;font-size:15px;color:#4a5f62">Homeowners check reviews and badges before they call.</p>
 {step("1", "Post it on Facebook", "One click opens Facebook with your winner page ready to share. Paste the caption below and press Post. Your badge image is attached to this email if you also want it on Instagram.", ("Share on Facebook", fb))}
@@ -144,7 +145,7 @@ def build(name, x):
 </td></tr></table></td></tr></table></body></html>'''
 
     plain = (f"You won! {name} is a {HEAD}.{also}\n\n"
-             f"Hi {name} team,\n\nCustomers pick winners here, not us: we ranked every installer on Google reviews. Nobody paid and nobody applied. {med}You have {a['reviews']:,} at {a['rating']:.1f} stars.\n\n"
+             f"Hi {name} team,\n\nCustomers pick winners here, not us: we ranked every installer on Google reviews. Nobody paid and nobody applied. {med}You have {a['reviews']:,} Google reviews at {a['rating']:.1f} stars.\n\n"
              f"THREE THINGS TO DO TODAY (5 minutes)\n\n"
              f"1) Post it on Facebook. One click opens Facebook with your winner page ready:\n   {fb}\n   Caption to paste:\n   {caption}\n   (Your badge image is attached if you also want Instagram.)\n\n"
              f"2) Put the badge on your website. Paste this into an HTML or custom code block on your home page or footer:\n   {code}\n   Or open {prof} and press Copy badge.\n\n"

@@ -85,66 +85,69 @@ def build(name, x):
                f"Thank you to every customer who left us a {a['rating']:.1f}-star review! {win_url}")
     subject = f"🏆 You won! {name} is a Top 3 {TRADE} Installer in {city}"
     med = f"The typical {city} company has about {int(a['median'])}. " if a["median"] else ""
-    web_person = ("mailto:?subject=" + re.sub(r"\s", "%20", f"Please add our 2026 award badge to the website") + "&body="
-                  + re.sub(r"\s", "%20", f"Hi, we won a 2026 HomePowerRebate Award. Could you add our badge to the website (home page or footer)? Open {prof} then press Copy badge and paste it in. Thanks!"))
-    rest = ""
+    from urllib.parse import quote
+    alt = f"HomePowerRebate.com 2026 Award Winner: top 3 {trade} installers in {city}"
+    code = (f'<a href="{win_url}" rel="noopener"><img src="{SITE}/assets/awards/shield-{sv}-2026.png" width="150" height="162" alt="{alt}" style="border:0"></a>')
+    fb = "https://www.facebook.com/sharer/sharer.php?u=" + quote(win_url, safe="")
+    gsearch = "https://www.google.com/search?q=" + quote(f"{name} {city}")
+    web_person = ("mailto:?subject=" + quote("Please add our 2026 award badge to the website") + "&body="
+                  + quote(f"Hi, we won a 2026 HomePowerRebate Award. Please add this badge to the home page or footer and link it. Paste this code into an HTML or custom code block:\n\n{code}\n\nThanks!"))
+    rest_inline = ""
     if more > 0:
         extra = [f"{SING[v['sv']].title()} in {v['city']}" for v in x["awards"] if v is not a]
-        rest = f'<p style="margin:0 0 18px;font-size:16px;line-height:1.5;color:#0a2a2e"><b>You also won:</b> {e(", ".join(extra))}. Each one has its own badge on your winner page.</p>'
+        rest_inline = f"<b>You also won:</b> {e(', '.join(extra))}. Each has its own badge on your badge page."
 
     def step(icon, title, body, button=None):
         btn = (f'<p style="margin:12px 0 0"><a href="{button[1]}" style="display:inline-block;background:#d4751c;color:#ffffff;text-decoration:none;font-weight:700;'
                f'font-size:16px;padding:12px 22px;border-radius:999px">{button[0]}</a></p>') if button else ""
-        return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;background:#ffffff;border:1px solid #e3dacb;border-radius:14px"><tr>'
-                f'<td width="64" valign="top" style="padding:18px 0 18px 18px;font-size:34px;line-height:1">{icon}</td>'
-                f'<td valign="top" style="padding:16px 18px 18px 10px;color:#0a2a2e;font-size:16px;line-height:1.5"><b style="font-family:Georgia,serif;font-size:20px;color:#08363f">{title}</b><br>{body}{btn}</td></tr></table>')
+        return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" class="card" bgcolor="#ffffff" style="margin:0 0 14px;background:#ffffff;border:1px solid #e3dacb;border-radius:14px"><tr>'
+                f'<td width="64" valign="top" style="padding:18px 0 18px 18px;font-size:30px;line-height:1;color:#d4751c;font-family:Georgia,serif;font-weight:700">{icon}</td>'
+                f'<td valign="top" class="tx" style="padding:16px 18px 18px 10px;color:#0a2a2e;font-size:16px;line-height:1.5"><b class="hd" style="font-family:Georgia,serif;font-size:20px;color:#08363f">{title}</b><br>{body}{btn}</td></tr></table>')
 
-    cap_box = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:6px 0 18px"><tr><td style="background:#fff3e2;border:2px dashed #e88a2e;'
+    cap_box = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:6px 0 18px"><tr><td class="cap" bgcolor="#fff3e2" style="background:#fff3e2;border:2px dashed #e88a2e;'
                f'border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.5;color:#0a2a2e"><b style="color:#a4540a">Your ready-made caption (copy it, post it):</b><br>{e(caption)}</td></tr></table>')
 
-    body = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(subject)}</title></head>
-<body style="margin:0;padding:0;background:#faf7f2;font-family:Arial,Helvetica,sans-serif">
-<div style="display:none;max-height:0;overflow:hidden;color:#faf7f2">Your customers picked you. Your badge is attached and ready to post.</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#faf7f2"><tr><td align="center" style="padding:18px 10px">
-<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#faf7f2">
-<tr><td style="background:#08363f;border-radius:18px 18px 0 0;padding:22px 28px 0;color:#fff;font-size:15px;letter-spacing:.04em">
+    body = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="supported-color-schemes" content="light dark"><style>:root{{color-scheme:light dark;supported-color-schemes:light dark}}@media (prefers-color-scheme:dark){{.pg{{background:#0e1c1f!important}}.card{{background:#17292c!important;border-color:#2c4448!important}}.tx{{color:#efe9de!important}}.mu{{color:#a9bdbb!important}}.hd{{color:#ffd9ae!important}}.cap{{background:#33220f!important;border-color:#e88a2e!important;color:#f6e7d2!important}}.cap b{{color:#ffc27a!important}}.code{{background:#0a1416!important;color:#cfe0dd!important}}.lk{{color:#7fd0dc!important}}.bd{{background:#17292c!important}}}}</style><title>{e(subject)}</title></head>
+<body class="pg" bgcolor="#faf7f2" style="margin:0;padding:0;background:#faf7f2;font-family:Arial,Helvetica,sans-serif">
+<div style="display:none;max-height:0;overflow:hidden;color:#faf7f2">Three one-click steps: post it, put it on your website, add it to Google. 5 minutes.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" class="pg" bgcolor="#faf7f2" style="background:#faf7f2"><tr><td align="center" style="padding:18px 10px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" class="pg" bgcolor="#faf7f2" style="width:100%;max-width:600px;background:#faf7f2">
+<tr><td bgcolor="#08363f" style="background:#08363f;border-radius:18px 18px 0 0;padding:22px 28px 0;color:#fff;font-size:15px;letter-spacing:.04em">
 <b style="font-family:Georgia,serif;font-size:20px">Home<span style="color:#e88a2e">Power</span>Rebate</b> &nbsp;<span style="color:#cfe0dd">presents the 2026 Best Installers</span></td></tr>
-<tr><td align="center" style="background:#08363f;padding:10px 28px 6px"><img src="cid:att0" width="180" alt="2026 Award Winner badge: Top 3 {e(trade)} installers in {e(city)}" style="display:block;border:0"></td></tr>
-<tr><td align="center" style="background:#08363f;padding:6px 28px 30px;color:#fff">
+<tr><td align="center" bgcolor="#08363f" style="background:#08363f;padding:10px 28px 6px"><img src="cid:att0" width="180" alt="2026 Award Winner badge: Top 3 {e(trade)} installers in {e(city)}" style="display:block;border:0"></td></tr>
+<tr><td align="center" bgcolor="#08363f" style="background:#08363f;padding:6px 28px 30px;color:#ffffff">
 <div style="font-family:Georgia,serif;font-size:46px;line-height:1.05;font-weight:700">You won! 🏆</div>
 <div style="margin-top:10px;font-size:19px;line-height:1.35;color:#ffd9ae"><b>{e(name)}</b><br>Top 3 {e(TRADE)} Installer in {e(city)}{e(also)}</div></td></tr>
-<tr><td style="background:#e88a2e;padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<tr><td bgcolor="#e88a2e" style="background:#e88a2e;padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
 <td align="center" style="padding:14px 6px;color:#0a2a2e;border-right:1px solid #f4b574"><b style="font-size:24px">{a['rating']:.1f}★</b><br><span style="font-size:13px">Google rating</span></td>
 <td align="center" style="padding:14px 6px;color:#0a2a2e;border-right:1px solid #f4b574"><b style="font-size:24px">{a['reviews']:,}</b><br><span style="font-size:13px">Google reviews</span></td>
 <td align="center" style="padding:14px 6px;color:#0a2a2e"><b style="font-size:24px">1 of {a['n']}</b><br><span style="font-size:13px">picked in {e(city)}</span></td></tr></table></td></tr>
-<tr><td style="background:#faf7f2;padding:26px 28px 8px;color:#0a2a2e;font-size:17px;line-height:1.55">
-<p style="margin:0 0 14px">Hi {e(name)} team,</p>
-<p style="margin:0 0 14px">I'm Sam from HomePowerRebate, North America's home energy rebate guide. Every month, homeowners in {n_loc} cities across Canada and the US use us to find out which heat pump, solar and battery rebates they can claim, and which local companies to call.</p>
-<p style="margin:0 0 14px">This year we ranked every installer by Google reviews. Nobody paid and nobody applied. {med}You have {a['reviews']:,}, and that put you in the top three. <b>Your customers did the voting.</b></p>
-{rest}
-<h2 style="margin:22px 0 12px;font-family:Georgia,serif;font-size:26px;color:#08363f">Show it off. Each one takes about a minute.</h2>
-{step("🌐", "Your website", "Open your winner page, press <b>Copy badge</b>, then paste it into Wix, Squarespace, WordPress or GoDaddy. No code. Home page or footer works great.", ("Get my website badge", prof))}
-<p style="margin:-4px 0 16px;font-size:14px"><a href="{web_person}" style="color:#0d4f5c">Someone else runs your site? Forward this to them in one click.</a></p>
-{step("📘", "Facebook and 📸 Instagram", "Your square badge image is <b>attached to this email</b>. Save it, post it, paste the caption below. That's it.")}
+<tr><td class="pg tx" bgcolor="#faf7f2" style="background:#faf7f2;padding:24px 28px 8px;color:#0a2a2e;font-size:17px;line-height:1.55">
+<p style="margin:0 0 6px">Hi {e(name)} team,</p>
+<p style="margin:0 0 6px">Customers pick winners here, not us: we ranked every installer on Google reviews. Nobody paid and nobody applied. {med}You have {a['reviews']:,}. {rest_inline}</p>
+<h2 class="hd" style="margin:20px 0 4px;font-family:Georgia,serif;font-size:26px;color:#08363f">Three things to do today (5 minutes)</h2>
+<p class="mu" style="margin:0 0 14px;font-size:15px;color:#4a5f62">Homeowners check reviews and badges before they call.</p>
+{step("1", "Post it on Facebook", "One click opens Facebook with your winner page ready to share. Paste the caption below and press Post. Your badge image is attached to this email if you also want it on Instagram.", ("Share on Facebook", fb))}
 {cap_box}
-{step("📍", "Your Google Maps profile", "On Google, search your company name while signed in, then tap <b>Add update</b>, add the badge image and paste the caption. It shows right on your Maps listing, where customers are looking.", ("Open my Google profile", "https://business.google.com/"))}
-<p style="margin:18px 0 14px">Also works on a truck wrap, a quote, an invoice, or your email signature.</p>
-<p style="margin:0 0 14px">If you post it, <b>reply and tell me where</b>. I'd love to say thanks.</p>
-<p style="margin:0 0 14px">Curious who else won? All {wins} wins in {n_cities} cities are here: <a href="{SITE}/installers/awards/2026/" style="color:#0d4f5c">{SITE}/installers/awards/2026/</a></p>
-<p style="margin:0 0 14px">Congrats again to the whole crew,<br><b>Sam Menard</b><br>President, HomePowerRebate</p>
-<p style="margin:22px 0 28px;font-size:13px;line-height:1.5;color:#4a5f62">If anything on your listing needs a tweak, reply and I'll fix it right away. If you'd rather not be listed, say the word and I'll remove you the same day.</p>
+{step("2", "Put the badge on your website", "Paste this code into an HTML or custom code block on your home page or footer. It links back to your winner page.", ("Open my badge page (one-tap Copy badge)", prof))}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:-4px 0 6px"><tr><td class="code" bgcolor="#f1ece2" style="background:#f1ece2;border-radius:10px;padding:12px 14px;font-family:Consolas,Menlo,monospace;font-size:12px;line-height:1.45;color:#0a2a2e;word-break:break-all">{e(code)}</td></tr></table>
+<p style="margin:0 0 16px;font-size:15px"><a href="{web_person}" class="lk" style="color:#0d4f5c;font-weight:700">Someone else runs your website? Email them this code in one click.</a></p>
+{step("3", "Add it to your Google profile", "Search your company name on Google while signed in to your business account. Tap <b>Add update</b>, add the badge image and paste the same caption. It shows on Google Maps, where customers compare you.", ("Search my company on Google", gsearch))}
+<h2 class="hd" style="margin:22px 0 8px;font-family:Georgia,serif;font-size:22px;color:#08363f">Then reply "posted"</h2>
+<p style="margin:0 0 14px">Reply with the link to your post or page so I can say thanks. It takes ten seconds.</p>
+<p class="mu" style="margin:0 0 14px;font-size:15px;color:#4a5f62">Also works on a truck wrap, a quote, an invoice or your email signature. All {wins} wins in {n_cities} cities: <a href="{SITE}/installers/awards/2026/" class="lk" style="color:#0d4f5c">see the winners</a>. HomePowerRebate is the home energy rebate guide homeowners in {n_loc} cities across Canada and the US use to find rebates and local companies.</p>
+<p style="margin:0 0 14px">Congrats to the whole crew,<br><b>Sam Menard</b><br>President, HomePowerRebate</p>
+<p class="mu" style="margin:22px 0 28px;font-size:13px;line-height:1.5;color:#4a5f62">If anything on your listing needs a tweak, reply and I'll fix it right away. If you'd rather not be listed, say the word and I'll remove you the same day.</p>
 </td></tr></table></td></tr></table></body></html>'''
 
     plain = (f"You won! {name} is a Top 3 {TRADE} Installer in {city}.{also}\n\n"
-             f"Hi {name} team,\n\nI'm Sam from HomePowerRebate, North America's home energy rebate guide. Every month, homeowners in {n_loc} cities across Canada and the US use us "
-             f"to find out which heat pump, solar and battery rebates they can claim, and which local companies to call.\n\n"
-             f"This year we ranked every installer by Google reviews. Nobody paid and nobody applied. {med}You have {a['reviews']:,} at {a['rating']:.1f} stars, and that put you in the top three. Your customers did the voting.\n\n"
-             f"SHOW IT OFF (each takes about a minute)\n\n"
-             f"1) Your website: open your winner page, press Copy badge, paste it into Wix, Squarespace, WordPress or GoDaddy. No code.\n   {prof}\n\n"
-             f"2) Facebook and Instagram: the square badge image is attached. Save it, post it, paste this caption:\n   {caption}\n\n"
-             f"3) Your Google Maps profile: on Google, search your company name while signed in, tap Add update, add the badge image and paste the caption.\n   https://business.google.com/\n\n"
-             f"If you post it, reply and tell me where. I'd love to say thanks.\n\nAll {wins} wins in {n_cities} cities: {SITE}/installers/awards/2026/\n\n"
-             f"Congrats again to the whole crew,\nSam Menard\nPresident, HomePowerRebate\n\n"
+             f"Hi {name} team,\n\nCustomers pick winners here, not us: we ranked every installer on Google reviews. Nobody paid and nobody applied. {med}You have {a['reviews']:,} at {a['rating']:.1f} stars.\n\n"
+             f"THREE THINGS TO DO TODAY (5 minutes)\n\n"
+             f"1) Post it on Facebook. One click opens Facebook with your winner page ready:\n   {fb}\n   Caption to paste:\n   {caption}\n   (Your badge image is attached if you also want Instagram.)\n\n"
+             f"2) Put the badge on your website. Paste this into an HTML or custom code block on your home page or footer:\n   {code}\n   Or open {prof} and press Copy badge.\n\n"
+             f"3) Add it to your Google profile. Search your company name on Google while signed in, tap Add update, add the badge image and paste the caption:\n   {gsearch}\n\n"
+             f"Then reply \"posted\" with the link so I can say thanks.\n\nAll {wins} wins in {n_cities} cities: {SITE}/installers/awards/2026/\n\n"
+             f"Congrats to the whole crew,\nSam Menard\nPresident, HomePowerRebate\n\n"
              f"If anything on your listing needs a tweak, reply and I'll fix it right away. If you'd rather not be listed, say the word and I'll remove you the same day.\n")
     return subject, body, plain, sv
 

@@ -28,6 +28,9 @@ YEAR = "2026"
 MIN_COMPANIES, MIN_REVIEWS, MIN_RATING, WINNERS = 8, 50, 4.5, 3
 CATS = {"heat-pump": ("Heat pumps", "heat pump installers"), "battery": ("Home batteries", "home battery installers"), "solar": ("Solar", "solar installers")}
 SINGULAR = {"heat-pump": "Heat pump", "battery": "Home battery", "solar": "Solar"}
+MIN_SERVICE_MENTIONS = 5  # the company's own site must mention the service this often (Oct 2026 scan), unless a hand review says ok
+EVIDENCE = Path(__file__).resolve().parent.parent / "data" / "awards" / "service-evidence.json"
+REVIEWS = Path(__file__).resolve().parent.parent / "data" / "awards" / "service-reviews.json"
 MAIN_OUTREACH = Path("/Users/sammenard/Downloads/Powerrebate/outreach")
 e = html.escape
 BASE = "/installers/awards/2026/"
@@ -48,7 +51,36 @@ def site_ok():
     return ok
 
 
+def _domain(u):
+    from urllib.parse import urlparse
+    h = urlparse(u if "//" in (u or "") else "//" + (u or "")).netloc.lower()
+    return h[4:] if h.startswith("www.") else h
+
+
+def _norm(name):
+    import re
+    n = re.sub(r"[^a-z0-9 ]", "", name.lower().replace("&", " and "))
+    return " ".join(re.sub(r"\b(inc|ltd|llc|corp|co|limited|incorporated)\b", "", n).split())
+
+
+def service_ok(r, sv, evidence, reviews):
+    """Why this company may not win the category, or '' if its own website shows the service. A hand review (ok / mismatch) wins."""
+    dom = _domain(r["website"])
+    rev = reviews.get(f"{dom}|{sv}")
+    if rev and rev.get("verdict") == "ok":
+        return ""
+    if rev and rev.get("verdict") == "mismatch":
+        return "hand review: does not offer this service"
+    ev = evidence.get(dom)
+    if not dom or not ev or not ev.get("loaded"):
+        return "website not checked, no evidence it offers this service"
+    n = (ev.get("counts") or {}).get(sv, 0)
+    return "" if n >= MIN_SERVICE_MENTIONS else f"website mentions {sv.replace('-', ' ')} {n} time{'s' if n != 1 else ''}"
+
+
 def pick():
+    evidence = json.loads(EVIDENCE.read_text(encoding="utf-8")) if EVIDENCE.exists() else {}
+    reviews = json.loads(REVIEWS.read_text(encoding="utf-8")) if REVIEWS.exists() else {}
     rows = [r for r in br.load_rows() if r["service"] in CATS]
     sup, sites, hubs = suppressed_emails(), site_ok(), br.city_hubs()
     groups = defaultdict(list)
@@ -70,7 +102,9 @@ def pick():
             why = ("fewer than %d reviews" % MIN_REVIEWS if r["reviews"] < MIN_REVIEWS else "rating under %.1f" % MIN_RATING if r["rating"] < MIN_RATING
                    else "on the suppression list" if (r["email"] or "").strip().lower() in sup
                    else "no working phone or website" if not (r["phone"] or sites.get((r["name"], r["city"])))
-                   else "")
+                   else service_ok(r, sv, evidence, reviews))
+            if not why and any(_norm(r["name"]) == _norm(x["name"]) or (_domain(r["website"]) and _domain(r["website"]) == _domain(x["website"])) for x, _ in elig):
+                why = "same company listed twice"
             (skipped if why else elig).append((r, why))
         if len(elig) < WINNERS:
             audit.append({"service": sv, "region": region, "city": label, "result": "no award", "reason": f"only {len(elig)} eligible companies"})

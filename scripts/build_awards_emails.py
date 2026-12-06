@@ -2,10 +2,10 @@
 """Awards 2026 winner emails, v2 (2026-12-06): a fun HTML email per winning company. SENDS NOTHING.
 
 Reads data/awards/2026.json (winners) and the ranking rows (city median reviews). Writes, under data/awards/emails/:
-  <n>-<slug>.html   the HTML email (inline CSS, tables; the shield is an inline attachment, cid:att0)
+  <n>-<slug>.htm    the HTML email (.htm on purpose: the nav/footer restamp rewrites every .html file under the repo) (inline CSS, tables; the shield is an inline attachment, cid:att0)
   <n>-<slug>.txt    the plain-text alternative
   index.tsv         to, subject, html, txt, shield png, share png, already-contacted flag, awards
-  preview.html      the first email, ready to open in a browser (images point at the local assets)
+  preview.htm       the first email, ready to open in a browser (images point at the local assets)
   skipped.tsv       companies not emailed and why (junk address, suppressed, blocked, no profile page)
 Gmail drafts remove remote images, so each draft attaches the shield inline (cid:att0) and the square social image as a normal
 attachment (att1): save it, post it on Facebook or Instagram. No price or 'free' wording (house rule for installer emails).
@@ -165,9 +165,9 @@ def main():
         n += 1
         subject, body, plain, sv = build(name, x)
         stem = f"{n:03d}-{slugify(name)}"
-        (OUT / f"{stem}.html").write_text(body, encoding="utf-8")
+        (OUT / f"{stem}.htm").write_text(body, encoding="utf-8")
         (OUT / f"{stem}.txt").write_text(plain, encoding="utf-8")
-        idx.append([em, subject, f"{stem}.html", f"{stem}.txt", f"assets/awards/shield-{sv}-2026.png", f"assets/awards/share-{sv}-2026.png",
+        idx.append([em, subject, f"{stem}.htm", f"{stem}.txt", f"assets/awards/shield-{sv}-2026.png", f"assets/awards/share-{sv}-2026.png",
                     "already-contacted" if em in sent else "", "; ".join(f"{SING[a['sv']]} {a['city']}" for a in x["awards"])])
     with (OUT / "index.tsv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, delimiter="\t")
@@ -179,7 +179,7 @@ def main():
         w.writerows(skipped)
     if idx:
         first = (OUT / idx[0][2]).read_text(encoding="utf-8").replace("cid:att0", "../../../" + idx[0][4])
-        (OUT / "preview.html").write_text(first, encoding="utf-8")
+        (OUT / "preview.htm").write_text(first, encoding="utf-8")
     from collections import Counter
     print(len(idx), "emails;", sum(1 for r in idx if r[6]), "already contacted by outreach;", len(skipped), "skipped:", dict(Counter(s[3] for s in skipped)))
 

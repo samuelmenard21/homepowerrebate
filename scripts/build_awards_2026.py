@@ -31,6 +31,7 @@ SINGULAR = {"heat-pump": "Heat pump", "battery": "Home battery", "solar": "Solar
 MIN_SERVICE_MENTIONS = 5  # the company's own site must mention the service this often (Oct 2026 scan), unless a hand review says ok
 EVIDENCE = Path(__file__).resolve().parent.parent / "data" / "awards" / "service-evidence.json"
 REVIEWS = Path(__file__).resolve().parent.parent / "data" / "awards" / "service-reviews.json"
+DISCOVERED = Path(__file__).resolve().parent.parent / "data" / "awards" / "discovered-candidates.json"
 CITIES = Path(__file__).resolve().parent.parent / "data" / "awards" / "2026-cities.json"
 MAIN_OUTREACH = Path("/Users/sammenard/Downloads/Powerrebate/outreach")
 e = html.escape
@@ -83,6 +84,9 @@ def pick():
     evidence = json.loads(EVIDENCE.read_text(encoding="utf-8")) if EVIDENCE.exists() else {}
     reviews = json.loads(REVIEWS.read_text(encoding="utf-8")) if REVIEWS.exists() else {}
     rows = [r for r in br.load_rows() if r["service"] in CATS]
+    if DISCOVERED.exists():  # extra companies found by scripts/discover_award_candidates.py for lists with fewer than three winners
+        known = {(r["service"], r["region"], r["city"], r["name"]) for r in rows}
+        rows += [r for r in json.loads(DISCOVERED.read_text(encoding="utf-8")) if (r["service"], r["region"], r["city"], r["name"]) not in known]
     sup, sites, hubs = suppressed_emails(), site_ok(), br.city_hubs()
     groups = defaultdict(list)
     for r in rows:

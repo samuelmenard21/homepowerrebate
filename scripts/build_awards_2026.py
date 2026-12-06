@@ -12,6 +12,7 @@ September 2026; refresh them (Places lookup) before announcing and rerun this sc
 Usage: python3 scripts/build_awards_2026.py, then python3 scripts/post_steps.py"""
 import html
 import json
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -29,6 +30,7 @@ MIN_COMPANIES, MIN_REVIEWS, MIN_RATING, WINNERS = 8, 50, 4.5, 3
 CATS = {"heat-pump": ("Heat pumps", "heat pump installers"), "battery": ("Home batteries", "home battery installers"), "solar": ("Solar", "solar installers")}
 SINGULAR = {"heat-pump": "Heat pump", "battery": "Home battery", "solar": "Solar"}
 MIN_SERVICE_MENTIONS = 5  # the company's own site must mention the service this often (Oct 2026 scan), unless a hand review says ok
+MIN_STRICT_MENTIONS = 4  # strict battery or heat pump terms on the company's own site (see award_service_scan.STRICT)
 EVIDENCE = Path(__file__).resolve().parent.parent / "data" / "awards" / "service-evidence.json"
 REVIEWS = Path(__file__).resolve().parent.parent / "data" / "awards" / "service-reviews.json"
 DISCOVERED = Path(__file__).resolve().parent.parent / "data" / "awards" / "discovered-candidates.json"
@@ -76,7 +78,13 @@ def service_ok(r, sv, evidence, reviews):
     ev = evidence.get(dom)
     if not dom or not ev or not ev.get("loaded"):
         return "website not checked, no evidence it offers this service"
-    n = (ev.get("counts") or {}).get(sv, 0)
+    counts = ev.get("counts") or {}
+    if sv in ("battery", "heat-pump"):  # bare "battery" is a car battery; "hvac" or "furnace" is not a heat pump: use the strict count
+        n = counts.get(sv + "-strict")
+        if n is None:
+            return "website not checked with the strict service test"
+        return "" if n >= MIN_STRICT_MENTIONS else f"website mentions {sv.replace('-', ' ')} work {n} time{'s' if n != 1 else ''}"
+    n = counts.get(sv, 0)
     return "" if n >= MIN_SERVICE_MENTIONS else f"website mentions {sv.replace('-', ' ')} {n} time{'s' if n != 1 else ''}"
 
 
@@ -87,6 +95,8 @@ def pick():
     if DISCOVERED.exists():  # extra companies found by scripts/discover_award_candidates.py for lists with fewer than three winners
         known = {(r["service"], r["region"], r["city"], r["name"]) for r in rows}
         rows += [r for r in json.loads(DISCOVERED.read_text(encoding="utf-8")) if (r["service"], r["region"], r["city"], r["name"]) not in known]
+    # Some ranking rows are a same-named city in another country or state (Kingston, Jamaica; Cambridge, UK; Niagara Falls, NY): the address must name the region
+    rows = [r for r in rows if not r.get("address") or re.search(r",\s*" + r["region"].upper() + r"\b", r["address"])]
     sup, sites, hubs = suppressed_emails(), site_ok(), br.city_hubs()
     groups = defaultdict(list)
     for r in rows:

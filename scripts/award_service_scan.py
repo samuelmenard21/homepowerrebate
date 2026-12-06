@@ -52,6 +52,11 @@ SERVICE = {
     "heat-pump": r"heat ?pumps?|mini-?splits?|ductless|\bhvac\b|air[- ]source|geothermal|ground[- ]source|furnace|air conditioning",
     "insulation": r"insulat|spray ?foam|attic|blown[- ]in|cellulose|weatherization|weatherisation|air ?seal",
 }
+# stricter proof used by the awards (added 2026-12-06): bare "battery" is a car battery and "hvac" or "furnace" is not a heat pump
+STRICT = {
+    "battery-strict": r"powerwall|home batter|solar batter|battery (?:storage|backup|system|bank)|backup batter|energy storage|storage batter|enphase|sonnen|pwrcell|franklin ?wh|whole[- ]home backup",
+    "heat-pump-strict": r"heat ?pumps?|mini-?splits?|ductless|air[- ]source|geothermal|ground[- ]source",
+}
 # what a non-installer looks like; counted in the title, meta description, headings and company name
 LOOKS = {
     "advisor": r"energy advisor|energy auditor|energy audit|energuide|home energy (?:assessment|rating|evaluation)|energy consultant|hers rater|home energy score",
@@ -116,6 +121,8 @@ def count_groups(text, hrefs):
     """Mentions of each service/look group in visible text and in link paths."""
     out = {}
     for k, pat in SERVICE.items():
+        out[k] = len(re.findall(pat, text, re.I)) + 3 * len(re.findall(pat, hrefs, re.I))
+    for k, pat in STRICT.items():
         out[k] = len(re.findall(pat, text, re.I)) + 3 * len(re.findall(pat, hrefs, re.I))
     return out
 

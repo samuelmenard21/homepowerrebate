@@ -31,6 +31,7 @@ SINGULAR = {"heat-pump": "Heat pump", "battery": "Home battery", "solar": "Solar
 MIN_SERVICE_MENTIONS = 5  # the company's own site must mention the service this often (Oct 2026 scan), unless a hand review says ok
 EVIDENCE = Path(__file__).resolve().parent.parent / "data" / "awards" / "service-evidence.json"
 REVIEWS = Path(__file__).resolve().parent.parent / "data" / "awards" / "service-reviews.json"
+CITIES = Path(__file__).resolve().parent.parent / "data" / "awards" / "2026-cities.json"
 MAIN_OUTREACH = Path("/Users/sammenard/Downloads/Powerrebate/outreach")
 e = html.escape
 BASE = "/installers/awards/2026/"
@@ -86,6 +87,16 @@ def pick():
     groups = defaultdict(list)
     for r in rows:
         groups[(r["service"], r["region"], r["city"])].append(r)
+    # Solar and battery work often go together, so a company ranked in either list can win either category if its website shows that work
+    # (evidence is checked per category in service_ok). Only the city lists from the first selection are kept, so the number of winners stays the same.
+    keep = json.loads(CITIES.read_text(encoding="utf-8"))["cities"]
+    for sv, other in (("solar", "battery"), ("battery", "solar")):
+        for key in {(rg, ct) for (s_, rg, ct) in list(groups) if s_ in (sv, other)}:
+            have = {r["name"] for r in groups.get((sv, *key), [])}
+            extra = [dict(r, service=sv) for r in groups.get((other, *key), []) if r["name"] not in have]
+            if extra:
+                groups[(sv, *key)] = groups.get((sv, *key), []) + extra
+    groups = {k: v for k, v in groups.items() if k[0] == "heat-pump" or f"{k[1]}|{br.display_name(k[2])}" in keep[k[0]] or f"{k[1]}|{k[2]}" in keep[k[0]]}
     out = {sv: [] for sv in CATS}
     audit = []
     counted = {}

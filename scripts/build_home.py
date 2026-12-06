@@ -221,12 +221,26 @@ def sheet(r):
     </aside>'''
 
 
+def awards_banner():
+    """Big awards banner above the hero (2026-12-06). Counts come from data/awards/2026.json so they cannot drift."""
+    d = json.loads((ROOT / "data" / "awards" / "2026.json").read_text(encoding="utf-8"))
+    wins = sum(len(c["winners"]) for v in d["winners"].values() for c in v)
+    cities = len({(c["region"], c["slug"]) for v in d["winners"].values() for c in v})
+    y = d["year"]
+    shields = "".join(f'<img src="/assets/awards/shield-{sv}-{y}.svg" width="150" height="156" alt="{y} Award Winner badge for {lab}">' for sv, lab in (("battery", "home batteries"), ("heat-pump", "heat pumps"), ("solar", "solar")))
+    return (f'<section class="hm-awards" aria-label="{y} Best Installers awards"><div class="hm-awards-in"><div class="hm-awards-copy">'
+            f'<span class="hm-awards-tag">{y} Awards</span><h2 class="hm-awards-h">The Best Installers of {y} are here</h2>'
+            f'<p class="hm-awards-text">{wins} award wins in {cities} cities. Your neighbours left the reviews, and these are the companies they loved most. Nobody paid to be on the list.</p>'
+            f'<a class="hm-awards-go" href="/installers/awards/{y}/">Find the winners in your city</a></div>'
+            f'<div class="hm-awards-shields">{shields}</div></div></section>')
+
+
 def hero(regs, total, picker):
     default = regs[0]
     popular = " ".join(f'<a href="{u}">{n}</a>' for u, n in [("/ca/on/toronto/", "Toronto"), ("/ca/bc/vancouver/", "Vancouver"), ("/ca/ab/calgary/", "Calgary"), ("/us/ma/boston/", "Boston"),
                                                              ("/us/ca/los-angeles/", "Los Angeles"), ("/us/co/denver/", "Denver")])  # the biggest cities we cover
     return f'''<!-- HOME-HERO-START -->
-<a class="hm-awards" href="/installers/awards/2026/"><span class="hm-awards-tag">2026 Awards</span> <span class="hm-awards-text">The Best Installers of 2026 are here. Meet the top three in your city.</span> <span class="hm-awards-go">See the winners</span></a>
+{awards_banner()}
 <section class="hm-hero" aria-labelledby="hm-h1">
   <div class="hm-wrap hm-hero-grid">
     <div class="hm-hero-copy">

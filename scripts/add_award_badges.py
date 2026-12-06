@@ -21,8 +21,10 @@ ANCHORS = [r"<!-- PROFILE-PHOTO-START -->", r'<aside class="ip-programs"', r'<se
 
 
 def block(items, year, prof):
-    badges = "".join(f'<a href="/installers/awards/{year}/{i["sv"]}/#{i["slug"]}"><img src="/assets/awards/shield-{i["sv"]}-{year}.svg" width="84" height="87" alt="Award Winner {year}: {LABEL[i["sv"]]} installers in {i["city"]}"></a>' for i in items)
-    lines = "".join(f'<p style="margin:4px 0 0">One of the top 3 {LABEL[i["sv"]]} installers in {i["city"]}, picked from {i["companies"]} companies ranked by Google reviews. '
+    """The public panel is a clean banner: shield, headline, one line saying how it was chosen. The how-to-show-it tools (copy badge, email to
+    a web person, social caption) are for the owner and live in a collapsed 'Own this company?' section; the winner email carries the same."""
+    badges = "".join(f'<a href="/installers/awards/{year}/{i["sv"]}/#{i["slug"]}"><img src="/assets/awards/shield-{i["sv"]}-{year}.svg" width="140" height="145" alt="Award Winner {year}: {LABEL[i["sv"]]} installers in {i["city"]}"></a>' for i in items)
+    lines = "".join(f'<p class="aw-band-p">One of the top 3 {LABEL[i["sv"]]} installers in {i["city"]}, picked from {i["companies"]} companies ranked by Google reviews. '
                     f'<a href="/installers/awards/{year}/{i["sv"]}/#{i["slug"]}">See all the {i["city"]} winners</a>.</p>' for i in items)
     first = items[0]
     # Link-back target: the winners page (indexable), not the noindex profile. The pasted badge uses the PNG, which every site builder accepts (SVG is often refused).
@@ -33,31 +35,31 @@ def block(items, year, prof):
     esc = badge.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     mail_body = (f"Hi,\n\nWe were named one of the top 3 {LABEL[sv0]} installers in {city0} in the {year} HomePowerRebate Best Installers awards. "
                  f"Could you add the badge below to our website (home page or footer is perfect)? It links to {target}\n\n"
-                 f"Easiest way: open {{prof_url}}, press the Copy badge button, then paste it into the page editor where you want it.\n\n"
+                 f"Easiest way: open {{prof_url}}, open the Own this company section, press the Copy badge button, then paste it into the page editor where you want it.\n\n"
                  f"Or paste this code into an HTML block:\n{badge}\n")
     mailto = "mailto:?subject=" + quote(f"Please add our {year} award badge to the website") + "&body=" + quote(mail_body.replace("{prof_url}", "https://homepowerrebate.com" + prof))
     copy_js = ("var d=document.getElementById('award-badge-copy'),b=this,h=d.innerHTML;function done(ok){b.textContent=ok?'Copied! Now paste it into your website':'Press Ctrl+C (or Cmd+C) to copy';if(window.gtag&&ok)gtag('event','award_badge_copy',{page_path:location.pathname})}"
                "function sel(){var r=document.createRange();r.selectNodeContents(d);var s=getSelection();s.removeAllRanges();s.addRange(r);var ok=false;try{ok=document.execCommand('copy')}catch(e){}if(ok)s.removeAllRanges();done(ok)}"
                "if(navigator.clipboard&&window.ClipboardItem){navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([h],{type:'text/html'}),'text/plain':new Blob([d.querySelector('a').href],{type:'text/plain'})})]).then(function(){done(true)},sel)}else{sel()}")
     btn = "display:inline-block;margin:8px 8px 0 0;padding:12px 18px;border:0;border-radius:999px;background:#0d4f5c;color:#fff;font:700 15px 'Inter Tight',sans-serif;cursor:pointer;text-decoration:none"
-    snippet = (f'<div style="margin-top:12px;padding:14px;background:#fff;border:1px solid #d9d0c1;border-radius:12px"><b>Show it on your website. No coding.</b>'
+    snippet = (f'<b>Show it on your website. No coding.</b>'
                f'<p style="margin:6px 0">1. Press <b>Copy badge</b>. 2. Open your website editor (Wix, Squarespace, WordPress, GoDaddy and others). 3. Paste it where you want it, like your home page or footer. It also works pasted into an email signature.</p>'
                f'<div id="award-badge-copy" style="display:inline-block;padding:6px;background:#fff">{badge}</div><br>'
                f'<button type="button" style="{btn}" onclick="{copy_js}">Copy badge</button>'
                f'<a href="{mailto}" style="{btn.replace("#0d4f5c", "#d4751c")}">Email this to my web person</a>'
                f'<a href="/assets/awards/shield-{sv0}-{year}.png" download style="{btn.replace("#0d4f5c", "#6b8e7f")}">Download the image</a>'
                f'<details style="margin-top:10px"><summary style="cursor:pointer">For web developers: the HTML code</summary>'
-               f'<textarea readonly rows="4" style="width:100%;font:12px monospace" onclick="this.select()">{esc}</textarea></details></div>')
+               f'<textarea readonly rows="4" style="width:100%;font:12px monospace" onclick="this.select()">{esc}</textarea></details>')
     first_sv = items[0]["sv"]
     cap = (f'We just won a {year} HomePowerRebate Award as one of the Top 3 {LABEL[first_sv].title()} Installers in {items[0]["city"]}! '
            f'Thank you to every customer who took the time to leave us a {items[0]["rating"]:.1f}-star review. https://homepowerrebate.com{prof}').replace("&", "&amp;").replace('"', "&quot;")
     png = "".join(f'<a href="/assets/awards/share-{i["sv"]}-{year}.png" download style="margin-right:12px">Download the {LABEL[i["sv"]]} badge (PNG)</a>' for i in items)
-    snippet += (f'<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600">Share it on social media</summary>'
-                f'<p style="margin:6px 0">Save the badge image, then post it with this caption on Facebook, Instagram, LinkedIn or your Google Business Profile. The same image works in an email signature or on a quote.</p>'
+    snippet += (f'<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600">Share it on Facebook, Instagram and your Google Maps profile</summary>'
+                f'<p style="margin:6px 0">Save the square image, then post it with this caption on Facebook, Instagram or LinkedIn. For your Google Maps profile: search your company name on Google while signed in, tap Add update, add the image and paste the caption. The same image works in an email signature or on a quote.</p>'
                 f'<p style="margin:6px 0">{png}</p><textarea readonly rows="4" style="width:100%;font:13px sans-serif" onclick="this.select()">{cap}</textarea></details>')
-    return (f'{S}<section aria-label="Award winner {year}" style="display:flex;gap:16px;align-items:center;margin:18px 0;padding:16px 18px;background:#f5efe5;'
-            f'border:1px solid #d9d0c1;border-radius:14px;flex-wrap:wrap"><div style="display:flex;gap:8px">{badges}</div>'
-            f'<div style="flex:1;min-width:220px"><b style="font-family:Fraunces,Georgia,serif;font-size:20px">{year} Award Winner</b>{lines}{snippet}</div></section>{E_}\n')
+    return (f'{S}<section class="aw-panel" aria-label="Award winner {year}"><div class="aw-band-shields">{badges}</div>'
+            f'<div><span class="aw-band-k">{year} Award Winner</span><b class="aw-band-t">Top-rated in {items[0]["city"]}</b>{lines}'
+            f'<details class="aw-kit" id="badge"><summary>Own this company? Get your badge</summary><div class="aw-kit-in">{snippet}</div></details><script>if(location.hash==="#badge"){{var k=document.getElementById("badge");if(k){{k.open=true;k.scrollIntoView()}}}}</script></div></section>{E_}\n')
 
 
 def main():

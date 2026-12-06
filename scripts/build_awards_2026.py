@@ -117,7 +117,7 @@ def pick():
             if not why and any(_norm(r["name"]) == _norm(x["name"]) or (_domain(r["website"]) and _domain(r["website"]) == _domain(x["website"])) for x, _ in elig):
                 why = "same company listed twice"
             (skipped if why else elig).append((r, why))
-        if len(elig) < WINNERS:
+        if len(elig) < 1:  # a city with one or two verified companies gets one or two winners (rule changed 2026-12-06)
             audit.append({"service": sv, "region": region, "city": label, "result": "no award", "reason": f"only {len(elig)} eligible companies"})
             continue
         top = [r for r, _ in elig[:WINNERS]]
@@ -188,8 +188,8 @@ def main():
              'Do not share this page.</p></div>')
     names = {r["code"]: r for r in regions_mod.REGIONS}
     rules = (f'<ol class="aw-steps"><li><b>Rank by Google reviews</b>Every city page ranks local installers by Google rating, weighted by how many reviews they have. A company with hundreds of good reviews ranks above one with a handful.</li>'
-             f'<li><b>Check the basics</b>At least {MIN_COMPANIES} ranked companies in the city. A winner has {MIN_REVIEWS}+ Google reviews, a rating of {MIN_RATING:.1f} or better, and a working phone or website. If one fails, the next takes its place.</li>'
-             f'<li><b>Top {WINNERS} win</b>Three equal winners, listed alphabetically, because the scores at the top are often very close. Nobody pays, applies or buys anything. Money never changes a ranking.</li></ol>'
+             f'<li><b>Check the basics</b>At least {MIN_COMPANIES} ranked companies in the city. A winner has {MIN_REVIEWS}+ Google reviews, a rating of {MIN_RATING:.1f} or better, and a working phone or website. The company\'s own website must show that it does this work. If one fails, the next takes its place, and a city with fewer than three qualifying companies has fewer winners.</li>'
+             f'<li><b>Up to {WINNERS} win</b>Up to three equal winners, listed alphabetically, because the scores at the top are often very close. Nobody pays, applies or buys anything. Money never changes a ranking.</li></ol>'
              f"<p>Ratings and review counts are from Google Maps, from {e(when)}.</p>")
     sp_rows = ""
     for rg in sorted({rg for sv in special.values() for rg in sv}, key=lambda k: (names[k]["country"] != "ca", names[k]["name"])):
@@ -198,11 +198,11 @@ def main():
     sp = ('<h2 class="aw-sec">Most reviewed in each province and state</h2><p>A simple count, not a score: the company with the most Google reviews, among those rated '
           f'{MIN_RATING:.1f} or better.</p><div class="table-wrap"><table class="hub-table"><thead><tr><th>Region</th>' + "".join(f"<th>{e(v[0])}</th>" for v in CATS.values())
           + f"</tr></thead><tbody>{sp_rows}</tbody></table></div>")
-    faqs = [("How are the winners chosen?", f"The top {WINNERS} companies on each city's ranking in each category, using the same score as the city pages (Google rating weighted by review count), among companies with at least {MIN_REVIEWS} reviews and a {MIN_RATING:.1f} rating or better."),
+    faqs = [("How are the winners chosen?", f"Up to {WINNERS} companies per city and category: the highest on each city's ranking whose own website shows that work, using the same score as the city pages (Google rating weighted by review count), among companies with at least {MIN_REVIEWS} reviews and a {MIN_RATING:.1f} rating or better."),
             ("Can a company pay to win or to rank higher?", "No. Nobody pays to enter, to win or to rank higher, and nobody has to apply. There is nothing to buy."),
-            ("Why three winners and not one?", "Because the scores at the top are often very close. A tiny gap in a rating is not a good reason to name one company the best, so the top three are all winners, listed in alphabetical order."),
+            ("Why three winners and not one?", "Because the scores at the top are often very close. A tiny gap in a rating is not a good reason to name one company the best, so up to three are winners, listed in alphabetical order. Where fewer than three companies qualified, there are fewer winners."),
             ("I think my company's rating or listing is wrong. What can I do?", "Email hello@homepowerrebate.com. Ratings and review counts come from Google Maps, so a fix to your Google listing shows up in the next refresh. If you do not want to be listed, we remove you the same day."),
-            ("Why is my city missing?", f"A city needs at least {MIN_COMPANIES} ranked companies in a category before we name winners, and at least {WINNERS} of them must meet the review and rating tests.")]
+            ("Why is my city missing?", f"A city needs at least {MIN_COMPANIES} ranked companies in a category before we name winners, and at least one of them must meet the review, rating and service tests.")]
     # one record per city across categories, for the finder and the city index
     cmap = {}
     for sv, cs in out.items():
@@ -224,7 +224,7 @@ def main():
               f'<script>var AW={json.dumps(cmap, ensure_ascii=False, separators=(",", ":"))};(function(){{var s=document.getElementById("aw-city"),o=document.getElementById("aw-result");'
               'function x(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[c]})}'
               's.addEventListener("change",function(){var d=AW[s.value];if(!d){o.innerHTML="";return}var h="<div class=\\"aw-cities\\" style=\\"margin-top:6px\\">";'
-              'for(var sv in d.cats){var c=d.cats[sv];h+="<div class=\\"aw-city\\"><h4>Best "+x(c.label.toLowerCase())+" installers in "+x(d.label)+"</h4><small>Top 3, in alphabetical order</small><ol>";'
+              'for(var sv in d.cats){var c=d.cats[sv];h+="<div class=\\"aw-city\\"><h4>Best "+x(c.label.toLowerCase())+" installers in "+x(d.label)+"</h4><small>Winners, in alphabetical order</small><ol>";'
               'c.winners.forEach(function(w){h+="<li>"+(w.p?"<a href=\\""+x(w.p)+"\\">"+x(w.n)+"</a>":x(w.n))+"<span><b>"+w.r.toFixed(1)+"\\u2605</b> "+w.c.toLocaleString("en-US")+" reviews</span></li>"});'
               'h+="</ol><p style=\\"margin:10px 0 0\\"><a href=\\""+x(c.ranking)+"\\">See the full ranking</a></p></div>"}'
               'o.innerHTML=h+"</div>";if(window.gtag)gtag("event","awards_city_view",{city:s.value})})})();</script>')
@@ -235,7 +235,7 @@ def main():
     shields = "".join(f'<a href="{BASE}{sv}/"><img src="/assets/awards/shield-{sv}-{YEAR}.svg" width="220" height="228" alt="Award Winner {YEAR} badge for {e(CATS[sv][0].lower())}"></a>' for sv in ("battery", "heat-pump", "solar"))
     hero = (f'<section class="hero aw-hero"><div class="wrap"><div class="aw-hero-grid"><div><span class="aw-eyebrow">And the winners are...</span>'
             f'<h1 class="aw-h1">The {YEAR} <em>Best Installers</em></h1>'
-            f'<p class="aw-lead">Your neighbours left the reviews. These are the companies they loved most. Nobody paid to be here. Pick your city to meet your top three.</p></div>'
+            f'<p class="aw-lead">Your neighbours left the reviews. These are the companies they loved most. Nobody paid to be here. Pick your city to meet your winners.</p></div>'
             f'<div class="aw-shields">{shields}</div></div>'
             f'<div class="aw-stats"><div><b>{total_w:,}</b><span>award wins</span></div><div><b>{honoured:,}</b><span>companies honoured</span></div>'
             f'<div><b>{n_cities}</b><span>cities</span></div><div><b>{n_reviews:,}</b><span>Google reviews read</span></div></div></div></section>')
@@ -285,7 +285,7 @@ def main():
                         f'<div><label for="aw-jump">Jump to your city</label>'
                         f'<select id="aw-jump" onchange="if(this.value)location.hash=this.value">'
                         f'<option value="">Choose your city...</option>{jump}</select></div></div>')
-        body += '<h2 class="aw-sec">The winners</h2><p class="aw-sub">Three equal winners in every city, in alphabetical order.</p>'
+        body += '<h2 class="aw-sec">The winners</h2><p class="aw-sub">Up to three equal winners in every city, in alphabetical order.</p>'
         for rg, cl in region_groups(cs):
             body += f'<h3 id="{rg["code"]}" style="margin:28px 0 12px">{e(rg["name"])}</h3><div class="aw-cities">'
             for c in cl:
@@ -296,7 +296,7 @@ def main():
                  f"In {close} of them the third and fourth place were within 0.02 of each other, which is why we do not rank the winners against each other. "
                  f"In {repl} cities a company that would have placed in the top {WINNERS} was skipped because it failed a test, and the next one took its place.</p>")
         write(f"{BASE}{sv}/", f"Best {SINGULAR[sv]} Installers {YEAR}: Award Winners by City", f"The best-reviewed {plural} in your city for {YEAR}, picked from Google reviews. Nobody pays to win.",
-              f"Best {SINGULAR[sv]} installers {YEAR}", "Your neighbours' favourites", "The three your neighbours rated highest in each city. Find yours.",
+              f"Best {SINGULAR[sv]} installers {YEAR}", "Your neighbours' favourites", "The companies your neighbours rated highest in each city. Find yours.",
               [("Installers", "/installers/"), ("Awards " + YEAR, BASE), (label, None)], body, faqs[:4])
     for sv, cs in out.items():
         print(sv, len(cs), "cities,", sum(len(c["winners"]) for c in cs), "winners,", sum(1 for c in cs if c["replaced"]), "cities with a skipped company")

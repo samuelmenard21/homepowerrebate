@@ -20,20 +20,27 @@ BLOCK_RE = re.compile(re.escape(S) + r".*?" + re.escape(E_) + r"\n?", re.S)
 ANCHORS = [r"<!-- PROFILE-PHOTO-START -->", r'<aside class="ip-programs"', r'<section class="ip-kind">']
 
 
+def phrase(i, cap=True):
+    """'One of the top 3 heat pump installers in X' when the city has three winners, else 'A top-rated heat pump installer in X'."""
+    lab, city = LABEL[i["sv"]], i["city"]
+    s = f"one of the top 3 {lab} installers in {city}" if i.get("n", 3) >= 3 else f"a top-rated {lab} installer in {city}"
+    return s[0].upper() + s[1:] if cap else s
+
+
 def block(items, year, prof):
     """The public panel is a clean banner: shield, headline, one line saying how it was chosen. The how-to-show-it tools (copy badge, email to
     a web person, social caption) are for the owner and live in a collapsed 'Own this company?' section; the winner email carries the same."""
     badges = "".join(f'<a href="/installers/awards/{year}/{i["sv"]}/#{i["slug"]}"><img src="/assets/awards/shield-{i["sv"]}-{year}.svg" width="140" height="145" alt="Award Winner {year}: {LABEL[i["sv"]]} installers in {i["city"]}"></a>' for i in items)
-    lines = "".join(f'<p class="aw-band-p">One of the top 3 {LABEL[i["sv"]]} installers in {i["city"]}, picked from {i["companies"]} companies ranked by Google reviews. '
+    lines = "".join(f'<p class="aw-band-p">{phrase(i)}, picked from {i["companies"]} companies ranked by Google reviews. '
                     f'<a href="/installers/awards/{year}/{i["sv"]}/#{i["slug"]}">See all the {i["city"]} winners</a>.</p>' for i in items)
     first = items[0]
     # Link-back target: the winners page (indexable), not the noindex profile. The pasted badge uses the PNG, which every site builder accepts (SVG is often refused).
     sv0, city0 = first["sv"], first["city"]
     target = f"https://homepowerrebate.com/installers/awards/{year}/{sv0}/#{first['slug']}"
-    alt = f"HomePowerRebate.com {year} Award Winner: top 3 {LABEL[sv0]} installers in {city0}"
+    alt = f"HomePowerRebate.com {year} Award Winner: {phrase(first, False)}"
     badge = (f'<a href="{target}" rel="noopener"><img src="https://homepowerrebate.com/assets/awards/shield-{sv0}-{year}.png" width="150" height="162" alt="{alt}" style="border:0"></a>')
     esc = badge.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-    mail_body = (f"Hi,\n\nWe were named one of the top 3 {LABEL[sv0]} installers in {city0} in the {year} HomePowerRebate Best Installers awards. "
+    mail_body = (f"Hi,\n\nWe were named {phrase(first, False)} in the {year} HomePowerRebate Best Installers awards. "
                  f"Could you add the badge below to our website (home page or footer is perfect)? It links to {target}\n\n"
                  f"Easiest way: open {{prof_url}}, open the Own this company section, press the Copy badge button, then paste it into the page editor where you want it.\n\n"
                  f"Or paste this code into an HTML block:\n{badge}\n")
@@ -51,7 +58,7 @@ def block(items, year, prof):
                f'<details style="margin-top:10px"><summary style="cursor:pointer">For web developers: the HTML code</summary>'
                f'<textarea readonly rows="4" style="width:100%;font:12px monospace" onclick="this.select()">{esc}</textarea></details>')
     first_sv = items[0]["sv"]
-    cap = (f'We just won a {year} HomePowerRebate Award as one of the Top 3 {LABEL[first_sv].title()} Installers in {items[0]["city"]}! '
+    cap = (f'We just won a {year} HomePowerRebate Award as {phrase(items[0], False)}! '
            f'Thank you to every customer who took the time to leave us a {items[0]["rating"]:.1f}-star review. https://homepowerrebate.com{prof}').replace("&", "&amp;").replace('"', "&quot;")
     png = "".join(f'<a href="/assets/awards/share-{i["sv"]}-{year}.png" download style="margin-right:12px">Download the {LABEL[i["sv"]]} badge (PNG)</a>' for i in items)
     snippet += (f'<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600">Share it on Facebook, Instagram and your Google Maps profile</summary>'
@@ -88,7 +95,7 @@ def main():
         for c in cities:
             for w in c["winners"]:
                 if w["profile"] and a.only in w["profile"]:
-                    by[w["profile"]].append({"sv": sv, "city": c["city"], "slug": c["slug"], "companies": c["companies"], "rating": w["rating"]})
+                    by[w["profile"]].append({"sv": sv, "city": c["city"], "slug": c["slug"], "companies": c["companies"], "rating": w["rating"], "n": len(c["winners"])})
     done = missing = 0
     for prof, items in by.items():
         f = ROOT / prof.strip("/") / "index.html"

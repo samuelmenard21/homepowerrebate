@@ -65,7 +65,7 @@ for sv, cs in d["winners"].items():
             x["profile"] = x["profile"] or w["profile"]
             key = (sv, c["city"])
             if not any((a["sv"], a["city"]) == key for a in x["awards"]):
-                x["awards"].append({"sv": sv, "city": c["city"], "slug": c["slug"], "rating": w["rating"], "reviews": w["reviews"], "median": med, "n": c["companies"]})
+                x["awards"].append({"sv": sv, "city": c["city"], "slug": c["slug"], "rating": w["rating"], "reviews": w["reviews"], "median": med, "n": c["companies"], "nw": len(c["winners"])})
 
 
 def slugify(s):
@@ -81,12 +81,15 @@ def build(name, x):
     prof = SITE + x["profile"] + "#badge"
     more = len(x["awards"]) - 1
     also = f" (and {more} more win{'s' if more > 1 else ''}, see below)" if more > 0 else ""
-    caption = (f"We won a 2026 HomePowerRebate Award! 🏆 One of the Top 3 {TRADE} Installers in {city}, picked from Google reviews. "
+    top3 = a["nw"] >= 3
+    HEAD = f"Top 3 {TRADE} Installer in {city}" if top3 else f"Top-Rated {TRADE} Installer in {city}"
+    ONE = f"One of the Top 3 {TRADE} Installers in {city}," if top3 else f"A Top-Rated {TRADE} Installer in {city},"
+    caption = (f"We won a 2026 HomePowerRebate Award! 🏆 {ONE} picked from Google reviews. "
                f"Thank you to every customer who left us a {a['rating']:.1f}-star review! {win_url}")
-    subject = f"🏆 You won! {name} is a Top 3 {TRADE} Installer in {city}"
+    subject = f"🏆 You won! {name} is a {HEAD}"
     med = f"The typical {city} company has about {int(a['median'])}. " if a["median"] else ""
     from urllib.parse import quote
-    alt = f"HomePowerRebate.com 2026 Award Winner: top 3 {trade} installers in {city}"
+    alt = f"HomePowerRebate.com 2026 Award Winner: {HEAD.lower()}"
     code = (f'<a href="{win_url}" rel="noopener"><img src="{SITE}/assets/awards/shield-{sv}-2026.png" width="150" height="162" alt="{alt}" style="border:0"></a>')
     fb = "https://www.facebook.com/sharer/sharer.php?u=" + quote(win_url, safe="")
     gsearch = "https://www.google.com/search?q=" + quote(f"{name} {city}")
@@ -114,10 +117,10 @@ def build(name, x):
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" class="pg" bgcolor="#faf7f2" style="width:100%;max-width:600px;background:#faf7f2">
 <tr><td bgcolor="#08363f" style="background:#08363f;border-radius:18px 18px 0 0;padding:22px 28px 0;color:#fff;font-size:15px;letter-spacing:.04em">
 <b style="font-family:Georgia,serif;font-size:20px">Home<span style="color:#e88a2e">Power</span>Rebate</b> &nbsp;<span style="color:#cfe0dd">presents the 2026 Best Installers</span></td></tr>
-<tr><td align="center" bgcolor="#08363f" style="background:#08363f;padding:10px 28px 6px"><img src="cid:att0" width="180" alt="2026 Award Winner badge: Top 3 {e(trade)} installers in {e(city)}" style="display:block;border:0"></td></tr>
+<tr><td align="center" bgcolor="#08363f" style="background:#08363f;padding:10px 28px 6px"><img src="cid:att0" width="180" alt="2026 Award Winner badge: {e(HEAD)}" style="display:block;border:0"></td></tr>
 <tr><td align="center" bgcolor="#08363f" style="background:#08363f;padding:6px 28px 30px;color:#ffffff">
 <div style="font-family:Georgia,serif;font-size:46px;line-height:1.05;font-weight:700">You won! 🏆</div>
-<div style="margin-top:10px;font-size:19px;line-height:1.35;color:#ffd9ae"><b>{e(name)}</b><br>Top 3 {e(TRADE)} Installer in {e(city)}{e(also)}</div></td></tr>
+<div style="margin-top:10px;font-size:19px;line-height:1.35;color:#ffd9ae"><b>{e(name)}</b><br>{e(HEAD)}{e(also)}</div></td></tr>
 <tr><td bgcolor="#e88a2e" style="background:#e88a2e;padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
 <td align="center" style="padding:14px 6px;color:#0a2a2e;border-right:1px solid #f4b574"><b style="font-size:24px">{a['rating']:.1f}★</b><br><span style="font-size:13px">Google rating</span></td>
 <td align="center" style="padding:14px 6px;color:#0a2a2e;border-right:1px solid #f4b574"><b style="font-size:24px">{a['reviews']:,}</b><br><span style="font-size:13px">Google reviews</span></td>
@@ -140,7 +143,7 @@ def build(name, x):
 <p class="mu" style="margin:22px 0 28px;font-size:13px;line-height:1.5;color:#4a5f62">If anything on your listing needs a tweak, reply and I'll fix it right away. If you'd rather not be listed, say the word and I'll remove you the same day.</p>
 </td></tr></table></td></tr></table></body></html>'''
 
-    plain = (f"You won! {name} is a Top 3 {TRADE} Installer in {city}.{also}\n\n"
+    plain = (f"You won! {name} is a {HEAD}.{also}\n\n"
              f"Hi {name} team,\n\nCustomers pick winners here, not us: we ranked every installer on Google reviews. Nobody paid and nobody applied. {med}You have {a['reviews']:,} at {a['rating']:.1f} stars.\n\n"
              f"THREE THINGS TO DO TODAY (5 minutes)\n\n"
              f"1) Post it on Facebook. One click opens Facebook with your winner page ready:\n   {fb}\n   Caption to paste:\n   {caption}\n   (Your badge image is attached if you also want Instagram.)\n\n"

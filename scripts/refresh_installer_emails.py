@@ -76,6 +76,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--only", help="text file, one business name per line: visit only those businesses (e.g. award winners)")
     a = ap.parse_args()
     codes = None if a.regions == "all" else set(a.regions.split(","))
     bad = (codes or set()) - set(regions.CODES)
@@ -88,6 +89,9 @@ def main():
         for r in csv.DictReader(p.open(encoding="utf-8")):
             if not (r.get("Email") or "").strip() and (r.get("Website") or "").strip():
                 rows.setdefault((norm(r["Business Name"]), norm(r["City"])), r)
+    if a.only:
+        keep = {norm(x) for x in Path(a.only).read_text().splitlines() if x.strip()}
+        rows = {k: v for k, v in rows.items() if k[0] in keep}
     todo = list(rows.values())[: a.limit or None]
     print(f"{len(todo)} businesses with a website and no email (from {len(files)} CSV files)", flush=True)
     found, log = {}, []

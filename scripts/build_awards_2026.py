@@ -110,18 +110,17 @@ def region_groups(cities):
 
 
 def winner_li(w):
-    name = f'<a href="{w["profile"]}">{e(w["name"])}</a>' if w["profile"] else e(w["name"])
-    return f'<li>{name} <span class="muted">{w["rating"]:.1f}★ · {w["reviews"]:,} reviews</span></li>'
+    name = f'<a href="{w["profile"]}">{e(w["name"])}</a>' if w["profile"] else f'<b>{e(w["name"])}</b>'
+    return f'<li>{name}<span><b>{w["rating"]:.1f}★</b> {w["reviews"]:,} reviews</span></li>'
 
 
-def write(path, title, desc, h1, badge, lead, crumbs, body, faqs):
+def write(path, title, desc, h1, badge, lead, crumbs, body, faqs, hero_html=None):
     trail = [("Home", "/")] + [(n, u or path) for n, u in crumbs]
     ld = [kit.breadcrumb_ld(trail), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
-    faq = "<h2>Questions about the awards</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faqs)
-    hero = (f'<section class="hero"><div class="wrap"><div style="font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:#e88a2e">{e(badge)}</div>'
-            f'<h1 style="margin:12px 0 0;font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(40px,6.2vw,72px);line-height:1.04;letter-spacing:-0.03em;color:#ffffff">{e(h1)}</h1>'
-            f'<p style="margin-top:18px">{lead}</p></div></section>')
+    faq = '<h2 class="aw-sec">Questions about the awards</h2>' + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faqs)
+    hero = hero_html or (f'<section class="hero aw-hero"><div class="wrap"><span class="aw-eyebrow">{e(badge)}</span>'
+                         f'<h1 class="aw-h1">{e(h1)}</h1><p class="aw-lead">{lead}</p></div></section>')
     kit.write_page(path, title, desc, kit.ld_scripts(ld), navfooter.render_nav("ca", ""), kit.breadcrumb(trail), hero, None, body + faq,
                    navfooter.render_footer("ca", "", "", path))
     if not LIVE:
@@ -143,17 +142,15 @@ def main():
     draft = ("" if LIVE else f'<div class="callout"><p><strong>Draft, not published.</strong> Ratings were collected in {e(when)} and will be refreshed before the winners are announced. '
              'Do not share this page.</p></div>')
     names = {r["code"]: r for r in regions_mod.REGIONS}
-    rules = (f"<p>Each city page ranks local installers by their Google rating, weighted by how many reviews they have, so a company with hundreds of good reviews ranks above one with a handful. "
-             f"The award goes to the <b>top {WINNERS}</b> in each city and category. Three equal winners, listed in alphabetical order, because the scores at the top are often very close and one company should not be called the best on a tiny difference.</p>"
-             f"<ul><li>The city has at least {MIN_COMPANIES} ranked companies.</li><li>A winner has at least {MIN_REVIEWS} Google reviews and a rating of {MIN_RATING:.1f} or better.</li>"
-             f"<li>Its phone number or website still works, and it has not asked to be removed or to stop hearing from us.</li>"
-             f"<li>If a company does not meet a test, the next one on the ranking takes its place.</li><li>Nobody pays, applies or is asked to buy anything. Money never changes a ranking.</li></ul>"
+    rules = (f'<ol class="aw-steps"><li><b>Rank by Google reviews</b>Every city page ranks local installers by Google rating, weighted by how many reviews they have. A company with hundreds of good reviews ranks above one with a handful.</li>'
+             f'<li><b>Check the basics</b>At least {MIN_COMPANIES} ranked companies in the city. A winner has {MIN_REVIEWS}+ Google reviews, a rating of {MIN_RATING:.1f} or better, and a working phone or website. If one fails, the next takes its place.</li>'
+             f'<li><b>Top {WINNERS} win</b>Three equal winners, listed alphabetically, because the scores at the top are often very close. Nobody pays, applies or buys anything. Money never changes a ranking.</li></ol>'
              f"<p>Ratings and review counts are from Google Maps, from {e(when)}.</p>")
     sp_rows = ""
     for rg in sorted({rg for sv in special.values() for rg in sv}, key=lambda k: (names[k]["country"] != "ca", names[k]["name"])):
         cells = "".join(f'<td>{e(special[sv][rg]["name"])}<br><span class="muted">{e(special[sv][rg]["city"])}, {special[sv][rg]["reviews"]:,} reviews</span></td>' if rg in special[sv] else "<td>n/a</td>" for sv in CATS)
         sp_rows += f"<tr><td>{e(names[rg]['name'])}</td>{cells}</tr>"
-    sp = ('<h2>Most reviewed in each province and state</h2><p>A simple count, not a score: the company with the most Google reviews, among those rated '
+    sp = ('<h2 class="aw-sec">Most reviewed in each province and state</h2><p>A simple count, not a score: the company with the most Google reviews, among those rated '
           f'{MIN_RATING:.1f} or better.</p><div class="table-wrap"><table class="hub-table"><thead><tr><th>Region</th>' + "".join(f"<th>{e(v[0])}</th>" for v in CATS.values())
           + f"</tr></thead><tbody>{sp_rows}</tbody></table></div>")
     faqs = [("How are the winners chosen?", f"The top {WINNERS} companies on each city's ranking in each category, using the same score as the city pages (Google rating weighted by review count), among companies with at least {MIN_REVIEWS} reviews and a {MIN_RATING:.1f} rating or better."),
@@ -176,53 +173,81 @@ def main():
             last = rg["name"]
         opts += f'<option value="{e(k)}">{e(cmap[k]["label"])}, {e(rg["abbr"])}</option>'
     opts += "</optgroup>"
-    finder = (f'<div class="callout" style="padding:22px 24px"><label for="aw-city" style="font-family:Fraunces,Georgia,serif;font-weight:700;font-size:24px;display:block;margin-bottom:10px">Find your city</label>'
-              f'<select id="aw-city" style="width:100%;max-width:460px;min-height:48px;font-size:17px;padding:0 12px;border:1.5px solid #cfdcd9;border-radius:10px;background:#fff"><option value="">Choose your city...</option>{opts}</select>'
-              f'<div id="aw-result" aria-live="polite"></div></div>'
+    finder = (f'<div class="aw-finder"><label for="aw-city">Find your city</label>'
+              f'<select id="aw-city"><option value="">Choose your city...</option>{opts}</select>'
+              f'<div id="aw-result" class="aw-result" aria-live="polite"></div></div>'
               f'<script>var AW={json.dumps(cmap, ensure_ascii=False, separators=(",", ":"))};(function(){{var s=document.getElementById("aw-city"),o=document.getElementById("aw-result");'
               'function x(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[c]})}'
-              's.addEventListener("change",function(){var d=AW[s.value];if(!d){o.innerHTML="";return}var h="<h2 style=\\"margin:22px 0 4px\\">"+x(d.label)+", "+x(d.abbr)+"</h2>";'
-              'for(var sv in d.cats){var c=d.cats[sv];h+="<div style=\\"display:flex;gap:16px;align-items:flex-start;margin:16px 0\\"><img src=\\"/assets/awards/shield-"+sv+"-' + YEAR + '.svg\\" width=\\"84\\" height=\\"87\\" alt=\\"Award Winner ' + YEAR + ' badge\\"><div>'
-              '<h3 style=\\"margin:0 0 6px\\">Best "+x(c.label.toLowerCase())+" installers in "+x(d.label)+"</h3><ul style=\\"margin:0;padding-left:18px\\">";'
-              'c.winners.forEach(function(w){h+="<li>"+(w.p?"<a href=\\""+x(w.p)+"\\">"+x(w.n)+"</a>":x(w.n))+" <span class=\\"muted\\">"+w.r.toFixed(1)+"\\u2605 \\u00b7 "+w.c.toLocaleString("en-US")+" reviews</span></li>"});'
-              'h+="</ul><p style=\\"margin:8px 0 0\\"><a href=\\""+x(c.ranking)+"\\">See the full ranking</a></p></div></div>"}'
-              'o.innerHTML=h;if(window.gtag)gtag("event","awards_city_view",{city:s.value})})})();</script>')
+              's.addEventListener("change",function(){var d=AW[s.value];if(!d){o.innerHTML="";return}var h="<div class=\\"aw-cities\\" style=\\"margin-top:6px\\">";'
+              'for(var sv in d.cats){var c=d.cats[sv];h+="<div class=\\"aw-city\\"><h4>Best "+x(c.label.toLowerCase())+" installers in "+x(d.label)+"</h4><small>Top 3, in alphabetical order</small><ol>";'
+              'c.winners.forEach(function(w){h+="<li>"+(w.p?"<a href=\\""+x(w.p)+"\\">"+x(w.n)+"</a>":x(w.n))+"<span><b>"+w.r.toFixed(1)+"\\u2605</b> "+w.c.toLocaleString("en-US")+" reviews</span></li>"});'
+              'h+="</ol><p style=\\"margin:10px 0 0\\"><a href=\\""+x(c.ranking)+"\\">See the full ranking</a></p></div>"}'
+              'o.innerHTML=h+"</div>";if(window.gtag)gtag("event","awards_city_view",{city:s.value})})})();</script>')
     blurbs = {"heat-pump": "Warm in winter, cool in summer.", "battery": "Lights on when the grid goes off.", "solar": "Sunshine, handled."}
-    trades = "".join(f'<a href="{BASE}{sv}/" style="display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;margin:14px 0"><img src="/assets/awards/shield-{sv}-{YEAR}.svg" width="96" height="100" alt="Award Winner {YEAR} badge for {e(CATS[sv][0].lower())}">'
-                     f'<span><b style="font-size:20px;display:block;color:#08363f">Best {e(SINGULAR[sv].lower())} installers</b>{blurbs[sv]} See every winner.</span></a>' for sv in CATS)
+    n_cities = len(cmap)
+    honoured = len({(c["region"], w["name"]) for v in out.values() for c in v for w in c["winners"]})
+    cities_by_sv = {sv: len(out[sv]) for sv in CATS}
+    shields = "".join(f'<a href="{BASE}{sv}/"><img src="/assets/awards/shield-{sv}-{YEAR}.svg" width="220" height="228" alt="Award Winner {YEAR} badge for {e(CATS[sv][0].lower())}"></a>' for sv in ("battery", "heat-pump", "solar"))
+    hero = (f'<section class="hero aw-hero"><div class="wrap"><div class="aw-hero-grid"><div><span class="aw-eyebrow">And the winners are...</span>'
+            f'<h1 class="aw-h1">The {YEAR} <em>Best Installers</em></h1>'
+            f'<p class="aw-lead">Your neighbours left the reviews. These are the companies they loved most. Nobody paid to be here. Pick your city to meet your top three.</p></div>'
+            f'<div class="aw-shields">{shields}</div></div>'
+            f'<div class="aw-stats"><div><b>{total_w:,}</b><span>award wins</span></div><div><b>{honoured:,}</b><span>companies honoured</span></div>'
+            f'<div><b>{n_cities}</b><span>cities</span></div><div><b>{n_reviews:,}</b><span>Google reviews read</span></div></div></div></section>')
+    # the most-reviewed winners, shown up front so nobody has to hunt for them
+    pool, seen = [], set()
+    for sv, cs in out.items():
+        for c in cs:
+            for w in c["winners"]:
+                pool.append((w["reviews"], sv, c, w))
+    feat = []
+    for sv in ("battery", "heat-pump", "solar"):
+        n = 0
+        for rv, v2, c, w in sorted((x for x in pool if x[1] == sv), key=lambda x: -x[0]):
+            if w["name"] in seen:
+                continue
+            seen.add(w["name"]); feat.append((rv, sv, c, w)); n += 1
+            if n == 2:
+                break
+    stars = "".join(f'<a class="aw-star" href="{BASE}{sv}/#{c["slug"]}"><img src="/assets/awards/shield-{sv}-{YEAR}.svg" width="62" height="64" alt="">'
+                    f'<span><b>{e(w["name"])}</b><small>{e(SINGULAR[sv])} · {e(c["city"])}, {e(names[c["region"]]["abbr"])}<br><em>{w["rating"]:.1f}★</em> from {w["reviews"]:,} Google reviews</small></span></a>' for rv, sv, c, w in feat)
+    trades = "".join(f'<a class="aw-trade" href="{BASE}{sv}/"><img src="/assets/awards/shield-{sv}-{YEAR}.svg" width="150" height="156" alt="Award Winner {YEAR} badge for {e(CATS[sv][0].lower())}">'
+                     f'<b>Best {e(SINGULAR[sv].lower())} installers</b><span>{blurbs[sv]}<br>{cities_by_sv[sv]} cities</span><i>See every winner</i></a>' for sv in ("heat-pump", "battery", "solar"))
     index = ""
     for rg in sorted({cmap[k]["region"] for k in cmap}, key=lambda c: (names[c]["country"] != "ca", names[c]["name"])):
         chips = ""
-        for k in [k for k in order if cmap[k]["region"] == rg]:
+        ks = [k for k in order if cmap[k]["region"] == rg]
+        for k in ks:
             d = cmap[k]
-            first = next(iter(d["cats"]))
-            others = " ".join(f'<a href="{BASE}{sv}/#{d["slug"]}">{e(SINGULAR[sv].lower())}</a>' for sv in d["cats"])
-            chips += f'<li style="margin:4px 0"><b>{e(d["label"])}:</b> {others}</li>'
-        index += f'<h3>{e(names[rg]["name"])}</h3><ul style="columns:2;margin:0 0 8px;padding-left:18px;list-style:disc">{chips}</ul>'
+            others = "".join(f'<a href="{BASE}{sv}/#{d["slug"]}">{e(SINGULAR[sv].lower())}</a>' for sv in d["cats"])
+            chips += f'<li><a href="{BASE}{next(iter(d["cats"]))}/#{d["slug"]}">{e(d["label"])}</a><span>{others}</span></li>'
+        index += f'<div class="aw-region"><h3>{e(names[rg]["name"])} <small>{len(ks)} cities</small></h3><ul>{chips}</ul></div>'
     write(BASE, f"Best Installers {YEAR}: Heat Pump, Solar and Battery Award Winners",
           f"The best-reviewed heat pump, solar and battery installers in your city for {YEAR}, picked from Google reviews. Nobody pays to win.",
           f"The {YEAR} Best Installers", "And the winners are...",
           "Your neighbours left the reviews. These are the companies they loved most. Pick your city to meet them.",
           [("Installers", "/installers/"), ("Awards " + YEAR, None)],
-          draft + finder + f"<h2>Or pick your trade</h2>{trades}<h2>Every winning city</h2>{index}"
-          f"<h2>How we picked the winners</h2>{rules}{sp}", faqs)
+          draft + finder + f'<h2 class="aw-sec">Meet the most-reviewed winners</h2><p class="aw-sub">The winners with the most Google reviews in each trade.</p><div class="aw-stars">{stars}</div>'
+          f'<h2 class="aw-sec">Or pick your trade</h2><div class="aw-trades">{trades}</div>'
+          f'<h2 class="aw-sec">Every winning city</h2><div class="aw-regions">{index}</div>'
+          f'<h2 class="aw-sec">How we picked the winners</h2>{rules}{sp}', faqs, hero_html=hero)
     for sv, (label, plural) in CATS.items():
         cs = out[sv]
         close = sum(1 for c in cs if c["third_vs_fourth_gap"] is not None and c["third_vs_fourth_gap"] < 0.02)
         repl = sum(1 for c in cs if c["replaced"])
         jump = "".join(f'<optgroup label="{e(rg["name"])}">' + "".join(f'<option value="{c["slug"]}">{e(c["city"])}</option>' for c in cl) + "</optgroup>" for rg, cl in region_groups(cs))
-        body = draft + (f'<div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-bottom:8px"><img src="/assets/awards/shield-{sv}-{YEAR}.svg" width="150" height="155" alt="Award Winner {YEAR} badge for {e(label.lower())}">'
-                        f'<div style="flex:1;min-width:240px"><label for="aw-jump" style="font-family:Fraunces,Georgia,serif;font-weight:700;font-size:24px;display:block;margin-bottom:10px">Jump to your city</label>'
-                        f'<select id="aw-jump" onchange="if(this.value)location.hash=this.value" style="width:100%;max-width:420px;min-height:48px;font-size:17px;padding:0 12px;border:1.5px solid #cfdcd9;border-radius:10px;background:#fff">'
+        body = draft + (f'<div class="aw-trade-hero"><img src="/assets/awards/shield-{sv}-{YEAR}.svg" width="170" height="176" alt="Award Winner {YEAR} badge for {e(label.lower())}">'
+                        f'<div><label for="aw-jump">Jump to your city</label>'
+                        f'<select id="aw-jump" onchange="if(this.value)location.hash=this.value">'
                         f'<option value="">Choose your city...</option>{jump}</select></div></div>')
-        body += "<h2>The winners</h2>"
+        body += '<h2 class="aw-sec">The winners</h2><p class="aw-sub">Three equal winners in every city, in alphabetical order.</p>'
         for rg, cl in region_groups(cs):
-            body += f'<h3 id="{rg["code"]}">{e(rg["name"])}</h3><div class="table-wrap"><table class="hub-table"><thead><tr><th>City</th><th>Award winners (alphabetical)</th></tr></thead><tbody>'
+            body += f'<h3 id="{rg["code"]}" style="margin:28px 0 12px">{e(rg["name"])}</h3><div class="aw-cities">'
             for c in cl:
-                body += (f'<tr id="{c["slug"]}"><td><a href="{c["ranking_url"]}"><b>{e(c["city"])}</b></a><br><span class="muted">{c["companies"]} companies ranked</span></td>'
-                         f'<td><ul style="margin:0;padding-left:18px">{"".join(winner_li(w) for w in c["winners"])}</ul></td></tr>')
-            body += "</tbody></table></div>"
-        body += (f"<h2>Why these companies</h2>{rules}<p>For {e(label.lower())}: {len(cs)} cities had enough ranked companies and enough that met the tests. "
+                items = "".join(winner_li(w) for w in c["winners"])
+                body += (f'<div class="aw-city" id="{c["slug"]}"><h4><a href="{c["ranking_url"]}">{e(c["city"])}</a></h4><small>{c["companies"]} companies ranked</small><ol>{items}</ol></div>')
+            body += "</div>"
+        body += (f'<h2 class="aw-sec">Why these companies</h2>{rules}<p>For {e(label.lower())}: {len(cs)} cities had enough ranked companies and enough that met the tests. '
                  f"In {close} of them the third and fourth place were within 0.02 of each other, which is why we do not rank the winners against each other. "
                  f"In {repl} cities a company that would have placed in the top {WINNERS} was skipped because it failed a test, and the next one took its place.</p>")
         write(f"{BASE}{sv}/", f"Best {SINGULAR[sv]} Installers {YEAR}: Award Winners by City", f"The best-reviewed {plural} in your city for {YEAR}, picked from Google reviews. Nobody pays to win.",

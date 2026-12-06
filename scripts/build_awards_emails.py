@@ -77,8 +77,8 @@ def build(name, x):
     sv, city = a["sv"], a["city"]
     trade = SING[sv]
     TRADE = trade.title()
-    win_url = f"{SITE}/installers/awards/2026/{sv}/#{a['slug']}"
     prof = SITE + x["profile"] + "#badge"
+    win_url = SITE + x["profile"]  # badge code, Facebook link and caption point at the company's own profile page (2026-12-06, Sam)
     more = len(x["awards"]) - 1
     also = f" (and {more} more win{'s' if more > 1 else ''}, see below)" if more > 0 else ""
     top3 = a["nw"] >= 3

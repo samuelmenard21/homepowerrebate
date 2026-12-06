@@ -17,12 +17,12 @@ LABEL = {"heat-pump": "heat pump", "battery": "home battery", "solar": "solar"}
 
 
 def box(city, year, cats, names=None):
-    """The big dark band: one shield per category the city has winners in, the three names for the page's own category when known."""
+    """The big dark band: one shield per category the city has winners in, the winners for the page's own category when known."""
     shields = "".join(f'<a href="/installers/awards/{year}/{c}/#{slug}"><img src="/assets/awards/shield-{c}-{year}.svg" width="118" height="122" alt="Award Winner {year}: {LABEL[c]} installers in {city}"></a>' for c, slug in cats)
     links = " &middot; ".join(f'<a href="/installers/awards/{year}/{c}/#{slug}">{LABEL[c]}</a>' for c, slug in cats)
     who = f'<p class="aw-band-p"><b>The winners:</b> {names}.</p>' if names else ""
     return (f'{S}<aside class="aw-band" aria-label="{year} award winners in {city}"><div class="aw-band-shields">{shields}</div><div>'
-            f'<span class="aw-band-k">{year} Best Installers</span><b class="aw-band-t">Meet the top 3 in {city}</b>{who}'
+            f'<span class="aw-band-k">{year} Best Installers</span><b class="aw-band-t">Meet the {year} winners in {city}</b>{who}'
             f'<p class="aw-band-p">See the winners: {links}.</p><a class="aw-band-go" href="/installers/awards/{year}/">See every winning city</a></div></aside>{E_}\n')
 
 

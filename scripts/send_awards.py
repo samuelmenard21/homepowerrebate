@@ -103,6 +103,9 @@ def main():
         sys.exit("Use --test ADDRESS or --send.")
     done = {x["email"].lower() for x in csv.DictReader(LOG.open())} if LOG.exists() else set()
     sup = suppressed()
+    hold = ROOT / "data/awards/hold.txt"  # addresses to check by hand before sending (one per line)
+    if hold.exists():
+        sup |= {x.split("#")[0].strip().lower() for x in hold.read_text().splitlines() if x.split("#")[0].strip()}
     only = {x.strip().lower() for x in o.only.split(",") if x.strip()}
     today = datetime.date.today().isoformat()
     sent_today = sum(1 for x in csv.DictReader(LOG.open()) if x["sent_at"].startswith(today)) if LOG.exists() else 0

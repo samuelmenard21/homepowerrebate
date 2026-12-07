@@ -124,6 +124,25 @@ for _p, _city in _heat_pump_city_pages():
     add(_p, "Find an installer:", (HUB, f"Find a heat pump installer near {_city}"))
 
 
+# Added 2026-12-07: launch of /heat-pump-vs-gas-cost-by-state/ (organic had not recovered; Sam chose to ship).
+# Each parent gets its own anchor, so no exact anchor repeats.
+GAS = "/heat-pump-vs-gas-cost-by-state/"
+for _parent, _anchor in [
+    ("/installers/heat-pump/", "Heat pump vs gas cost in every state"),
+    ("/us/", "Heat pump or gas furnace: yearly cost by state"),
+    ("/us/pa/", "Heat pump vs gas heating cost in Pennsylvania"),
+    ("/us/ma/", "Is a heat pump cheaper than gas in Massachusetts?"),
+    ("/us/ny/", "Heat pump vs gas furnace cost, New York and more"),
+    ("/us/co/", "Heat pump vs gas heating cost in Colorado"),
+    ("/us/vt/", "What a heat pump costs to run versus gas"),
+    ("/us/ca/", "Heat pump vs gas furnace cost in California"),
+    ("/technology/cold-climate-heat-pumps-2026/", "Yearly running cost: heat pump versus gas"),
+    ("/guides/heat-pump-buyers-guide/", "Compare heat pump and gas furnace cost by state"),
+    ("/programs/utility-comparison/", "Heating cost by state, heat pump versus gas"),
+]:
+    add(_parent, "Compare running costs:", (GAS, _anchor))
+
+
 def file_of(path):
     return ROOT / path.strip("/") / "index.html"
 

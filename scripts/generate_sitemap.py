@@ -186,12 +186,35 @@ def _drop_boilerplate(m):
     return " " if (n in BOILERPLATE_MARKERS or n.endswith("-LINK") or n.endswith("-LINKS")) else m.group(0)
 
 
-def visible_digest(h, algo=ALGO):
+def visible_text(h, algo=ALGO):
     if algo >= 2:
         h = _BLOCK.sub(_drop_boilerplate, h)
     h = re.sub(r"<script.*?</script>|<style.*?</style>|<nav.*?</nav>|<footer.*?</footer>|<!--.*?-->", " ", h, flags=re.S)
     h = re.sub(r"<[^>]+>", " ", h)
-    return hashlib.sha1(re.sub(r"\s+", " ", h).strip().encode("utf-8")).hexdigest()[:16]
+    return re.sub(r"\s+", " ", h).strip()
+
+
+def visible_digest(h, algo=ALGO):
+    return hashlib.sha1(visible_text(h, algo).encode("utf-8")).hexdigest()[:16]
+
+
+# A page's <lastmod> moves only when a lot of its text changed (added 2026-12-07, Sam's rule: do not re-date pages for
+# small edits). The state keeps a 48-value MinHash of the page's 4-word phrases as they were when the date last moved;
+# the date moves when the estimated share of shared phrases drops below SIMILARITY_FLOOR. Small edits leave the baseline
+# alone, so slow drift still adds up and eventually crosses the line.
+SIMILARITY_FLOOR = 0.80
+_MH = 48
+
+
+def minhash(text):
+    w = text.lower().split()
+    sh = {" ".join(w[i:i + 4]) for i in range(max(1, len(w) - 3))}
+    sig = [min(int(hashlib.md5(f"{k}|{x}".encode()).hexdigest()[:12], 16) for x in sh) for k in range(_MH)]
+    return sig
+
+
+def similarity(a, b):
+    return sum(x == y for x, y in zip(a, b)) / _MH
 
 
 def content_dates(entries, git_dates):
@@ -212,18 +235,26 @@ def content_dates(entries, git_dates):
             h = open(os.path.join(ROOT, rel_file), encoding="utf-8", errors="ignore").read()
         except OSError:
             continue
-        digest = visible_digest(h)
+        text = visible_text(h)
+        digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
         prev = state.get(rel_file)
         if prev and migrate and prev["h"] == visible_digest(h, 1):
-            prev = {"h": digest, "d": prev["d"]}
+            prev = {"h": digest, "d": prev["d"], "m": prev.get("m")}
         if prev and prev["h"] == digest:
-            d = prev["d"]
+            d, entry = prev["d"], dict(prev)
+            entry.setdefault("m", minhash(text))
+        elif prev and prev.get("m"):
+            if similarity(prev["m"], minhash(text)) < SIMILARITY_FLOOR:
+                d, entry = TODAY, {"h": digest, "d": TODAY, "m": minhash(text)}
+            else:
+                d, entry = prev["d"], prev  # small edit: keep the date and the old baseline
         elif prev:
-            d = TODAY
+            d, entry = prev["d"], {"h": digest, "d": prev["d"], "m": minhash(text)}  # no baseline yet: start one
         else:
             d = git_dates.get(rel_file, TODAY)
+            entry = {"h": digest, "d": d, "m": minhash(text)}
         out[rel_file] = d
-        new_state[rel_file] = {"h": digest, "d": d}
+        new_state[rel_file] = entry
     new_state["__algo"] = ALGO
     json.dump(new_state, open(sp, "w"), indent=0, sort_keys=True)
     return out

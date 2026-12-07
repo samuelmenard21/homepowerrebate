@@ -28,6 +28,11 @@ STATE_REP = {"Alabama": ("Birmingham", 33.52, -86.80), "Alaska": ("Anchorage", 6
  "West Virginia": ("Charleston", 38.35, -81.63), "Wisconsin": ("Milwaukee", 43.04, -87.91), "Wyoming": ("Cheyenne", 41.14, -104.82)}
 
 
+# Canadian cities that have no installer folder (so no entry in city-centres.json) but are in the Canada comparison (added 2026-12-07)
+EXTRA_CITIES = {"sk/saskatoon": (52.13, -106.67), "sk/regina": (50.45, -104.61), "mb/winnipeg": (49.90, -97.14), "mb/brandon": (49.85, -99.95),
+                "qc/montreal": (45.50, -73.57), "qc/quebec-city": (46.81, -71.21)}
+
+
 def fetch(lat, lon):
     url = (f"https://archive-api.open-meteo.com/v1/archive?latitude={lat}&longitude={lon}&start_date={START}&end_date={END}"
            "&hourly=temperature_2m&temperature_unit=fahrenheit&timezone=GMT")
@@ -48,10 +53,12 @@ def main():
     cities = {p: v for p, v in json.loads((ROOT / "data/city-centres.json").read_text()).items()}
     for st, (nm, la, lo) in STATE_REP.items():
         cities[f"/state/{st}/x/"] = [la, lo]
+    for k, (la, lo) in EXTRA_CITIES.items():
+        cities[f"/extra/{k}/x/"] = [la, lo]
     done = json.loads(OUT.read_text()) if OUT.exists() else {}
     seen = set()
     for path, (lat, lon) in cities.items():
-        key = path.strip("/").split("/")[1] + "|state" if path.startswith("/state/") else "/".join(path.strip("/").split("/")[1:3])  # region/city
+        key = path.strip("/").split("/", 1)[1].rsplit("/", 1)[0] if path.startswith("/extra/") else path.strip("/").split("/")[1] + "|state" if path.startswith("/state/") else "/".join(path.strip("/").split("/")[1:3])  # region/city
         if key in seen or key in done:
             continue
         seen.add(key)

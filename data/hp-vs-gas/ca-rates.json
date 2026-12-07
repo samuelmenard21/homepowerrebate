@@ -1,0 +1,42 @@
+{
+ "_note": "Canadian residential energy prices for /ca/heat-pump-vs-gas-cost-by-province/. Every figure below was read on the utility, regulator or government page in `source` on `read_on`. Electricity is the price of the extra kilowatt-hours a heat pump adds (the upper block where a tariff has blocks). Gas is the variable price per GJ (delivery plus transport plus supply plus any riders the page lists), without the fixed monthly charge. Prices are before GST and before PST/QST. To add a province, read its official pages, fill every field, and rerun scripts/build_hp_gas_ca.py. Alberta, Nova Scotia, New Brunswick, PEI, Newfoundland: see `not_compared`.",
+ "read_on": "2026-12-07",
+ "gj_per_therm_inverse": 9.4782,
+ "heat_content_mj_m3": 37.89,
+ "provinces": [
+  {
+   "name": "British Columbia", "ab": "BC", "region": "West", "rep": "bc/vancouver", "calc": "/calculator/bc/",
+   "elec": {"cents": 14.08, "basis": "BC Hydro residential tiered rate, Tier 2 (above 675 kWh in a 30-day period); Tier 1 is 11.87 cents", "effective": "in force when read", "source": "https://www.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/tiered.html"},
+   "gas": {"per_gj": 12.601, "basis": "FortisBC Mainland and Vancouver Island: delivery $8.469 + storage and transport $2.472 + cost of gas $1.660 per GJ", "effective": "July 1, 2026", "source": "https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates", "fixed_month": 12.8, "fixed_basis": "basic charge $0.4216 a day"},
+   "notes": "Kelowna and Penticton homes are served electricity by FortisBC or their city, not BC Hydro, so they are left out of the city list."
+  },
+  {
+   "name": "Saskatchewan", "ab": "SK", "region": "Prairies", "rep": "sk/saskatoon", "calc": "/calculator/sk/",
+   "elec": {"cents": 15.476, "basis": "SaskPower residential standard rate, one energy price for all kWh", "effective": "February 1, 2026", "source": "https://www.saskpower.com/-/media/saskpower/accounts-and-services/rates/service-rates/power-supply-rates/report-rates-residential.pdf"},
+   "gas": {"per_gj": 6.018, "basis": "SaskEnergy Full Service: commodity $0.1264 + delivery $0.1113 per cubic metre, divided by SaskEnergy's stated 0.03950 GJ per cubic metre", "effective": "schedule dated October 1, 2023, still the schedule posted on 2026-12-07", "source": "https://www.saskenergy.com/manage-account/rates/residential-rates", "fixed_month": 26.5, "fixed_basis": "basic monthly charge $26.50"},
+   "notes": ""
+  },
+  {
+   "name": "Manitoba", "ab": "MB", "region": "Prairies", "rep": "mb/winnipeg", "calc": "/calculator/mb/",
+   "elec": {"cents": 9.97, "basis": "Manitoba Hydro residential tariff 2026-01, one energy price for all kWh", "effective": "January 1, 2026", "source": "https://www.hydro.mb.ca/account/rates/residential/"},
+   "gas": {"per_gj": 5.698, "basis": "Manitoba Hydro natural gas: commodity 5.88 + delivery 15.71 cents per cubic metre, at 37.89 MJ per cubic metre (Manitoba Hydro does not state a heat content on its rate page)", "effective": "November 1, 2026", "source": "https://www.hydro.mb.ca/account/rates/residential/", "fixed_month": 14.75, "fixed_basis": "basic monthly charge $14.75"},
+   "notes": ""
+  },
+  {
+   "name": "Ontario", "ab": "ON", "region": "Central", "rep": "on/toronto", "calc": "/calculator/on/",
+   "elec": {"cents": 13.6, "basis": "Tier 2 price 13.2 cents (OEB) + Toronto Hydro variable delivery: transmission 2.241, wholesale market 0.53 and two riders 0.048 and 0.112 cents = 16.131 cents, less the 15.7% Ontario Electricity Rebate", "effective": "November 1, 2026 (OEB, OER); January 1, 2026 (Toronto Hydro)", "source": "https://www.oeb.ca/rates-and-your-bill/electricity-rates", "extra_sources": ["https://www.torontohydro.com/for-home/rates"]},
+   "gas": {"per_gj": 7.33, "basis": "Enbridge Gas (Toronto area, Rate 1), above 170 cubic metres a month: delivery 12.2850 + transportation 5.4818 + cost adjustment 0.8983 + gas supply 9.1080 = 27.773 cents per cubic metre, at 37.89 MJ per cubic metre", "effective": "October 1, 2026", "source": "https://www.enbridgegas.com/ontario/my-account/rates", "extra_sources": ["https://www.oeb.ca/consumer-information-and-protection/natural-gas-rates"], "fixed_month": 27.69, "fixed_basis": "customer charge $27.69 a month"},
+   "notes": "Toronto Hydro and Enbridge's Toronto rates stand in for the province. Hydro One customers pay different delivery charges, and gas rates differ in the Union South, North East and North West zones."
+  },
+  {
+   "name": "Quebec", "ab": "QC", "region": "Central", "rep": "qc/montreal", "calc": "/calculator/qc/",
+   "elec": {"cents": 11.142, "basis": "Hydro-Québec Rate D, energy above 40 kWh a day; the first 40 kWh a day cost 7.065 cents", "effective": "April 1, 2026", "source": "https://www.hydroquebec.com/data/documents-donnees/pdf/electricity-rates.pdf"},
+   "gas": {"per_gj": 15.565, "basis": "Énergir Rate D1, first 30 cubic metres a day: distribution 31.299 + supply 9.510 + transportation 2.165 + load balancing 7.273 + cap-and-trade 8.727 = 58.974 cents per cubic metre, at Énergir's 37.89 MJ per cubic metre", "effective": "December 1, 2026", "source": "https://energir.com/files/energir_common/import/Fichiers/Affaires/Tarif/CST-EN-1dec2026.pdf", "fixed_month": 19.01, "fixed_basis": "basic fee 62.525 cents a day for homes using up to 10,950 cubic metres a year"},
+   "notes": "Énergir serves Montréal and Québec City. Many Quebec homes have no gas at all."
+  }
+ ],
+ "not_compared": [
+  {"name": "Alberta", "why": "Electricity energy is fixed by the Alberta Utilities Commission at 12.02 to 12.06 cents a kWh through December 31, 2026, and ENMAX's Calgary delivery adds about 5.4 cents. The gas delivery riders (ATCO Riders S, T and W) are published as tables we could not read reliably, so the gas side is not verified yet.", "source": "https://www.auc.ab.ca/current-electricity-rates-and-terms-and-conditions/"},
+  {"name": "Nova Scotia, New Brunswick, Prince Edward Island, Newfoundland and Labrador", "why": "Very few homes have piped natural gas, so the usual comparison is against heating oil, and we have no official 2026 oil price to use. Electricity prices we read: Nova Scotia Power 19.128 cents (May 1, 2026), Newfoundland Power 15.587 cents (July 1, 2026) and Maritime Electric 17.84 cents for the first 2,000 kWh a billing period (summary-derived, not yet checked). NB Power's rate page did not load."}
+ ]
+}

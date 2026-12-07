@@ -217,7 +217,7 @@ DOC = f"""<p>Will a heat pump cost less to run than a gas furnace where you live
 <h2 id="faq">Common questions</h2>
 {kit.faq({"faq": FAQ})}
 <p style="font-size:14px;">By <a href="/author/sam-menard/">Sam Menard</a>. Sources, read {READ}: <a href="{R["electricity"]["source"]}" rel="noopener" target="_blank">EIA Electric Power Monthly, table 5.6.B</a>, <a href="{R["gas"]["source"]}" rel="noopener" target="_blank">EIA residential natural gas price</a>, <a href="https://open-meteo.com/en/docs/historical-weather-api" rel="noopener" target="_blank">Open-Meteo historical weather</a>. Natural gas converted at {MCF} therms per thousand cubic feet. We are an independent site.</p>
-<p style="font-size:14px;">Canada is not in this tool yet: provincial rates and tariffs need to be read one utility at a time. For Canadian homes, start with the <a href="/calculator/">rebate calculators</a>.</p>
+<p style="font-size:14px;">Living in Canada? See the <a href="/ca/heat-pump-vs-gas-cost-by-province/">heat pump vs gas furnace cost by province</a>, with 2026 rates for BC, Saskatchewan, Manitoba, Ontario and Quebec.</p>
 <script>{ENGINE}</script>
 <script type="application/json" id="hg-data">{data_js}</script>
 <script>

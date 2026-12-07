@@ -284,6 +284,16 @@ return {{content:[{{type:"text",text:JSON.stringify(out)}}]}}}}}})}}catch(e){{}}
 <!-- HOME-HERO-END -->'''
 
 
+def hp_gas_tool():
+    """Feature strip for the two heat pump vs gas running-cost pages (added 2026-12-07). States no result, so it cannot go stale."""
+    return '''<section class="hm-usfed" aria-labelledby="hm-hpgas-h">
+  <div class="hm-wrap hm-usfed-in">
+    <h2 id="hm-hpgas-h">New: does a heat pump cost less to run than gas?</h2>
+    <p>We counted the hours at every outdoor temperature in each place&rsquo;s winter and priced them with 2026 utility rates. See the yearly cost of a heat pump and a gas furnace, then test your own home. <a href="/ca/heat-pump-vs-gas-cost-by-province/">Canada, by province</a> &middot; <a href="/heat-pump-vs-gas-cost-by-state/">United States, by state</a></p>
+  </div>
+</section>'''
+
+
 def federal():
     """Canada: the shared federal alert box (add_federal_alert.block, FED-ALERT markers, right after HOME-HERO-END, so the
     alert post-step can replace it in place). US: the 25C/25D note from fact general-8."""
@@ -681,7 +691,7 @@ def main():
     faqs = faq_items(regs, total)
     modified = max(x.get("verified_on", "") for x in FACTS.values())
     body = "\n".join([
-        hero(regs, total, picker), federal(), quiz_section(), planning(regs), installers_strip(), powerscore(), region_ledger(regs), changes(), how(regs), guides(), faq(faqs), close(),
+        hero(regs, total, picker), federal(), hp_gas_tool(), quiz_section(), planning(regs), installers_strip(), powerscore(), region_ledger(regs), changes(), how(regs), guides(), faq(faqs), close(),
     ])
     out = (head(regs, total, faqs, modified, keep) + '\n<body class="tpl-home">\n<a class="skip-link" href="#main">Skip to main content</a>\n'
            + sprite() + "\n" + nav + '\n<main id="main" tabindex="-1" class="layout-wide layout-home">\n' + body + "\n</main>\n" + foot + "\n"

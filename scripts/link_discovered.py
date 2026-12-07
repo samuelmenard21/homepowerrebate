@@ -128,19 +128,20 @@ for _p, _city in _heat_pump_city_pages():
 # Each parent gets its own anchor, so no exact anchor repeats.
 GAS = "/heat-pump-vs-gas-cost-by-state/"
 for _parent, _anchor in [
-    ("/installers/heat-pump/", "Heat pump vs gas cost in every state"),
-    ("/us/", "Heat pump or gas furnace: yearly cost by state"),
-    ("/us/pa/", "Heat pump vs gas heating cost in Pennsylvania"),
-    ("/us/ma/", "Is a heat pump cheaper than gas in Massachusetts?"),
-    ("/us/ny/", "Heat pump vs gas furnace cost, New York and more"),
-    ("/us/co/", "Heat pump vs gas heating cost in Colorado"),
-    ("/us/vt/", "What a heat pump costs to run versus gas"),
-    ("/us/ca/", "Heat pump vs gas furnace cost in California"),
     ("/technology/cold-climate-heat-pumps-2026/", "Yearly running cost: heat pump versus gas"),
-    ("/guides/heat-pump-buyers-guide/", "Compare heat pump and gas furnace cost by state"),
     ("/programs/utility-comparison/", "Heating cost by state, heat pump versus gas"),
 ]:
     add(_parent, "Compare running costs:", (GAS, _anchor))
+
+
+# Added 2026-12-07: the Canada version, /ca/heat-pump-vs-gas-cost-by-province/ (BC, SK, MB, ON, QC). One anchor per parent.
+CA_GAS = "/ca/heat-pump-vs-gas-cost-by-province/"
+for _parent, _anchor in [
+    ("/ca/bc/heat-pump/", "Yearly running cost: BC heat pump versus gas"),
+    ("/ca/on/heat-pump/", "Compare heat pump and gas furnace cost in Ontario"),
+    ("/calculator/", "Heat pump vs gas heating cost by province"),
+]:
+    add(_parent, "Compare running costs:", (CA_GAS, _anchor))
 
 
 def file_of(path):

@@ -118,7 +118,7 @@ CSS = """<style>
 .hg-kpi small{color:var(--muted);font-size:13px}
 .hg-charts{display:grid;gap:16px;grid-template-columns:1fr;margin:22px 0}
 .hg-chart{padding:16px;border:1px solid var(--card-rule);border-radius:var(--radius-card);background:#fff}
-.hg-chart h3{margin:0 0 2px;font-size:17px}.hg-chart p{margin:0 0 10px;font-size:14px;color:var(--muted)}
+.hg-chart h2{margin:0 0 2px;font-size:17px}.hg-chart p{margin:0 0 10px;font-size:14px;color:var(--muted)}
 .hg-bar-row{display:grid;grid-template-columns:104px 1fr 64px;gap:8px;align-items:center;margin:6px 0;font-size:14px}
 .hg-bar-track{height:12px;background:#efe8da;border-radius:6px;overflow:hidden}
 .hg-bar-fill{display:block;height:100%;background:var(--green-money);border-radius:6px}.hg-bar-fill.gas{background:var(--amber)}
@@ -173,8 +173,8 @@ DOC = f"""<p>Will a heat pump cost less to run than a gas furnace where you live
 <div class="hg-kpi"><span>Gas wins by the most</span><strong>{e(bot["name"])}</strong><small>{money(-bot["r"]["savings"])} a year more for the heat pump</small></div>
 </div>
 <div class="hg-charts">
-<div class="hg-chart" role="region" aria-label="Five states where the heat pump saves the most"><h3>Heat pump saves the most</h3><p>Yearly running cost, default home.</p><div id="hg-top">{bars(by_sav[:5], "")}</div></div>
-<div class="hg-chart" role="region" aria-label="Five states where gas saves the most"><h3>Gas saves the most</h3><p>How much more the heat pump costs each year.</p><div id="hg-bot">{bars(list(reversed(by_sav[-5:])), "gas")}</div></div>
+<div class="hg-chart" role="region" aria-label="Five states where the heat pump saves the most"><h2>Heat pump saves the most</h2><p>Yearly running cost, default home.</p><div id="hg-top">{bars(by_sav[:5], "")}</div></div>
+<div class="hg-chart" role="region" aria-label="Five states where gas saves the most"><h2>Gas saves the most</h2><p>How much more the heat pump costs each year.</p><div id="hg-bot">{bars(list(reversed(by_sav[-5:])), "gas")}</div></div>
 </div>
 <h2 id="explorer">50-state heating cost explorer</h2>
 <p>Change the home or the equipment and every state updates. The seasonal COP column comes from each state's winter weather, not from a slider.</p>

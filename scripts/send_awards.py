@@ -120,6 +120,8 @@ def main():
             if n >= limit:
                 break
             e = r["to"].lower()
+            if re.match(r"(jobs|careers|hr|recruit|billing|accounting|leadsarchive|abuse|postmaster)@", e):
+                continue  # not a customer-facing inbox
             if e in done or e in sup or (only and e not in only) or (o.skip_flag and r["flag"] == o.skip_flag):
                 continue
             htm, txt, att = message(r, addr)
@@ -130,6 +132,7 @@ def main():
                 continue
             w.writerow([r["to"], r["subject"], rid, datetime.datetime.now().isoformat(timespec="seconds"), "resend"])
             fh.flush()
+            done.add(e)  # a company with two wins in two cities has one address: email it once
             n += 1
             print(n, r["to"], r["subject"][:70])
             time.sleep(0.7)

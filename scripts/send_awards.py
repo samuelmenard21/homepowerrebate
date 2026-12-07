@@ -87,6 +87,7 @@ def main():
     a.add_argument("--test")
     a.add_argument("--send", action="store_true")
     a.add_argument("--limit", type=int, default=10)
+    a.add_argument("--cap", type=int, default=DAILY_CAP, help="daily cap (default 60); raise only on purpose")
     a.add_argument("--skip-flag", default="", help="skip rows with this flag in index.tsv (e.g. already-contacted)")
     a.add_argument("--only", default="", help="comma list of emails to send to")
     o = a.parse_args()
@@ -109,7 +110,7 @@ def main():
     only = {x.strip().lower() for x in o.only.split(",") if x.strip()}
     today = datetime.date.today().isoformat()
     sent_today = sum(1 for x in csv.DictReader(LOG.open()) if x["sent_at"].startswith(today)) if LOG.exists() else 0
-    limit = min(o.limit, max(0, DAILY_CAP - sent_today))
+    limit = min(o.limit, max(0, o.cap - sent_today))
     new = not LOG.exists()
     n = 0
     with LOG.open("a", newline="") as fh:
@@ -136,7 +137,7 @@ def main():
             n += 1
             print(n, r["to"], r["subject"][:70])
             time.sleep(0.7)
-    print(f"Sent {n} (daily cap {DAILY_CAP}, {sent_today} already sent today).")
+    print(f"Sent {n} (daily cap {o.cap}, {sent_today} already sent today).")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,16 @@
+{
+ "_note": "Modelling assumptions for /heat-pump-vs-gas-cost-by-state/. These are engineering assumptions, not verified program facts. They are printed on the page. Change them here, rebuild, and run scripts/check_hp_gas_parity.py.",
+ "balance_f": 60,
+ "ua_per_sqft": 0.30,
+ "insulation": {"leaky": 1.25, "average": 1.0, "tight": 0.75},
+ "sizes": {"1200": "1,200 sq ft", "2000": "2,000 sq ft", "3000": "3,000 sq ft"},
+ "cop_curve_f": [[-15, 1.0], [-5, 1.5], [5, 2.1], [17, 2.7], [32, 3.2], [47, 3.8], [60, 4.4]],
+ "capacity_curve_f": [[-15, 0.55], [-5, 0.65], [5, 0.75], [17, 0.85], [32, 0.95], [47, 1.0], [60, 1.05]],
+ "quality": {"minimum": {"label": "Meets the cold-climate minimum", "factor": 0.85}, "typical": {"label": "Typical cold-climate unit", "factor": 1.0}, "premium": {"label": "Top-efficiency unit", "factor": 1.12}},
+ "resistance_below_f": -15,
+ "therm_kwh": 29.3083,
+ "btu_per_therm": 100000,
+ "btu_per_kwh": 3412,
+ "mcf_to_therm": 10.37,
+ "default": {"size": "2000", "insulation": "average", "quality": "typical", "afue": 95}
+}

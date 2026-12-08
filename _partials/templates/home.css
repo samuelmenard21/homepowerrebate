@@ -245,8 +245,8 @@ html[data-country="US"] .tpl-home main.layout-home > *, html[data-country="CA"] 
 html[data-country] .tpl-home main.layout-home > .hm-hero { order: 0; }
 html[data-country="US"] .tpl-home main.layout-home > .hm-usfed:not(.hm-hpgas) { order: 0; }
 html[data-country="CA"] .tpl-home main.layout-home > .hp-fed-wrap { order: 1; }
-html[data-country] .tpl-home main.layout-home > .hm-plan { order: 2; }
-html[data-country] .tpl-home main.layout-home > .hm-ledger { order: 3; }
+html[data-country] .tpl-home main.layout-home > .hm-plan { order: 3; }
+html[data-country] .tpl-home main.layout-home > .hm-ledger { order: 2; }
 html[data-country="US"] .tpl-home main.layout-home > .hp-fed-wrap { order: 1; margin-bottom: clamp(32px, 4vw, 56px); }
 html[data-country="CA"] .tpl-home main.layout-home > .hm-usfed:not(.hm-hpgas) { order: 1; padding-bottom: clamp(28px, 3vw, 40px); }
 html[data-country="US"] .tpl-home .hm-col-us, html[data-country="US"] .tpl-home .hm-ps-us { order: -1; }

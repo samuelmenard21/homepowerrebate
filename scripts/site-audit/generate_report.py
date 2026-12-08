@@ -144,7 +144,7 @@ TEMPLATE = """<!doctype html>
     <div>
       <div class="sig-name">Sam Menard</div>
       <div class="sig-title">Founder, HomePowerRebate &middot; former Apple &middot; 20+ years in tech</div>
-      <div class="sig-contact">I built HomePowerRebate to make it easier for homeowners to find rebates and connect with installers they can trust &mdash; happy to do the same for your business. <a href="mailto:samuelmenard@gmail.com">samuelmenard@gmail.com</a> &middot; <a href="https://www.linkedin.com/in/sammenard/">LinkedIn</a></div>
+      <div class="sig-contact">I built HomePowerRebate to make it easier for homeowners to find rebates and connect with installers they can trust &mdash; happy to do the same for your business. <a href="mailto:hello@homepowerrebate.com">hello@homepowerrebate.com</a> &middot; <a href="https://www.linkedin.com/in/sammenard/">LinkedIn</a></div>
     </div>
   </div>
 
@@ -205,20 +205,17 @@ def build_growth_ideas(result):
 
 def build_cta(result):
     grade = result.get("grade", "F")
-    name = result.get("name", "your business")
     if grade in ("D", "F"):
-        headline = "Want to see what a rebuilt version of your site could look like?"
+        headline = "Would you like a proposal for improving your site?"
         body = (
-            f"HomePowerRebate sends homeowners looking for rebates to installers we trust — right now {name}'s site is losing some of that traffic to the issues above. "
             "I build local-search-optimized sites for HVAC and solar companies, the kind that show up in Google's map pack and get cited when homeowners ask AI assistants who to call. "
-            "Happy to put together a free example rebuild of your homepage so you can see the difference before committing to anything, or hop on a quick 15-minute call to walk through this audit."
+            "If you'd like, I'll send a short written proposal covering what I'd change on your site, the timeline, and the cost. No call needed, and no obligation. Just reply &ldquo;yes&rdquo; to my email."
         )
     else:
-        headline = "Your site's ahead of most local competitors — here's how to stay there"
+        headline = "Would you like a proposal for the next improvements?"
         body = (
-            "HomePowerRebate sends homeowners looking for rebates to installers we trust, and your site is already in better shape than most in your area. "
-            "The ideas above (AI-search visibility, Google Verified, missed-call recovery) are where the next real gains are, not a rebuild. "
-            "Happy to walk through any of them on a quick 15-minute call, or point you toward installers on HomePowerRebate who could use a referral partner like you."
+            "Your site is already in better shape than most in your area. The ideas above (AI-search visibility, Google Verified, missed-call recovery) are where the next real gains are. "
+            "If you'd like, I'll send a short written proposal covering which ones I'd start with, the timeline, and the cost. No call needed, and no obligation. Just reply &ldquo;yes&rdquo; to my email."
         )
     return headline, body
 

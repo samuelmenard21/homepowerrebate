@@ -5,6 +5,12 @@ generates reports, and tracks who's already been queued so re-runs don't repeat.
 
 Usage:
     .venv/bin/python batch_queue.py --batch-size 10
+    .venv/bin/python batch_queue.py --batch-size 10 --min-help 30   # only installers who look like they need help
+
+--min-help filters AFTER auditing (the score needs the live site). Installers below the
+threshold are remembered in queue_state.json ("skipped") so they aren't re-audited unless
+you lower --min-help later. Sites that block the audit bot are listed under "blocked"
+and need a manual look.
 
 Outputs:
     - reports/bc-batches/batch_NNN.json  (name, email, website, score, grade, report path)
@@ -31,8 +37,11 @@ BATCH_DIR = Path(__file__).resolve().parent / "reports" / "bc-batches"
 
 def load_state():
     if STATE_FILE.exists():
-        return json.loads(STATE_FILE.read_text())
-    return {"queued": []}  # list of installer names already queued
+        state = json.loads(STATE_FILE.read_text())
+        state.setdefault("skipped", {})
+        state.setdefault("blocked", [])
+        return state
+    return {"queued": [], "skipped": {}, "blocked": []}
 
 
 def save_state(state):
@@ -55,6 +64,8 @@ def load_bc_installers():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--batch-size", type=int, default=10)
+    ap.add_argument("--min-help", type=int, default=0, help="Only keep installers whose help-needed score is at least this (0-100)")
+    ap.add_argument("--max-audits", type=int, default=40, help="Safety cap on sites audited in one run")
     args = ap.parse_args()
 
     state = load_state()
@@ -63,14 +74,16 @@ def main():
     all_installers = load_bc_installers()
     eligible = [
         i for i in all_installers
-        if i.get("email") and i.get("website") and i.get("name") not in already_queued
+        if i.get("email") and i.get("website")
+        and i.get("name") not in already_queued
+        and i.get("name") not in state["blocked"]
+        and state["skipped"].get(i.get("name"), {}).get("help", 100) >= args.min_help
     ]
+    eligible.sort(key=lambda i: i.get("name") in state["skipped"])
 
     if not eligible:
         print("No more eligible BC installers (email + website) that haven't already been queued.")
         return
-
-    batch = eligible[: args.batch_size]
 
     html_dir = BATCH_DIR / "html"
     html_dir.mkdir(parents=True, exist_ok=True)
@@ -79,9 +92,24 @@ def main():
     summary = []
     full_results = []
 
-    for installer in batch:
+    batch = []
+    audited = 0
+    for installer in eligible:
+        if len(batch) >= args.batch_size or audited >= args.max_audits:
+            break
         print(f"Auditing: {installer['name']} ({installer['website']}) — {installer['_city']}")
         result = audit_installer(installer)
+        audited += 1
+        if result.get("blocked"):
+            state["blocked"].append(installer["name"])
+            print("  -> BLOCKED by site firewall, needs manual check; skipping")
+            continue
+        help_score = result.get("help_needed_score")
+        if help_score is not None and help_score < args.min_help:
+            state["skipped"][installer["name"]] = {"help": help_score, "grade": result.get("grade")}
+            print(f"  -> help-needed {help_score} < {args.min_help}; skipped")
+            continue
+        batch.append(installer)
         result["email"] = installer["email"]
         result["city"] = installer["_city"]
         full_results.append(result)
@@ -97,9 +125,10 @@ def main():
             "city": installer["_city"],
             "score": result.get("score"),
             "grade": result.get("grade"),
+            "help_needed_score": result.get("help_needed_score"),
             "report_path": str(html_dir / fname),
         })
-        print(f"  -> score={result.get('score')} grade={result.get('grade')} report={html_dir / fname}")
+        print(f"  -> score={result.get('score')} grade={result.get('grade')} help={result.get('help_needed_score')} report={html_dir / fname}")
 
     # Full audit data (breakdown, recommendations, growth ideas) — use THIS file to
     # regenerate reports later (e.g. after a template change). The plain batch_NNN.json
@@ -111,12 +140,17 @@ def main():
     batch_file.write_text(json.dumps(summary, indent=2))
 
     state["queued"].extend(i["name"] for i in batch)
+    for i in batch:
+        state["skipped"].pop(i["name"], None)
     save_state(state)
+
+    if not batch:
+        print(f"\nNo installers met --min-help {args.min_help} in {audited} audits. Try a lower threshold.")
+        return
 
     print(f"\nSaved batch of {len(summary)} to {batch_file}")
     print(f"Reports in {html_dir}")
-    remaining = len(eligible) - len(batch)
-    print(f"{remaining} more eligible installers remain in the queue for next batch.")
+    print(f"Audited {audited}, kept {len(batch)}, skipped {len(state['skipped'])} total below threshold, {len(state['blocked'])} blocked (manual check).")
 
 
 if __name__ == "__main__":

@@ -19,7 +19,7 @@
   ],
   [
    "How much does SMUD pay for a heat pump?",
-   "Up to $3,000 for a two-stage or variable-stage heat pump with a participating contractor, plus up to $2,000 more in Go Electric bonuses when you replace a gas furnace or water heater. A heat pump water heater pays up to $4,000."
+   "Up to $3,000 for a two-stage or variable-stage heat pump with a participating contractor, plus up to $5,500 more in Go Electric rebates for panel and circuit work when you replace gas with electric. A heat pump water heater pays up to $4,000."
   ],
   [
    "What does LADWP pay?",
@@ -327,9 +327,9 @@
    "name": "SMUD Go Electric bonus",
    "upgrade": "heat-pump",
    "amount": {
-    "max": 2000
+    "max": 5500
    },
-   "rules": "Up to $500 per eligible circuit or panel, up to $2,000, when you replace a gas furnace or gas water heater with a heat pump. The home must be all-electric ready.",
+   "rules": "Up to $5,500 for smart panels, meter panels, subpanels and circuits. A gas-to-electric conversion is required for the meter panel, subpanel and circuit rebates.",
    "when": {
     "utility": [
      "smud"

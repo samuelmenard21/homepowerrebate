@@ -311,7 +311,10 @@ def render_strip():
 # ---------- heatmap: region average per category ----------
 def heat_cell(score):
     s = max(0, min(100, score))
-    return f'<td style="--h:{s:.0f}%" class="{"dk" if s >= 55 else ""}" title="{s:.0f} out of 100">{s:.0f}</td>'
+    # Text contrast (WCAG AA 4.5:1): ink text passes up to a shade of 56, white from 73. Neither passes in between, so scores of
+    # 57 and up are drawn from 73 to 100 (same order, compressed) with white text. The number shown is always the real score.
+    shade = s if s < 57 else 73 + (s - 57) * 27 / 43
+    return f'<td style="--h:{shade:.0f}%" class="{"dk" if s >= 57 else ""}" title="{s:.0f} out of 100">{s:.0f}</td>'
 
 
 def render_heatmap():
@@ -497,7 +500,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter Tight'
 .ps .ps-sec{padding:clamp(48px,6vw,88px) 0}
 .ps .ps-sec.warm{background:var(--paper-warm)}
 .ps .ps-sec.white{background:#fff}
-.ps .ps-kicker{margin:0 0 10px;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.ps .ps-kicker{margin:0 0 10px;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-text)}
 .ps .ps-h2{font-size:clamp(28px,3.2vw,44px);font-weight:600;line-height:1.08;letter-spacing:-.02em;max-width:none;text-wrap:balance}
 .ps .ps-sec p.ps-intro{margin:14px 0 0;max-width:62ch;font-size:clamp(16px,1.3vw,18px);line-height:1.6;color:var(--muted)}
 .ps .ps-head{margin-bottom:clamp(24px,3vw,40px)}
@@ -578,7 +581,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter Tight'
 /* findings */
 .ps .ps-finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
 .ps .ps-find{background:#fff;border:1px solid var(--rule);border-radius:20px;padding:clamp(20px,2.2vw,28px)}
-.ps .ps-sec p.ps-find-k{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sage)}
+.ps .ps-sec p.ps-find-k{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4b6b5c}
 .ps .ps-sec p.ps-find-n{margin:8px 0 10px;font-family:'Fraunces',serif;font-size:clamp(34px,3.6vw,52px);font-weight:600;line-height:1;letter-spacing:-.02em;color:var(--amber)}
 .ps .ps-sec p.ps-find-t{margin:0;font-size:16px;line-height:1.55;color:var(--ink-soft)}
 
@@ -616,7 +619,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter Tight'
 /* champions */
 .ps .ps-chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:clamp(12px,1.6vw,18px)}
 .ps .ps-ch{background:#fff;border:1px solid var(--rule);border-radius:20px;padding:20px 20px 12px}
-.ps .ps-ch h3{font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sage)}
+.ps .ps-ch h3{font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4b6b5c}
 .ps .ps-sec p.ps-ch-amt{margin:6px 0 0;font-family:'Fraunces',serif;font-size:26px;font-weight:600;line-height:1.1;color:var(--amber)}
 .ps .ps-sec p.ps-ch-lead{margin:2px 0 12px;font-size:14px;color:var(--muted)}
 .ps .ps-ch ol{list-style:none;margin:0;padding:0;counter-reset:c}
@@ -636,7 +639,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter Tight'
 .ps .ps-table td{padding:12px 16px;border-bottom:1px solid #efe8db;vertical-align:middle}
 .ps .ps-table tbody tr.hide{display:none}
 .ps .ps-table tbody tr.on td{background:#fffaf2}
-.ps .ps-rk{width:56px;font-weight:700;color:var(--sage);font-variant-numeric:tabular-nums}
+.ps .ps-rk{width:56px;font-weight:700;color:#4b6b5c;font-variant-numeric:tabular-nums}
 .ps .ps-city a{font-weight:700;color:var(--teal-deep);text-decoration:none;font-size:16px}
 .ps .ps-city a:hover{text-decoration:underline}
 .ps .ps-city small{display:block;font-size:13px;color:var(--muted)}
@@ -662,7 +665,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter Tight'
 .ps .ps-method{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .ps .ps-formula{display:flex;height:56px;border-radius:14px;overflow:hidden;margin:20px 0 18px;font-weight:700;font-size:15px;color:#fff}
 .ps .ps-formula span{display:flex;align-items:center;justify-content:center}
-.ps .ps-formula .f1{flex:60;background:var(--teal-deep)}.ps .ps-formula .f2{flex:25;background:var(--teal)}.ps .ps-formula .f3{flex:15;background:var(--amber)}
+.ps .ps-formula .f1{flex:60;background:var(--teal-deep)}.ps .ps-formula .f2{flex:25;background:var(--teal)}.ps .ps-formula .f3{flex:15;background:var(--amber-text)}
 .ps .ps-parts{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .ps .ps-parts li{font-size:16px;line-height:1.55;color:var(--ink-soft);padding-left:18px;border-left:4px solid var(--teal-deep)}
 .ps .ps-parts li:nth-child(2){border-color:var(--teal)}.ps .ps-parts li:nth-child(3){border-color:var(--amber)}

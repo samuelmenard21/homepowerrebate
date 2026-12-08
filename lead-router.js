@@ -36,6 +36,7 @@ import NEWSLETTER_WELCOME from './data/newsletter/welcome.json';
 import { renderWelcome, renderDigest, renderWeeklySummary, parseIssuePage } from './lib/newsletter-email.js';
 import FED_INCOME_LINES from './data/federal-income-lines.json';
 import { verifyResendWebhook, isAlertConfirmation, readEvent } from './lib/resend-webhook.js';
+import { quoteService, serviceInfo, cityAmountFor } from './lib/quote-service.js';
 
 // Region lists come from data/regions.json (the site's one list of regions), so a new region works here without editing this file.
 const REGION_LIST = REGION_DATA.regions;
@@ -1826,16 +1827,17 @@ function cityRebateLookup(sub) {
 // kind of number it's showing — a personalized calculation vs. a published
 // range — since that matters both to the homeowner and to the installer
 // deciding how to open the call.
-function applyCityRebateFallback(record, province, city) {
+function applyCityRebateFallback(record, province, city, service) {
   const raw = String(record.estimated_value || '').trim();
   if (raw && raw.toLowerCase() !== 'unknown') {
     record.estimated_value = raw;
     record.estimate_is_city_range = false;
     return;
   }
+  // The amount is for the service the homeowner asked about (heat pump when no service is given).
   const cityData = cityRebateLookup({ province, city });
-  record.estimated_value = cityData ? cityData.heat_pump_rebate : 'not specified';
-  record.estimate_is_city_range = !!cityData;
+  record.estimated_value = cityAmountFor(cityData, service);
+  record.estimate_is_city_range = record.estimated_value !== 'not specified';
 }
 
 // City-localized blog posts, added here as each batch of the BC (and later
@@ -2123,7 +2125,7 @@ async function handleEstimateLead(request, env) {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email)) return jsonResponse({ error: 'Invalid email' }, 400);
 
   const city = String(p.city || '').toLowerCase().trim();
-  const service = ['heat-pump', 'solar'].includes(p.service) ? p.service : 'heat-pump';
+  const service = quoteService(p.service); // heat-pump, solar, battery or insulation; anything else counts as heat-pump
 
   // Use homeowner-selected installer (from form) OR fall back to routing table
   const selectedName = String(p.installer_name || '').trim();
@@ -2182,7 +2184,7 @@ async function handleEstimateLead(request, env) {
 
   // Same city-rebate fallback as the full-assessment lead route — the
   // get-quotes tool can also arrive without a calculated estimate.
-  applyCityRebateFallback(lead, lead.province, city);
+  applyCityRebateFallback(lead, lead.province, city, service);
 
   const tasks = [
     sendOpsEstimateLead(lead, env),
@@ -2477,12 +2479,13 @@ async function sendEstimateInstallerEmail(lead, installer, env) {
       </div>`
     : '';
 
-  const svcLabel = lead.service === 'solar' ? 'solar' : 'heat pump';
+  const svc = serviceInfo(lead.service);
+  const svcLabel = svc.label;
   const bizName = String(installer.name || '').trim();
   const greeting = bizName && bizName.length <= 42 ? `Hi ${escapeHtml(bizName)} team` : 'Hi there';
   // What this homeowner can claim locally, from the same verified city summaries the recap email uses.
   const cityRecord = cityRebateLookup({ province: lead.province, city: lead.city });
-  const cityAmount = cityRecord && cityRecord.categories && cityRecord.categories[lead.service === 'solar' ? 'solar' : 'heat_pump'];
+  const cityAmount = cityRecord && cityRecord.categories && cityRecord.categories[svc.cat];
   const rebateBlock = cityAmount
     ? `<div style="background:#eef6f0;border:1px solid #cfe3d6;border-left:4px solid #2d6a4f;border-radius:0 10px 10px 0;padding:14px 18px;margin-bottom:20px;">
         <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#2d6a4f;margin-bottom:4px;">What they can claim in ${ct}${cityRecord.utility ? ' · ' + escapeHtml(cityRecord.utility) : ''}</div>
@@ -2513,7 +2516,7 @@ async function sendEstimateInstallerEmail(lead, installer, env) {
 
         <div style="background:#faf7f2;padding:28px;border-radius:0 0 14px 14px;border:1px solid #d9d0c1;border-top:none;">
           <p style="font-size:15px;line-height:1.6;color:#1a3d42;margin:0 0 20px;">
-            This is a referral from <strong style="color:#08363f;">HomePowerRebate&#8203;.com</strong>, a free rebate-matching site — not a lead you paid for or requested directly. ${/\/installers\//.test(lead.page_url || '') ? `${fn} found you on our top-rated ${escapeHtml(lead.service === 'solar' ? 'solar' : 'heat pump')} installers ranking for ${ct}` : `${fn} used our rebate assessment tool, saw what they qualify for,`} and chose <strong>${escapeHtml(installer.name)}</strong> as one of the installers they'd like a quote from. Please reach out to them directly using the contact info below — everything they've told us is included so you don't have to ask twice.
+            This is a referral from <strong style="color:#08363f;">HomePowerRebate&#8203;.com</strong>, a free rebate-matching site — not a lead you paid for or requested directly. ${/\/installers\//.test(lead.page_url || '') ? `${fn} found you on our top-rated ${escapeHtml(svcLabel)} installers ranking for ${ct}` : `${fn} used our rebate assessment tool, saw what they qualify for,`} and chose <strong>${escapeHtml(installer.name)}</strong> as one of the installers they'd like a quote from. Please reach out to them directly using the contact info below — everything they've told us is included so you don't have to ask twice.
           </p>
 
           <div style="background:#fff;border:1px solid #d9d0c1;border-radius:10px;padding:20px;margin-bottom:20px;">
@@ -2528,7 +2531,7 @@ async function sendEstimateInstallerEmail(lead, installer, env) {
               ${detailRow('Utility', lead.utility)}
               ${detailRow('Year built', lead.year_built)}
               ${detailRow('Income tier', lead.income_tier)}
-              <tr><td style="padding:6px 0;color:#6b7d80;">Interested in</td><td style="padding:6px 0;font-weight:600;color:#08363f;">${escapeHtml(lead.upgrades && lead.upgrades !== 'none specified' ? lead.upgrades : (lead.service === 'solar' ? 'Solar' : 'Heat pump'))}</td></tr>
+              <tr><td style="padding:6px 0;color:#6b7d80;">Interested in</td><td style="padding:6px 0;font-weight:600;color:#08363f;">${escapeHtml(lead.upgrades && lead.upgrades !== 'none specified' ? lead.upgrades : svc.title)}</td></tr>
               ${/^(not specified|unknown|)$/i.test(String(lead.estimated_value || '').trim()) ? '' : `<tr><td style="padding:6px 0;color:#6b7d80;">${lead.estimate_is_city_range ? `Typical rebate range for ${ct}` : 'Rebate estimate shown'}</td><td style="padding:6px 0;font-weight:700;color:#2d6a4f;">${lead.estimate_is_city_range ? ev : `up to ${ev}`}</td></tr>`}
               ${detailRow('Est. total project cost', lead.total_cost)}
               ${detailRow('Est. net cost after rebates', lead.net_cost)}

@@ -88,3 +88,13 @@ body.tpl-hub { --gut: clamp(20px, 3.2vw, 56px); --hub-w: min(var(--container), 1
 /* ---- Photo hero on region hubs (2026-10-23): same free-licence house photo as the finder, under a teal wash ---- */
 .tpl-hub header.hero.hub-hero { background: linear-gradient(180deg, rgba(8, 54, 63, .8), rgba(8, 54, 63, .94)), url(/assets/learn/modern-home-640.webp) center / cover no-repeat !important; }
 @media (min-width: 701px) { .tpl-hub header.hero.hub-hero { background: linear-gradient(180deg, rgba(8, 54, 63, .8), rgba(8, 54, 63, .94)), url(/assets/learn/modern-home-1200.webp) center / cover no-repeat !important; } }
+
+/* Calculators box on region hubs (2026-12-07): it was unstyled here because its rules lived only in the article family. */
+.tpl-hub .cb { box-sizing: border-box; width: var(--hub-w); max-width: none; margin: 28px auto; padding: 22px 26px; background: #fff; border: 1px solid var(--card-rule, #d9cdb8); border-top: 6px solid var(--amber, #d4751c); border-radius: var(--radius-card, 14px); box-shadow: var(--shadow-card, none); }
+.tpl-hub .cb-tag { display: inline-block; padding: 3px 10px; border-radius: 999px; background: var(--paper-warm, #f5efe5); color: var(--amber-text, #9a4f0d); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.tpl-hub .cb h2 { margin: 6px 0 4px; font-size: 1.5rem; line-height: 1.2; }
+.tpl-hub .cb h2::after { display: none; }
+.tpl-hub .cb ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+.tpl-hub .cb li a { display: block; padding: 12px 14px; border: 1px solid var(--card-rule, #d9cdb8); border-radius: 10px; background: var(--paper, #faf7f2); font-weight: 600; color: var(--teal, #0d4f5c); text-decoration: none; }
+.tpl-hub .cb li a:hover { border-color: var(--amber, #d4751c); }
+@media (max-width: 600px) { .tpl-hub .cb { margin: 20px 16px; padding: 16px 14px; } }

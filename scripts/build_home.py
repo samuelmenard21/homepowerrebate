@@ -248,6 +248,7 @@ def hero(regs, total, picker):
       <a class="hm-news hm-for-us" href="#regions"><b>US update</b> The 30% federal tax credits ended. State and utility rebates are still open. <span>Pick your state</span></a>
       <h1 id="hm-h1">Find every home energy rebate in your city.</h1>
       <p class="hm-lede" data-city-count="{total}">Heat pumps, solar, batteries, insulation and more, in {total} cities across Canada and the US. Every amount links to the official program, and we check them every month.</p>
+      <p class="hm-short"><b>Short answer:</b> Most homes can get rebates for heat pumps, solar, batteries and insulation, but the amounts depend on your city and utility. Canada&rsquo;s federal heat pump rebate (up to $10,000) opens in early 2027. The US federal tax credits ended on December 31, 2025. Pick your city to see what is open today.</p>
       <form id="hero-find" class="hm-find" action="/get-quotes/" method="get">
         <div class="hm-bar"><label class="sr-only" for="hf-prov">Province or state</label><select id="hf-prov" name="province" required><option value="">Province or state</option></select>
           <label class="sr-only" for="hf-city">City</label><select id="hf-city" name="city" required><option value="">City</option></select>
@@ -609,7 +610,7 @@ def head(regs, total, faqs, modified, keep):
             "inLanguage": "en", "potentialAction": {"@type": "SearchAction", "target": f"{SITE}/search/?q={{search_term_string}}", "query-input": "required name=search_term_string"}}
     page = {"@type": "WebPage", "@id": f"{SITE}/#webpage", "url": f"{SITE}/", "name": title, "description": desc, "isPartOf": {"@id": f"{SITE}/#website"},
             "about": {"@id": f"{SITE}/#org"}, "dateModified": modified, "inLanguage": "en",
-            "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["#hm-h1", ".hm-lede", ".hm-faq details p"]}}
+            "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["#hm-h1", ".hm-lede", ".hm-short", ".hm-faq details p"]}}
     regions_list = {"@type": "ItemList", "name": "Provinces and states covered by HomePowerRebate", "numberOfItems": len(regs),
                     "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f'{r["n"]}, {"Canada" if r["country"] == "ca" else "United States"}',
                                          "url": f'{SITE}{r["hub"]}'} for i, r in enumerate(ca + us)]}

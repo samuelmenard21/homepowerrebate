@@ -214,6 +214,7 @@ TOOLS = [
     ("/heat-pump-vs-gas-cost-by-state/", "Heat pump or gas: heating cost by U.S. state", "Yearly cost for a default home in all 50 states and DC, with a home calculator."),
     ("/ca/heat-pump-vs-gas-cost-by-province/", "Heat pump or gas: heating cost by Canadian province", "BC, Saskatchewan, Manitoba, Ontario and Quebec, from each utility's own prices."),
     ("/heat-pump-electric-bill-increase/", "How much a heat pump raises your electric bill", "Extra kWh and dollars a month in every state and five provinces, plus your own bill."),
+    ("/heat-pump-vs-oil-propane-cost/", "Heat pump vs heating oil and propane", "Yearly running cost in each state at EIA's latest weekly prices, plus your own case."),
     ("/heat-pump-cold-weather-ranking/", "Will a heat pump work where you live?", "Cities ranked by design temperature, hours below -15°F and seasonal efficiency."),
     ("/stacking-calculator/", "Rebate stacking calculator", "Add up the open rebates you can combine in your city."),
     ("/solar-quote-checker/", "Solar quote checker", "Is the price on your solar quote fair?"),

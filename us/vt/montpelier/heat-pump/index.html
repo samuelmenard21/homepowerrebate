@@ -187,7 +187,92 @@
 <!-- MOBILE-TOC-END -->
 <!-- HUB-SEARCH-START --><div class="hub-search-wrap"><form class="hub-search is-city" action="/get-quotes/" method="get"><input type="hidden" name="province" value="vt"><input type="hidden" name="city" value="montpelier"><div class="hub-search-f"><span class="hub-search-city">Montpelier</span></div><div class="hub-search-f"><select name="project" aria-label="Your project"><option value="">All projects</option><option value="heat-pump">Heat pump</option><option value="solar">Solar panels</option><option value="battery">Home battery</option><option value="insulation">Insulation</option></select></div><button type="submit">See my rebates</button></form></div><!-- HUB-SEARCH-END -->
 <!-- CITY-CALC-LINK-START --><section class="cb calc-links" aria-labelledby="cl-h"><div class="cb-top"><span class="cb-tag">Calculators</span><h2 id="cl-h">Run the numbers for Montpelier</h2></div><p>Answer a few questions and see which heat pump rebates fit your home, with the official source for each.</p><ul><li><a href="/calculator/vt/?city=montpelier&amp;plan=heat-pump&amp;src=city">Estimate my heat pump rebate in Montpelier</a></li><li><a href="/heat-pump-vs-gas-cost-by-state/">Heat pump or gas: what does heating cost in Montpelier?</a></li><li><a href="/heat-pump-electric-bill-increase/">How much will a heat pump add to your electric bill?</a></li><li><a href="/heat-pump-vs-oil-propane-cost/">Heating with oil or propane? Compare the yearly cost</a></li><li><a href="/calculator/">See all our calculators</a></li></ul></section><!-- CITY-CALC-LINK-END -->
-<!-- LEARN-QUIZ-START -->
+<!-- CITY-COST-BOX-START --><section class="cb" id="cost-box" aria-labelledby="cb-h"><div class="cb-top"><span class="cb-tag">Running cost</span><h2 id="cb-h">Heat pump or gas in Montpelier?</h2></div>
+<p class="cb-verdict" id="cb-verdict" aria-live="polite">Gas should cost about $547 a year less to run than a heat pump.</p>
+<div class="cb-tiles"><div><span>Heat pump, a year</span><strong id="cb-hp">$2,099</strong></div><div><span>Gas furnace, a year</span><strong id="cb-gas">$1,552</strong></div><div class="cb-save cb-neg" id="cb-savebox"><span id="cb-save-l">You pay more</span><strong id="cb-save">$547</strong></div></div>
+<p class="cb-note">A 2,000 sq ft home with average insulation, U.S. dollars. Uses Vermont rates (24.02 cents per kWh, $1.74 per therm) and Montpelier's own winter weather. Change the home below.</p>
+<div class="cb-facts"><p class="cb-cold"><b>Cold-night check.</b> On the coldest nights (-1°F or lower, about 1 hour in 100 of winter) the heat pump slows down and its backup heat helps. Over the whole year that backup makes up about 2% of its electricity. The city is below freezing about 75 days a year.</p><p class="cb-rank">Of the 44 U.S. cities with a heat pump page on this site, Montpelier ranks <b>#36</b> for yearly running-cost saving (1 is the biggest saving).</p></div>
+<details class="cb-more"><summary>Test your home and your quote</summary>
+<form id="cb-form" class="cb-form"><div class="cb-grid"><div><label for="cb-size">Home size</label><select id="cb-size"><option value="1200">1,200 sq ft</option><option value="2000" selected>2,000 sq ft</option><option value="3000">3,000 sq ft</option></select></div><div><label for="cb-ins">Insulation</label><select id="cb-ins"><option value="leaky">Leaky</option><option value="average" selected>Average</option><option value="tight">Tight</option></select></div>
+<div><label for="cb-qhp">Heat pump quote, $</label><input id="cb-qhp" type="number" min="0" step="100" inputmode="numeric" placeholder="Before rebates"></div><div><label for="cb-qgas">Gas furnace quote, $</label><input id="cb-qgas" type="number" min="0" step="100" inputmode="numeric" placeholder="Furnace, or furnace plus air conditioner"></div>
+<div class="cb-wide"><label for="cb-reb">Rebates you will get, $ (optional)</label><input id="cb-reb" type="number" min="0" step="100" inputmode="numeric" value="0"></div></div></form>
+<div class="cb-out" id="cb-out" aria-live="polite" hidden></div></details>
+<p class="cb-reb"><b>2 heat pump rebate programs</b> are open in Vermont in our calculator, last checked October 3, 2026. Which one you get depends on how you heat now and on income. <a href="/calculator/vt/?city=montpelier&amp;plan=heat-pump&amp;src=costbox" data-cb="calc">Find my rebate for Montpelier</a>.</p>
+<p class="cb-src">An estimate, not a quote. It does not include cooling or a gas connection charge. Rates read December 6, 2026: <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b" rel="noopener" target="_blank">electricity</a>, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_a.htm" rel="noopener" target="_blank">gas</a>. <a href="/heat-pump-vs-gas-cost-by-state/" data-cb="full">See every state and how we worked it out</a>. <a href="/heat-pump-electric-bill-increase/">How much will it add to your electric bill?</a></p>
+<script>/* Heat pump vs gas furnace: yearly heating cost from hours of outdoor temperature. Used by the page (inline) and by scripts/check_hp_gas_parity.py (node).
+   M = data/hp-vs-gas/model.json, C = {hours:{lowerEdgeF:hours/yr}, design_f}. All prices: elec in cents/kWh, gas in $/therm. */
+(function (root) {
+  function interp(curve, t) {
+    if (t <= curve[0][0]) return curve[0][1];
+    for (var i = 1; i < curve.length; i++) {
+      if (t <= curve[i][0]) { var a = curve[i - 1], b = curve[i]; return a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0]); }
+    }
+    return curve[curve.length - 1][1];
+  }
+  function bins(C) {
+    var out = [], k;
+    for (k in C.hours) out.push([+k + 2.5, C.hours[k]]);
+    return out.sort(function (a, b) { return a[0] - b[0]; });
+  }
+  function hdh(M, C) { var s = 0; bins(C).forEach(function (b) { if (b[0] < M.balance_f) s += (M.balance_f - b[0]) * b[1]; }); return s; }
+  function ua(M, o, C) {
+    if (o.gasTherms > 0) return o.gasTherms * M.btu_per_therm * o.afue / hdh(M, C);   // from the home's own heating gas use
+    return M.ua_per_sqft * o.sqft * M.insulation[o.insulation];
+  }
+  function run(M, C, o) {
+    var U = ua(M, o, C), q = M.quality[o.quality].factor, afue = o.afue / 100, design = C.design_f;
+    var Qd = U * Math.max(M.balance_f - design, 1);                     // load at the 99% design temperature, Btu/h
+    var capD = interp(M.capacity_curve_f, design);
+    var kwh = 0, heat = 0, backupKwh = 0;
+    bins(C).forEach(function (b) {
+      var T = b[0], h = b[1];
+      if (T >= M.balance_f) return;
+      var load = U * (M.balance_f - T);                                 // Btu/h
+      var cop = T < M.resistance_below_f ? 1 : Math.max(1, interp(M.cop_curve_f, T) * q);
+      var cap = Qd * interp(M.capacity_curve_f, T) / capD;
+      var hp = Math.min(load, cap), bk = load - hp;
+      var e = (hp / cop + bk) * h / M.btu_per_kwh;
+      kwh += e; backupKwh += bk * h / M.btu_per_kwh; heat += load * h;
+    });
+    var therms = heat / (M.btu_per_therm * afue);
+    var elecRate = o.elec / 100, gasRate = o.gas;
+    var hpCost = kwh * elecRate, gasCost = therms * gasRate;
+    var gasAll = gasCost + (o.dropFixed ? o.gasFixed * 12 : 0);
+    var seasonal = kwh > 0 ? heat / (kwh * M.btu_per_kwh) : 0;
+    var breakEven = gasRate > 0 ? (o.elec / 100) * M.therm_kwh * afue / gasRate : null;
+    return { ua: U, kwh: kwh, therms: therms, heatMMBtu: heat / 1e6, seasonalCop: seasonal, breakEvenCop: breakEven, hpCost: hpCost, gasCost: gasCost, gasAllCost: gasAll,
+             savings: gasAll - hpCost, noHeat: heat / 1e6 < 3, backupShare: kwh > 0 ? backupKwh / kwh : 0, hdh: hdh(M, C) };
+  }
+  function tenYear(M, r, o) {
+    var cum = 0, rows = [], y, g = 1, e = 1;
+    for (y = 1; y <= 15; y++) { cum += r.gasAllCost * g - r.hpCost * e; rows.push(cum); g *= 1 + (o.gasEsc || 0) / 100; e *= 1 + (o.elecEsc || 0) / 100; }
+    return rows;
+  }
+  function payback(rows, extra) {
+    if (extra <= 0) return 0;
+    for (var i = 0; i < rows.length; i++) if (rows[i] >= extra) { var prev = i ? rows[i - 1] : 0; return i + (extra - prev) / (rows[i] - prev); }
+    return null;
+  }
+  var api = { run: run, tenYear: tenYear, payback: payback, interp: interp };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.HPGAS = api;
+})(typeof window !== 'undefined' ? window : this);
+</script><script type="application/json" id="cb-data">{"M":{"_note":"Modelling assumptions for /heat-pump-vs-gas-cost-by-state/. These are engineering assumptions, not verified program facts. They are printed on the page. Change them here, rebuild, and run scripts/check_hp_gas_parity.py.","balance_f":60,"ua_per_sqft":0.3,"insulation":{"leaky":1.25,"average":1.0,"tight":0.75},"sizes":{"1200":"1,200 sq ft","2000":"2,000 sq ft","3000":"3,000 sq ft"},"cop_curve_f":[[-15,1.0],[-5,1.5],[5,2.1],[17,2.7],[32,3.2],[47,3.8],[60,4.4]],"capacity_curve_f":[[-15,0.55],[-5,0.65],[5,0.75],[17,0.85],[32,0.95],[47,1.0],[60,1.05]],"quality":{"minimum":{"label":"Meets the cold-climate minimum","factor":0.85},"typical":{"label":"Typical cold-climate unit","factor":1.0},"premium":{"label":"Top-efficiency unit","factor":1.12}},"resistance_below_f":-15,"therm_kwh":29.3083,"btu_per_therm":100000,"btu_per_kwh":3412,"mcf_to_therm":10.37,"default":{"size":"2000","insulation":"average","quality":"typical","afue":95}},"C":{"lat":44.26,"lon":-72.58,"hours":{"-25":2,"-20":8,"-15":19,"-10":29,"-5":42,"0":77,"5":113,"10":188,"15":271,"20":430,"25":634,"30":835,"35":816,"40":677,"45":611,"50":635,"55":697,"60":765,"65":710,"70":556,"75":359,"80":196,"85":83,"90":15,"95":1},"design_f":-1.0,"avg_f":47.0,"n":43848},"elec":24.02,"gas":1.7358,"dflt":{"sqft":2000,"insulation":"average","quality":"typical","afue":95,"gasFixed":0,"dropFixed":false}}</script>
+<script>(function(){var D=JSON.parse(document.getElementById('cb-data').textContent),E=window.HPGAS,$=function(i){return document.getElementById(i)};
+var m=function(v){return(v<0?'-':'')+'$'+Math.round(Math.abs(v)).toLocaleString('en-US')};
+function calc(){var o=Object.assign({},D.dflt,{sqft:+$('cb-size').value,insulation:$('cb-ins').value,elec:D.elec,gas:D.gas});var r=E.run(D.M,D.C,o),s=r.savings;
+$('cb-hp').textContent=m(r.hpCost);$('cb-gas').textContent=m(r.gasCost);$('cb-save').textContent=m(Math.abs(s));$('cb-save-l').textContent=s>=0?'You save':'You pay more';$('cb-savebox').classList.toggle('cb-neg',s<0);
+$('cb-verdict').textContent=(s>50?'A heat pump should cost about '+m(s)+' a year less to run than gas':(s<-50?'Gas should cost about '+m(-s)+' a year less to run than a heat pump':'A heat pump and gas should cost about the same to run'))+'.';
+var qh=+$('cb-qhp').value,qg=+$('cb-qgas').value,rb=+$('cb-reb').value||0,out=$('cb-out');
+if(!(qh>0&&qg>0)){out.hidden=true;return}
+var rows=E.tenYear(D.M,r,o),ex0=qh-qg,ex1=qh-rb-qg,p0=E.payback(rows,ex0),p1=E.payback(rows,ex1),yrs=function(p){return p===null?'more than 15 years':(p<=0?'right away':(Math.round(p*10)/10)+' years')};
+var need=Math.max(0,qh-qg-rows[9]),h='<h3>Payback</h3><p>Before rebates the heat pump costs '+m(ex0)+' '+(ex0>=0?'more':'less')+' up front and pays that back in <b>'+yrs(p0)+'</b>.</p>';
+if(rb>0)h+='<p>After your '+m(rb)+' rebate it pays back in <b>'+yrs(p1)+'</b>.</p>';
+h+='<p>'+(need>0?'To pay back within 10 years at these prices you would need about <b>'+m(need)+'</b> in rebates.':'At these prices it pays back within 10 years even without a rebate.')+'</p>';
+out.innerHTML=h;out.hidden=false;if(window.gtag)gtag('event','costbox_quote',{page_path:location.pathname,payback:p1===null?'none':'ok'})}
+['cb-size','cb-ins','cb-qhp','cb-qgas','cb-reb'].forEach(function(i){$(i).addEventListener('input',calc)});
+var dt=document.querySelector('.cb-more');if(dt)dt.addEventListener('toggle',function(){if(dt.open&&window.gtag)gtag('event','costbox_open',{page_path:location.pathname})});
+document.querySelectorAll('#cost-box a[data-cb]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event','costbox_click',{page_path:location.pathname,target:a.dataset.cb})})})})();</script>
+</section><!-- CITY-COST-BOX-END --><!-- LEARN-QUIZ-START -->
 <div class="learn-wrap"><section class="hpr-quiz" id="quiz-vt-montpelier-heat-pump" data-msgs="[&quot;Worth another look at the page above.&quot;, &quot;Nice. You know Montpelier well.&quot;, &quot;Perfect score. You know Montpelier.&quot;]" data-place="Montpelier" data-what="heat pump" data-city="montpelier" data-prov="VT" data-hook="Montpelier&#x27;s average January low is 11 °F." data-optin="news"><span class="qz-kick">Quick quiz</span><h2 id="quick-quiz-heat-pump-in-montpelier">Quick quiz: heat pump in Montpelier</h2><p class="qz-intro">Questions about Montpelier, from the data behind this page. Tap an answer to see why.</p><fieldset class="qz-q" id="quiz-vt-montpelier-heat-pump-q1" data-a="0"><legend>1. Whose programs should a Montpelier homeowner check first?</legend><div class="qz-opts"><button type="button" class="qz-opt">Green Mountain Power</button><button type="button" class="qz-opt">LADWP</button><button type="button" class="qz-opt">Burlington Electric Department</button></div><p class="qz-why">Green Mountain Power is the utility we use for Montpelier. Rebates often depend on who supplies your power or gas, so check yours first.</p></fieldset><fieldset class="qz-q" id="quiz-vt-montpelier-heat-pump-q2" data-a="2"><legend>2. In January, Montpelier nights usually bottom out near:</legend><div class="qz-opts"><button type="button" class="qz-opt">-38 °F</button><button type="button" class="qz-opt">-6 °F</button><button type="button" class="qz-opt">11 °F</button></div><p class="qz-why">Our weather sample for Montpelier (2015-2024) shows an average January low of 11 °F. Cold-climate heat pumps are tested at low temperatures, so check the rating at your coldest days, not just the average.</p></fieldset><fieldset class="qz-q" id="quiz-vt-montpelier-heat-pump-q3" data-a="2"><legend>3. How cold did Montpelier get at its worst between 2015 and 2024?</legend><div class="qz-opts"><button type="button" class="qz-opt">-120 °F</button><button type="button" class="qz-opt">-56 °F</button><button type="button" class="qz-opt">-23 °F</button></div><p class="qz-why">The lowest temperature in the sample for Montpelier was -23 °F. A right-sized heat pump is chosen for your coldest design day, not the average.</p></fieldset><fieldset class="qz-q" id="quiz-vt-montpelier-heat-pump-q4" data-a="1"><legend>4. What is the largest &#x27;up to&#x27; heat pump figure on our Montpelier summary?</legend><div class="qz-opts"><button type="button" class="qz-opt">$475</button><button type="button" class="qz-opt">$2,200</button><button type="button" class="qz-opt">$4,400</button></div><p class="qz-why">Our summary for Montpelier: Up to $475 (ductless mini-split) or up to $2,200 (ducted heat pump), via Efficiency Vermont + utility; +$200-$2,200 low/moderate-income bonus. The amount you get depends on your home, income and utility, so use the calculator. <strong>Nationally:</strong> Montpelier ranks #109 of 135 cities for open heat pump rebates, tied with 4 other cities (dollars compared in US dollars). The biggest is Whitehorse (Yukon) at about US$17,520. <a href="/powerscore/leaderboard/">See the leaderboard</a>.</p></fieldset><div class="qz-result" aria-live="polite"><div class="qz-ring"><span class="qz-score"></span></div><span class="qz-msg"></span><form class="qz-optin" hidden novalidate><h3>Want one email a month when Montpelier rebates change?</h3><label class="qz-lab">Your email<input type="email" name="email" autocomplete="email" required></label><input type="text" name="website" class="qz-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Email me</button><p class="qz-optin-small">The monthly update for your state, with new and closing programs. Unsubscribe any time.</p><p class="qz-optin-msg" role="status"></p></form><div class="qz-acts"><span class="qz-cta-wrap"><a class="qz-cta" href="/calculator/vt/?city=montpelier&amp;plan=heat-pump&amp;src=quiz">Estimate my rebates</a></span><button type="button" class="qz-again">Play again</button><button type="button" class="qz-share">Share my score</button></div></div></section></div>
 <!-- LEARN-QUIZ-END -->
 <section class="wrap" style="padding:24px 28px 0;"><div style="font-size:14px; line-height:2.2;">

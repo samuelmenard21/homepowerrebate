@@ -1444,12 +1444,11 @@ const base={{firstname:d.get('firstname'),lastname:d.get('lastname'),email:d.get
 city:{json.dumps(city_label.lower())},province:{json.dumps(region.upper())},service:{json.dumps(service)},upgrades:ups,
 notes:'Timeline: '+d.get('timeline')+'. Also asked: '+picks.map(p=>p.name).join('; ')+(d.get('notes')?'. Notes: '+d.get('notes'):''),
 page_url:location.href,referrer:document.referrer||'direct',website:''}};
-const res=await Promise.allSettled(picks.map(p=>fetch('https://leads.homepowerrebate.com/estimate-lead',{{method:'POST',headers:{{'Content-Type':'application/json'}},
-body:JSON.stringify({{...base,installer_name:p.name,installer_email:p.email,installer_phone:p.phone}})}}).then(r=>r.ok)));
-const ok=res.filter(r=>r.status==='fulfilled'&&r.value).length;
-if(ok){{f.innerHTML='<p class="qf-ok"><b>Thanks! Your request is on its way</b> to '+picks.map(p=>p.name).join(', ')+'. Expect a call or email within a few business days.</p>';
-document.querySelector('.qf-steps').hidden=true;if(window.gtag)gtag('event','generate_lead',{{method:'ranking_quote_form',installers:ok}});}}
-else{{b.disabled=false;m.textContent='Something went wrong. Please try again or email hello@homepowerrebate.com.';}}}});}})();
+const res=await Promise.all(picks.map(p=>window.hprSendLead({{...base,installer_name:p.name,installer_email:p.email,installer_phone:p.phone}},'ranking_quote_form',true)));
+const sent=picks.filter((p,i)=>res[i].ok),failed=picks.filter((p,i)=>!res[i].ok);
+if(sent.length){{f.innerHTML='<p class="qf-ok"><b>Thanks! Your request is on its way</b> to '+sent.map(p=>p.name).join(', ')+'. Expect a call or email within a few business days.'+(failed.length?' It did not reach '+failed.map(p=>p.name).join(', ')+'. Please try those again or email hello@homepowerrebate.com.':'')+'</p>';
+document.querySelector('.qf-steps').hidden=true;if(window.gtag)gtag('event','generate_lead',{{method:'ranking_quote_form',installers:sent.length}});}}
+else{{b.disabled=false;m.textContent=window.HPR_LEAD_ERROR;}}}});}})();
 </script>"""
 
 

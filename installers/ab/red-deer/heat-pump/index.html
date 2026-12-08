@@ -482,12 +482,11 @@ const base={firstname:d.get('firstname'),lastname:d.get('lastname'),email:d.get(
 city:"red deer",province:"AB",service:"heat-pump",upgrades:ups,
 notes:'Timeline: '+d.get('timeline')+'. Also asked: '+picks.map(p=>p.name).join('; ')+(d.get('notes')?'. Notes: '+d.get('notes'):''),
 page_url:location.href,referrer:document.referrer||'direct',website:''};
-const res=await Promise.allSettled(picks.map(p=>fetch('https://leads.homepowerrebate.com/estimate-lead',{method:'POST',headers:{'Content-Type':'application/json'},
-body:JSON.stringify({...base,installer_name:p.name,installer_email:p.email,installer_phone:p.phone})}).then(r=>r.ok)));
-const ok=res.filter(r=>r.status==='fulfilled'&&r.value).length;
-if(ok){f.innerHTML='<p class="qf-ok"><b>Thanks! Your request is on its way</b> to '+picks.map(p=>p.name).join(', ')+'. Expect a call or email within a few business days.</p>';
-document.querySelector('.qf-steps').hidden=true;if(window.gtag)gtag('event','generate_lead',{method:'ranking_quote_form',installers:ok});}
-else{b.disabled=false;m.textContent='Something went wrong. Please try again or email hello@homepowerrebate.com.';}});})();
+const res=await Promise.all(picks.map(p=>window.hprSendLead({...base,installer_name:p.name,installer_email:p.email,installer_phone:p.phone},'ranking_quote_form',true)));
+const sent=picks.filter((p,i)=>res[i].ok),failed=picks.filter((p,i)=>!res[i].ok);
+if(sent.length){f.innerHTML='<p class="qf-ok"><b>Thanks! Your request is on its way</b> to '+sent.map(p=>p.name).join(', ')+'. Expect a call or email within a few business days.'+(failed.length?' It did not reach '+failed.map(p=>p.name).join(', ')+'. Please try those again or email hello@homepowerrebate.com.':'')+'</p>';
+document.querySelector('.qf-steps').hidden=true;if(window.gtag)gtag('event','generate_lead',{method:'ranking_quote_form',installers:sent.length});}
+else{b.disabled=false;m.textContent=window.HPR_LEAD_ERROR;}});})();
 </script>
 
 <h2>What Red Deer's winter means for your heat pump</h2><p>In Red Deer, the average January low is <b>-14°C</b>, and the coldest temperature recorded from 2015-2024 was <b>-42°C</b>. That's milder than 4% of the 123 cities we track. That's true cold-climate territory. Ask for models rated to keep heating near your coldest temperatures, compare each model's heating output at -25°C, and plan for backup heat on the worst nights.</p><p class="small">Source: Open-Meteo historical weather data, 2015-2024.</p>
@@ -636,6 +635,19 @@ setTimeout(function(){items.forEach(function(x){x.classList.add('in');});},1600)
 <!-- CANONICAL-FOOTER-END -->
 <script>
 /* CANONICAL-NAV-FOOTER-JS-START */
+/* Lead sender for every installer quote form (profile and ranking pages): one POST to the Worker with a 15 second limit and an honest result {ok, status}, so a failed send never looks like a sent one. GA4 gets generate_lead on success and lead_form_error on failure (method, status and page only, nothing personal). Pass quiet=true when the form sends one event for several installers itself. */
+window.hprSendLead = function(payload, method, quiet){
+  var ctl = window.AbortController ? new AbortController() : null;
+  var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 15000) : 0;
+  return fetch('https://leads.homepowerrebate.com/estimate-lead', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload), signal: ctl ? ctl.signal : undefined})
+    .then(function(r){ return {ok:r.ok, status:r.status}; }, function(){ return {ok:false, status:0}; })
+    .then(function(res){
+      clearTimeout(timer);
+      if (window.gtag && !(quiet && res.ok)) gtag('event', res.ok ? 'generate_lead' : 'lead_form_error', {method: method || 'quote_form', status: res.status, page_path: location.pathname});
+      return res;
+    });
+};
+window.HPR_LEAD_ERROR = 'Something went wrong and your request was not sent. Please try again, or email hello@homepowerrebate.com.';
 /* Links that carry a prefill (quote finder, contact correction, installer badge) keep the bare path in the HTML, so crawlers only see one URL per page; the query is added when a visitor points at or focuses the link. */
 (function(){
   function full(a){ var q = a.getAttribute('data-query'); if (q && !a.dataset.full) { a.setAttribute('href', a.getAttribute('href') + '?' + q); a.dataset.full = '1'; } }

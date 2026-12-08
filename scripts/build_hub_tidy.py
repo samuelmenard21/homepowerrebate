@@ -3,6 +3,8 @@
 legacy sections (rebate finder, FAQ, guides) into closed <details> so the page is short. Content stays in the HTML.
 Run after build_hub_showcase.py; safe to re-run.   python3 scripts/build_hub_tidy.py
 """
+import html
+import json
 import re
 from pathlib import Path
 
@@ -139,7 +141,7 @@ def tidy(t):
     mid = toc_ids(mid)
     links = ['<a href="#find-city">Find your city</a>']
     for m in re.finditer(r'<h2[^>]*\bid="([^"]+)"[^>]*>(.*?)</h2>', mid, re.S):
-        title = strip(m.group(2))
+        title = INV.get(_norm(strip(m.group(2))), strip(m.group(2)))
         if TOC_SKIP.search(title) or len(links) >= 7:
             continue
         label = toc_label(title)
@@ -166,19 +168,20 @@ Q_HEADINGS = [(r"common questions|quick questions", "What do people ask about {n
 
 
 # Region-specific legacy headings (BC and Ontario, 2026-12-08), keyed by hub path. Same ids, so contents links keep working.
-REGION_Q = {"ca/bc": {"What BC Hydro covers.": "Which BC Hydro programs can I use?",
-                      "Every BC rebate program, by category.": "Which BC rebates can I get?",
-                      "What you should know about Power Smart 2.0.": "What questions do people ask about Power Smart 2.0?",
-                      "Before you sign anything, read this.": "What should I check before I sign anything?"},
-            "ca/on": {"What the Home Renovation Savings Program covers.": "Which Home Renovation Savings programs can I use?",
-                      "Every Ontario rebate program, by category.": "Which Ontario rebates can I get?",
-                      "What you should know about the HRSP.": "What questions do people ask about the Home Renovation Savings Program?",
-                      "Before you sign anything, read this.": "What should I check before I sign anything?"}}
+REGION_Q = json.loads((ROOT / "data" / "hub-headings.json").read_text(encoding="utf-8"))
+
+
+def _norm(x):
+    return html.unescape(x).replace("\u2019", "'").replace("\u2014", "-").strip()
+
+
+# a renamed heading maps back to its old text so the contents-bar label does not depend on the new wording
+INV = {_norm(v): _norm(k) for d in REGION_Q.values() for k, v in d.items()}
 
 
 def question_headings(t, name, path=""):
-    own = REGION_Q.get(path, {})
-    t = re.sub(r"<h2([^>]*)>(.*?)</h2>", lambda m: f"<h2{m.group(1)}>{own[strip(m.group(2))]}</h2>" if strip(m.group(2)) in own else m.group(0), t, flags=re.S)
+    own = {_norm(k): v for k, v in REGION_Q.get(path, {}).items()}
+    t = re.sub(r"<h2([^>]*)>(.*?)</h2>", lambda m: f"<h2{m.group(1)}>{html.escape(own[_norm(strip(m.group(2)))], quote=False)}</h2>" if _norm(strip(m.group(2))) in own else m.group(0), t, flags=re.S)
 
     def sub(m):
         title = strip(m.group(2))

@@ -189,6 +189,22 @@ for _parent, _anchor in [
     add(_parent, "Compare running costs:", (OIL, _anchor))
 
 
+# Added 2026-12-08: /heat-pump-vs-electric-baseboard-cost/ (heat pump vs electric resistance heat, by state and province). One anchor per parent.
+BB = "/heat-pump-vs-electric-baseboard-cost/"
+for _parent, _anchor in [
+    ("/heat-pump-vs-gas-cost-by-state/", "Heat pump vs electric baseboard heat, by state"),
+    ("/ca/heat-pump-vs-gas-cost-by-province/", "Heat pump vs electric baseboard heat, by province"),
+    ("/heat-pump-electric-bill-increase/", "Switching from baseboard to a heat pump"),
+    ("/heat-pump-vs-oil-propane-cost/", "Heat pump vs electric baseboard heat"),
+    ("/technology/cold-climate-heat-pumps-2026/", "Heat pump vs baseboard heat running cost"),
+    ("/guides/heat-pump-buyers-guide/", "Is a heat pump cheaper than baseboard heat?"),
+    ("/installers/heat-pump/", "Heat pump vs electric baseboard, by state"),
+    ("/calculator/", "Heat pump vs electric baseboard calculator"),
+    ("/us/", "Heat pump vs electric baseboard heat cost"),
+]:
+    add(_parent, "Compare running costs:", (BB, _anchor))
+
+
 def file_of(path):
     return ROOT / path.strip("/") / "index.html"
 

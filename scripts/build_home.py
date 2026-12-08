@@ -222,7 +222,7 @@ def sheet(r):
 
 
 def awards_banner():
-    """Big awards banner above the hero (2026-12-06). Counts come from data/awards/2026.json so they cannot drift."""
+    """Awards band, now after the installer strip, not above the hero (2026-12-07: it pushed the H1 and the city picker below the fold). Counts come from data/awards/2026.json so they cannot drift."""
     d = json.loads((ROOT / "data" / "awards" / "2026.json").read_text(encoding="utf-8"))
     wins = sum(len(c["winners"]) for v in d["winners"].values() for c in v)
     cities = len({(c["region"], c["slug"]) for v in d["winners"].values() for c in v})
@@ -284,9 +284,22 @@ return {{content:[{{type:"text",text:JSON.stringify(out)}}]}}}}}})}}catch(e){{}}
 <!-- HOME-HERO-END -->'''
 
 
+def calculators():
+    """Calculators strip right under the hero (2026-12-07): the tools people use first, one link each. Same list as /calculator/."""
+    items = [("/calculator/", "Rebate calculator", "Open rebates for your home, by province or state"),
+             ("/ca/heat-pump-vs-gas-cost-by-province/", "Heat pump or gas? Canada", "Yearly heating cost by province"),
+             ("/heat-pump-vs-gas-cost-by-state/", "Heat pump or gas? US", "Yearly heating cost by state"),
+             ("/stacking-calculator/", "Stacking calculator", "Add up the rebates you can combine"),
+             ("/solar-quote-checker/", "Solar quote checker", "Is your solar quote fair?")]
+    li = "".join(f'<li><a href="{h}"><b>{t}</b><span>{d}</span></a></li>' for h, t, d in items)
+    return f'''<section class="hm-sec hm-calcs" aria-labelledby="hm-calc-h">
+  <div class="hm-wrap"><h2 id="hm-calc-h">Run the numbers first</h2><ul class="hm-calc-list">{li}</ul></div>
+</section>'''
+
+
 def hp_gas_tool():
     """Feature strip for the two heat pump vs gas running-cost pages (added 2026-12-07). States no result, so it cannot go stale."""
-    return '''<section class="hm-usfed" aria-labelledby="hm-hpgas-h">
+    return '''<section class="hm-usfed hm-hpgas" aria-labelledby="hm-hpgas-h">
   <div class="hm-wrap hm-usfed-in">
     <h2 id="hm-hpgas-h">New: does a heat pump cost less to run than gas?</h2>
     <p>We counted the hours at every outdoor temperature in each place&rsquo;s winter and priced them with 2026 utility rates. See the yearly cost of a heat pump and a gas furnace, then test your own home. <a href="/ca/heat-pump-vs-gas-cost-by-province/">Canada, by province</a> &middot; <a href="/heat-pump-vs-gas-cost-by-state/">United States, by state</a></p>
@@ -691,7 +704,7 @@ def main():
     faqs = faq_items(regs, total)
     modified = max(x.get("verified_on", "") for x in FACTS.values())
     body = "\n".join([
-        hero(regs, total, picker), federal(), hp_gas_tool(), quiz_section(), planning(regs), installers_strip(), powerscore(), region_ledger(regs), changes(), how(regs), guides(), faq(faqs), close(),
+        hero(regs, total, picker), federal(), calculators(), region_ledger(regs), planning(regs), powerscore(), changes(), installers_strip(), how(regs), guides(), quiz_section(), faq(faqs), close(),
     ])
     out = (head(regs, total, faqs, modified, keep) + '\n<body class="tpl-home">\n<a class="skip-link" href="#main">Skip to main content</a>\n'
            + sprite() + "\n" + nav + '\n<main id="main" tabindex="-1" class="layout-wide layout-home">\n' + body + "\n</main>\n" + foot + "\n"

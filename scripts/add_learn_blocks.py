@@ -175,7 +175,7 @@ def wide():
         quiz = post_quiz(f.parent.name) if kind == "blog" else quiz_for(f, region, kind, service, region_hub=region_hub)
         # the quiz goes at the top of the page (the most engaging thing); the card row stays at the bottom
         t2 = QOLD.sub("", OLD.sub("", t))
-        anchor = next((m for m in ("<!-- HUB-STATS-END -->" if region_hub else "", "<!-- HUB-SEARCH-END -->", "<!-- BLOG-PHOTO-START -->") if m and m in t2), None)
+        anchor = next((m for m in ("<!-- HUB-TOC-END -->" if region_hub else "", "<!-- HUB-STATS-END -->" if region_hub else "", "<!-- HUB-SEARCH-END -->", "<!-- BLOG-PHOTO-START -->") if m and m in t2), None)
         if quiz and anchor:
             i = t2.index(anchor) + (0 if anchor.endswith("PHOTO-START -->") else len(anchor))  # blog posts: the quiz goes above the photo
             if kind == "blog":

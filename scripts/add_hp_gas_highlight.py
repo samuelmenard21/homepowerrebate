@@ -48,6 +48,12 @@ def main():
             print("skip", page)
             continue
         s = f.read_text(encoding="utf-8")
+        if "<!-- HUB-STATS-START -->" in s:  # region hubs: the calculators box links it; the banner overlapped the stats strip (2026-12-07)
+            new = re.sub(r"\n?<!-- HPGAS-LINK-START -->.*?<!-- HPGAS-LINK-END -->", "", s, flags=re.S)
+            if new != s:
+                f.write_text(new, encoding="utf-8")
+                changed += 1
+            continue
         text = TEXT_CA if href == CA else TEXT_US
         block = f"<!-- {MARK}-START -->{BOX.format(head='New: does a heat pump cost less to run than gas?', text=text, href=href, anchor=html.escape(anchor))}<!-- {MARK}-END -->"
         a, b = f"<!-- {MARK}-START -->", f"<!-- {MARK}-END -->"

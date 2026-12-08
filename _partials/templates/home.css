@@ -243,12 +243,12 @@ html[data-country="US"] .tpl-home .hm-for-ca { display: none; }
 html[data-country="US"] .tpl-home main.layout-home, html[data-country="CA"] .tpl-home main.layout-home { display: flex; flex-direction: column; }
 html[data-country="US"] .tpl-home main.layout-home > *, html[data-country="CA"] .tpl-home main.layout-home > * { order: 10; }
 html[data-country] .tpl-home main.layout-home > .hm-hero { order: 0; }
-html[data-country="US"] .tpl-home main.layout-home > .hm-usfed { order: 0; }
+html[data-country="US"] .tpl-home main.layout-home > .hm-usfed:not(.hm-hpgas) { order: 0; }
 html[data-country="CA"] .tpl-home main.layout-home > .hp-fed-wrap { order: 1; }
-html[data-country] .tpl-home main.layout-home > .hm-how { order: 2; }
+html[data-country] .tpl-home main.layout-home > .hm-plan { order: 2; }
 html[data-country] .tpl-home main.layout-home > .hm-ledger { order: 3; }
 html[data-country="US"] .tpl-home main.layout-home > .hp-fed-wrap { order: 1; margin-bottom: clamp(32px, 4vw, 56px); }
-html[data-country="CA"] .tpl-home main.layout-home > .hm-usfed { order: 1; padding-bottom: clamp(28px, 3vw, 40px); }
+html[data-country="CA"] .tpl-home main.layout-home > .hm-usfed:not(.hm-hpgas) { order: 1; padding-bottom: clamp(28px, 3vw, 40px); }
 html[data-country="US"] .tpl-home .hm-col-us, html[data-country="US"] .tpl-home .hm-ps-us { order: -1; }
 
 /* ---- Photo hero, larger type, photo steps, learn row (2026-10-24) ---- */
@@ -401,4 +401,19 @@ html[data-country="US"] .tpl-home .hm-col-us, html[data-country="US"] .tpl-home 
 .tpl-home .hm-awards-shields img { flex: 1 1 0; min-width: 0; max-width: 200px; height: auto; filter: drop-shadow(0 16px 22px rgba(0, 0, 0, .4)); }
 .tpl-home .hm-awards-shields img:nth-child(2) { transform: translateY(-16px) scale(1.1); }
 @media (max-width: 760px) { .tpl-home .hm-awards-in { grid-template-columns: 1fr; text-align: left; } .tpl-home .hm-awards-shields { order: -1; max-width: 340px; margin: 0 auto; } }
+
+/* Awards first, but compact so the headline still shows on the first screen (2026-12-07) */
 html[data-country] .tpl-home main.layout-home > .hm-awards { order: -1; }
+html[data-country] .tpl-home main.layout-home > .hm-calcs { order: 2; }
+.tpl-home .hm-awards-in { padding: clamp(18px, 2.4vw, 32px) var(--gutter, 24px); }
+.tpl-home .hm-awards-h { font-size: clamp(30px, 3.6vw, 48px); margin-bottom: 8px; }
+.tpl-home .hm-awards-text { margin-bottom: 14px; font-size: clamp(16px, 1.3vw, 18px); }
+.tpl-home .hm-awards-go { padding: 12px 22px; font-size: 16px; }
+.tpl-home .hm-awards-shields img { max-width: 120px; }
+@media (max-width: 760px) { .tpl-home .hm-awards-shields { max-width: 240px; } }
+.tpl-home .hm-calcs { padding: clamp(24px, 3vw, 40px) 0 8px; }
+.tpl-home .hm-calcs h2 { margin: 0 0 16px; font-size: clamp(24px, 2.6vw, 32px); }
+.tpl-home .hm-calc-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.tpl-home .hm-calc-list a { display: flex; flex-direction: column; gap: 4px; height: 100%; box-sizing: border-box; padding: 16px 18px; border: 1px solid var(--card-rule); border-top: 4px solid var(--amber); border-radius: 14px; background: #fff; color: var(--teal-deep); text-decoration: none; }
+.tpl-home .hm-calc-list a:hover { border-color: var(--amber); }
+.tpl-home .hm-calc-list span { font-size: 15px; color: var(--muted); }

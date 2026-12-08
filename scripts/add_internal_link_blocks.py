@@ -73,7 +73,7 @@ def inject_before_content_end(html, block, marker):
 
 def related_div(marker, heading, links):
     inner = "".join(f'<a href="{u}">{t}</a>' for u, t in links)
-    return f'<div class="related" data-auto-links="{marker}"><h4>{heading}</h4>{inner}</div>'
+    return f'<div class="related" data-auto-links="{marker}"><h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 16px">{heading}</h3>{inner}</div>'
 
 
 def write(path, new, old):

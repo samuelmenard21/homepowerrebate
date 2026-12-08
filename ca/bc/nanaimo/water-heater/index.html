@@ -356,6 +356,19 @@
 <!-- CANONICAL-FOOTER-END -->
 <script>
 /* CANONICAL-NAV-FOOTER-JS-START */
+/* Lead sender for every installer quote form (profile and ranking pages): one POST to the Worker with a 15 second limit and an honest result {ok, status}, so a failed send never looks like a sent one. GA4 gets generate_lead on success and lead_form_error on failure (method, status and page only, nothing personal). Pass quiet=true when the form sends one event for several installers itself. */
+window.hprSendLead = function(payload, method, quiet){
+  var ctl = window.AbortController ? new AbortController() : null;
+  var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 15000) : 0;
+  return fetch('https://leads.homepowerrebate.com/estimate-lead', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload), signal: ctl ? ctl.signal : undefined})
+    .then(function(r){ return {ok:r.ok, status:r.status}; }, function(){ return {ok:false, status:0}; })
+    .then(function(res){
+      clearTimeout(timer);
+      if (window.gtag && !(quiet && res.ok)) gtag('event', res.ok ? 'generate_lead' : 'lead_form_error', {method: method || 'quote_form', status: res.status, page_path: location.pathname});
+      return res;
+    });
+};
+window.HPR_LEAD_ERROR = 'Something went wrong and your request was not sent. Please try again, or email hello@homepowerrebate.com.';
 /* Links that carry a prefill (quote finder, contact correction, installer badge) keep the bare path in the HTML, so crawlers only see one URL per page; the query is added when a visitor points at or focuses the link. */
 (function(){
   function full(a){ var q = a.getAttribute('data-query'); if (q && !a.dataset.full) { a.setAttribute('href', a.getAttribute('href') + '?' + q); a.dataset.full = '1'; } }

@@ -40,22 +40,31 @@ def quote_script(city, province, source, installer_name, installer_email="", ser
     e.preventDefault();
     if (document.getElementById('ip-hp').value) return;
     var btn = document.getElementById('ip-quote-btn');
+    var err = document.getElementById('ip-quote-err');
+    if (!err) {{
+      err = document.createElement('p');
+      err.id = 'ip-quote-err'; err.setAttribute('role', 'alert');
+      err.style.cssText = 'margin:8px 0 0;color:#f3b4b4;font-size:15px;font-weight:600;line-height:1.4';
+      btn.insertAdjacentElement('afterend', err);
+    }}
+    err.textContent = '';
+    var label = btn.textContent;
     btn.disabled = true; btn.textContent = 'Sending…';
-    fetch('https://leads.homepowerrebate.com/estimate-lead', {{
-      method: 'POST',
-      headers: {{ 'Content-Type': 'application/json' }},
-      body: JSON.stringify({{
-        firstname: document.getElementById('ip-name').value,
-        email: document.getElementById('ip-email').value,
-        phone: document.getElementById('ip-phone').value,
-        page_url: location.pathname,
-        {fields}
-      }})
-    }}).catch(function(err) {{ console.error('quote request error', err); }})
-      .finally(function() {{
+    window.hprSendLead({{
+      firstname: document.getElementById('ip-name').value,
+      email: document.getElementById('ip-email').value,
+      phone: document.getElementById('ip-phone').value,
+      page_url: location.pathname,
+      {fields}
+    }}, 'profile_quote_form').then(function(res) {{
+      if (res.ok) {{
         form.style.display = 'none';
         document.getElementById('ip-quote-done').style.display = 'block';
-      }});
+      }} else {{
+        btn.disabled = false; btn.textContent = label;
+        err.textContent = window.HPR_LEAD_ERROR;
+      }}
+    }});
   }});
 }})();
 </script>

@@ -128,6 +128,7 @@ def main():
         index[sid] = {"links": list(links), "pages": len(pages), "bytes": len(text)}
         print(f"{sid}  {len(pages):5d} pages  {len(text):6d} bytes  {[l.split('/')[-1] for l in links]}")
     (OUT / "index.json").write_text(json.dumps(index, indent=1) + "\n", encoding="utf-8")
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "check_critical_css.py"), "--stamp"], check=True)  # record what this build used
 
 
 if __name__ == "__main__":

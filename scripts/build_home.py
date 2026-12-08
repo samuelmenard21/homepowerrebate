@@ -45,8 +45,7 @@ TZ = {  # browser time zone -> region shown in the sheet first (Canadian zones a
     "America/St_Johns": "nl", "America/Los_Angeles": "ca", "America/New_York": "ny", "America/Chicago": "il", "America/Denver": "co",
     "America/Detroit": "mi",
 }
-FEATURED = ["should-you-wait-federal-heat-pump-rebate", "9-questions-to-ask-heat-pump-installer", "is-my-contractors-rebate-quote-a-scam", "7-ways-to-lose-your-home-energy-rebate", "heat-pump-myths-busted",
-            "7-california-heat-pump-rebates-you-can-stack", "fair-heat-pump-quote-canada", "why-insulation-first-energy-retrofit"]
+FEATURED = ["should-you-wait-federal-heat-pump-rebate", "9-questions-to-ask-heat-pump-installer", "is-my-contractors-rebate-quote-a-scam", "7-ways-to-lose-your-home-energy-rebate"]
 GUIDES = [
     ("/guides/heat-pump-buyers-guide/", "Heat pump buyer's guide"), ("/guides/solar-battery-decision-guide/", "Solar or battery: which first?"),
     ("/insulation-rebates/", "Insulation rebates"), ("/heat-pump-water-heater/", "Heat pump water heaters"), ("/batteries/", "Home batteries compared"),
@@ -421,7 +420,7 @@ def region_ledger(regs):
             body += f'<tr><th scope="row"><a href="{r["hub"]}">{esc(r["n"])}</a><span>{r["count"]} {"city" if r["count"] == 1 else "cities"}</span></th>{cells}</tr>'
     return f'''<section class="hm-sec hm-ledger" id="regions" aria-labelledby="hm-reg-h">
   <div class="hm-wrap">
-    <h2 id="hm-reg-h">Compare places</h2>
+    <h2 id="hm-reg-h">Where do you live? Pick your province or state</h2>
     <p class="hm-intro">The biggest open rebate for each upgrade, by province and state. The highest in each column is marked. Most homes get less, and each program has its own rules. Tap a place to see its cities.</p>
     <div class="hm-mx-wrap"><table class="hm-mx"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>
   </div>
@@ -705,7 +704,7 @@ def main():
     faqs = faq_items(regs, total)
     modified = max(x.get("verified_on", "") for x in FACTS.values())
     body = "\n".join([
-        hero(regs, total, picker), federal(), calculators(), region_ledger(regs), planning(regs), powerscore(), changes(), installers_strip(), how(regs), guides(), quiz_section(), faq(faqs), close(),
+        hero(regs, total, picker), federal(), calculators(), region_ledger(regs), planning(regs), installers_strip(), how(), guides(), faq(faqs), close(),
     ])
     out = (head(regs, total, faqs, modified, keep) + '\n<body class="tpl-home">\n<a class="skip-link" href="#main">Skip to main content</a>\n'
            + sprite() + "\n" + nav + '\n<main id="main" tabindex="-1" class="layout-wide layout-home">\n' + body + "\n</main>\n" + foot + "\n"

@@ -61,10 +61,10 @@ def tidy_article(t, have):
     return re.sub(r"</div>(\s*)</details>(\s*)</article>", r"</details>\1</div>\2</article>", res)  # repair an earlier inverted fold
 
 
-TOC_SKIP = re.compile(r"not sure|weekly email|sources|newsletter|installers|not ready to talk|learn the rules before|quiz", re.I)  # last three: the LEARN block (add_learn_blocks.py)
+TOC_SKIP = re.compile(r"calculators for|not sure|weekly email|sources|newsletter|installers|not ready to talk|learn the rules before|quiz", re.I)  # last three: the LEARN block (add_learn_blocks.py)
 
 
-TOC_LABELS = [(r"rebate finder|rebate program|by category|by utility", "Rebate finder"), (r"question|faq|what you should know", "FAQ"),
+TOC_LABELS = [(r"rebate finder|rebate program|by category|by utility", "Rebate finder"), (r"question|faq|what you should know", "FAQ"), (r"which .* rebates can i get", "Rebate finder"),
               (r"before you sign|read more|guides|scams", "Guides"), (r"cities", "Cities"), (r"stack", "Rebate stack"),
               (r"utility|serves you", "Your utility"), (r"statewide|federal|covers|program", "Programs"), (r"what to do next|next", "Next steps"),
               (r"heat pump|furnace", "Heat pumps"), (r"status", "Status by city"), (r"closed", "What closed")]
@@ -155,6 +155,26 @@ def tidy(t):
     return r
 
 
+# Generic legacy headings become the question a visitor would ask (2026-12-08). The id stays, so contents links and anchors keep working.
+Q_HEADINGS = [(r"common questions|quick questions", "What do people ask about {n} rebates?"),
+              (r"what to do next", "What should I do next in {n}?"),
+              (r"rebate finder, by category", "Which {n} rebates can I get?"),
+              (r"read more", "Where can I read more about {n} rebates?"),
+              (r"what we could not confirm", "What could we not confirm in {n}?"),
+              (r"what has closed", "Which {n} rebates have closed?"),
+              (r"statewide programs that apply no matter your utility", "Which {n} programs apply on any utility?")]
+
+
+def question_headings(t, name):
+    def sub(m):
+        title = strip(m.group(2))
+        for rx, q in Q_HEADINGS:
+            if re.fullmatch(rx, title, re.I):
+                return f"<h2{m.group(1)}>{q.format(n=name)}</h2>"
+        return m.group(0)
+    return re.sub(r"<h2([^>]*)>(.*?)</h2>", sub, t, flags=re.S)
+
+
 def clean_head(t):
     """Drop the per-hub city-picker script (the shared nav picks the region from the URL) and the old Home / All States strip."""
     t = re.sub(r"\s*<script>\s*document\.addEventListener\('DOMContentLoaded', function \(\) \{ showProvinceCities\('[a-z]+'\); \}\);\s*</script>", "", t, count=1)
@@ -166,7 +186,7 @@ def main():
     for reg in HUBS:
         f = ROOT / reg / "index.html"
         t = clean_head(f.read_text(encoding="utf-8"))
-        n = tidy(t)
+        n = question_headings(tidy(t), regions.BY_CODE[regions.CODE_BY_PATH[reg]]["name"])
         f.write_text(n, encoding="utf-8")
         print(reg, len(t), "->", len(n))
 

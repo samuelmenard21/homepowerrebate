@@ -64,7 +64,7 @@ def tidy_article(t, have):
 TOC_SKIP = re.compile(r"calculators for|not sure|weekly email|sources|newsletter|installers|not ready to talk|learn the rules before|quiz", re.I)  # last three: the LEARN block (add_learn_blocks.py)
 
 
-TOC_LABELS = [(r"rebate finder|rebate program|by category|by utility", "Rebate finder"), (r"question|faq|what you should know", "FAQ"), (r"which .* rebates can i get", "Rebate finder"),
+TOC_LABELS = [(r"rebate finder|rebate program|by category|by utility", "Rebate finder"), (r"question|faq|ask about|what you should know", "FAQ"), (r"which .* rebates can i get", "Rebate finder"), (r"before i sign", "Guides"), (r"which .* programs can i use", "Programs"),
               (r"before you sign|read more|guides|scams", "Guides"), (r"cities", "Cities"), (r"stack", "Rebate stack"),
               (r"utility|serves you", "Your utility"), (r"statewide|federal|covers|program", "Programs"), (r"what to do next|next", "Next steps"),
               (r"heat pump|furnace", "Heat pumps"), (r"status", "Status by city"), (r"closed", "What closed")]
@@ -165,7 +165,21 @@ Q_HEADINGS = [(r"common questions|quick questions", "What do people ask about {n
               (r"statewide programs that apply no matter your utility", "Which {n} programs apply on any utility?")]
 
 
-def question_headings(t, name):
+# Region-specific legacy headings (BC and Ontario, 2026-12-08), keyed by hub path. Same ids, so contents links keep working.
+REGION_Q = {"ca/bc": {"What BC Hydro covers.": "Which BC Hydro programs can I use?",
+                      "Every BC rebate program, by category.": "Which BC rebates can I get?",
+                      "What you should know about Power Smart 2.0.": "What questions do people ask about Power Smart 2.0?",
+                      "Before you sign anything, read this.": "What should I check before I sign anything?"},
+            "ca/on": {"What the Home Renovation Savings Program covers.": "Which Home Renovation Savings programs can I use?",
+                      "Every Ontario rebate program, by category.": "Which Ontario rebates can I get?",
+                      "What you should know about the HRSP.": "What questions do people ask about the Home Renovation Savings Program?",
+                      "Before you sign anything, read this.": "What should I check before I sign anything?"}}
+
+
+def question_headings(t, name, path=""):
+    own = REGION_Q.get(path, {})
+    t = re.sub(r"<h2([^>]*)>(.*?)</h2>", lambda m: f"<h2{m.group(1)}>{own[strip(m.group(2))]}</h2>" if strip(m.group(2)) in own else m.group(0), t, flags=re.S)
+
     def sub(m):
         title = strip(m.group(2))
         for rx, q in Q_HEADINGS:
@@ -186,7 +200,7 @@ def main():
     for reg in HUBS:
         f = ROOT / reg / "index.html"
         t = clean_head(f.read_text(encoding="utf-8"))
-        n = question_headings(tidy(t), regions.BY_CODE[regions.CODE_BY_PATH[reg]]["name"])
+        n = question_headings(tidy(t), regions.BY_CODE[regions.CODE_BY_PATH[reg]]["name"], reg)
         f.write_text(n, encoding="utf-8")
         print(reg, len(t), "->", len(n))
 

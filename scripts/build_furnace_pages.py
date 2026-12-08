@@ -154,7 +154,7 @@ REGIONS = {
             ("New central air conditioner", "PG&E / SCE / SDG&E", "No rebate listed for homeowners."),
             ("Heat pump (statewide)", "TECH Clean California", "Waitlist only since Nov 14, 2025. Was $1,000 to $5,000."),
             ("Heat pump (income-qualified)", "HEEHRA (state IRA rebates)", "Fully reserved Feb 24, 2026; new requests waitlisted. Was up to $8,000."),
-            ("Heat pump (Sacramento)", "SMUD", "Up to $3,000 for a two-stage or variable-speed heat pump, plus up to $2,000 Go Electric bonus when replacing a gas furnace."),
+            ("Heat pump (Sacramento)", "SMUD", "Up to $3,000 for a two-stage or variable-speed heat pump, plus up to $5,500 in Go Electric rebates for panel and circuit work when replacing a gas furnace."),
             ("Heat pump (LA city)", "LADWP", "Check LADWP's current Consumer Rebate Program amounts."),
             ("Federal tax credit", "IRS 25C", "Ended for installs after Dec 31, 2025."),
             ("Free upgrades (income-qualified)", "Energy Savings Assistance (ESA)", "Free furnace and water heater repair or replacement if PG&E finds the gas unit broken or unsafe. Owners and renters."),
@@ -171,7 +171,7 @@ REGIONS = {
             ("Is there a California rebate for a new air conditioner?", "Not from PG&E, SCE or SDG&E for most homeowners. A heat pump replaces an AC and also heats, but the statewide heat pump rebates are full right now."),
             ("Is TECH Clean California still available?", "Single-family incentives were fully reserved on November 14, 2025. New requests go on a waitlist."),
             ("Can I still get the federal tax credit for a heat pump or furnace?", "No. The 25C credit ended for equipment installed after December 31, 2025."),
-            ("What does SMUD pay to switch from a gas furnace?", "Up to $3,000 for a qualifying heat pump, plus up to $2,000 from the Go Electric bonus when you replace a gas furnace or gas water heater."),
+            ("What does SMUD pay to switch from a gas furnace?", "Up to $3,000 for a qualifying heat pump, plus up to $5,500 from Go Electric rebates for panel and circuit work when you replace a gas furnace or gas water heater."),
         ],
         "sources": [
             ("PG&E rebates and incentives", "https://www.pge.com/en/save-energy-and-money/rebates-and-incentives.html"),

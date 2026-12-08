@@ -27,6 +27,7 @@ CL = json.loads((D / "climate-bins.json").read_text())
 EIA = json.loads((D / "eia-rates.json").read_text())
 CAR = json.loads((D / "ca-rates.json").read_text())
 ENGINE = (ROOT / "_partials/hp-gas-engine.js").read_text()
+COLDR = json.loads((D / "cold-ranks.json").read_text()) if (D / "cold-ranks.json").exists() else {}
 STATE_OF_CODE = {"ca": "California", "ma": "Massachusetts", "ny": "New York", "pa": "Pennsylvania", "co": "Colorado", "vt": "Vermont", "mi": "Michigan",
                  "nj": "New Jersey", "il": "Illinois", "wa": "Washington", "mn": "Minnesota"}
 PROV = {p["rep"].split("/")[0]: p for p in CAR["provinces"]}
@@ -120,6 +121,10 @@ def block(j, r, rank, total):
     backup = round(r["backupShare"] * 100)
     cold_line = (f"On the coldest nights ({deg} or lower, about 1 hour in 100 of winter) the heat pump slows down and its backup heat helps. "
                  f"Over the whole year that backup makes up about {backup}% of its electricity. The city is below freezing about {frozen} days a year.")
+    cr = COLDR.get(j["key"])
+    if cr:
+        cold_line += (f' Our model gives a typical heat pump a seasonal COP of {cr["cop"]:.1f} here, and {name} ranks <b>#{cr["rank"]} of {cr["total"]}</b> for how hard winter is on a heat pump '
+                      f'(1 is the hardest; {cr["hres"]:,} hours a year are below -15°F). <a href="/heat-pump-cold-weather-ranking/">See the cold-weather ranking</a>.')
     where = "Canadian" if j["country"] == "ca" else "U.S."
     rank_line = (f"Of the {total} {where} cities with a heat pump page on this site, {name} ranks <b>#{rank}</b> for yearly running-cost saving "
                  f"(1 is the biggest saving).")

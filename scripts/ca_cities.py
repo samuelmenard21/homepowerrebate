@@ -44,7 +44,7 @@ CITIES = {
         "smart-thermostats": ("$75 bill credit", "For enrolling an eligible smart thermostat in SCE's demand response program.", [L + "17-sce-smart-energy-program"], None)}),
 }
 SMUD = {
-    "heat-pump": ("Up to $3,000", "A two-stage or variable-stage heat pump from a participating contractor. A Go Electric bonus adds up to $500 per eligible circuit or panel, up to $2,000, when you replace a gas furnace or gas water heater.", [S + "4-smud-heat-pump-hvac-rebate", S + "7-smud-go-electric-bonus"], None),
+    "heat-pump": ("Up to $3,000", "A two-stage or variable-stage heat pump from a participating contractor. Go Electric rebates add up to $5,500 for panel and circuit work when you replace gas with electric.", [S + "4-smud-heat-pump-hvac-rebate", S + "7-smud-go-electric-bonus"], None),
     "water-heater": ("Up to $4,000", "NEEA Tier III or IV models.", [S + "5-smud-heat-pump-water-heater-rebate"], None),
     "insulation": ("Up to $3,000", "Air sealing, attic insulation and ducts through a Home Performance Program contractor.", [S + "6-smud-seal-insulate"], None),
     "battery": ("$300 per kWh, up to $6,000", "A one-time enrollment incentive for approved batteries on SMUD's Solar and Storage Rate (projects submitted from September 23, 2026). There is no separate $5,400 SMUD battery rebate.", [S + "10-smud-my-energy-optimizer-partner-battery-enrollmen"], "A 13.5 kWh battery earns 13.5 x $300 = $4,050."),

@@ -66,7 +66,7 @@ HUBS = {
               "h1": "California Home Energy Rebates 2026: What's Still Open", "eyebrow": "SMUD · City utilities · SCE · SGIP",
               "short": "Most statewide California rebates are closed or waitlisted in 2026: TECH Clean California and the HEEHRA heat pump rebate are fully reserved, and the federal tax credits ended on December 31, 2025. Your best money now depends on your utility: SMUD pays up to $3,000 for a heat pump and $6,000 for a battery, and city utilities in Glendale, Burbank and Pasadena have their own rebates. PG&E, SCE and SDG&E customers mostly have income-qualified programs.",
               "rows": [
-                  ("Heat pump", "SMUD (Sacramento)", "Up to $3,000, plus up to $2,000 Go Electric bonus", "Participating contractor. Bonus for switching from gas.", "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home"),
+                  ("Heat pump", "SMUD (Sacramento)", "Up to $3,000, plus up to $5,500 Go Electric rebates", "Participating contractor. Bonus for switching from gas.", "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home"),
                   ("Heat pump water heater", "SMUD", "Up to $4,000", "NEEA Tier III or IV models.", "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home"),
                   ("Home battery", "SMUD", "$300 per kWh, up to $6,000", "Solar and Storage Rate; enroll within 90 days.", "https://www.smud.org/Going-Green/Battery-Storage"),
                   ("Heat pump (replacing gas)", "Glendale Water & Power", "$1,000 per ton, up to $5,000", "Until funds run out.", "https://www.glendaleca.gov/government/departments/glendale-water-and-power/residential-customers/residential-programs/smart-home-rebate-program"),

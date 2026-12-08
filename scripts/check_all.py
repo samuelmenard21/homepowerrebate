@@ -24,12 +24,15 @@ FAST = [
     ("Internal links, redirects and shadowed pages", ["scripts/check_internal_links.py"]),
     ("Redirect rule limit (2,000 static, 100 dynamic)", ["scripts/compact_redirects.py", "--check"]),
     ("No new one-off stylesheet combinations", ["scripts/check_stylesheet_combos.py"]),
+    ("Critical CSS is in step with the stylesheets", ["scripts/check_critical_css.py"]),
     ("Heat pump vs gas: US rates and page", ["scripts/check_hp_gas_tool.py"]),
     ("Heat pump vs gas: Canada rates and page", ["scripts/check_hp_gas_ca.py"]),
+    ("Heat pump vs oil and propane: prices and page", ["scripts/check_hp_oil.py"]),
 ]
 
 SLOW = [
     ("Rebuild equals live (generator sync)", ["scripts/check_generator_sync.py"]),
+    ("Colour contrast (needs Chrome)", ["scripts/check_contrast.py"]),
     ("Near-duplicate pages", ["scripts/check_duplicate_content.py", "--near-duplicate-threshold", "0.90"]),
 ]
 

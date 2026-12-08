@@ -210,6 +210,14 @@ def embed_page(spec, pub):
 </body></html>"""
 
 
+TOOLS = [
+    ("/heat-pump-vs-gas-cost-by-state/", "Heat pump or gas: heating cost by U.S. state", "Yearly cost for a default home in all 50 states and DC, with a home calculator."),
+    ("/ca/heat-pump-vs-gas-cost-by-province/", "Heat pump or gas: heating cost by Canadian province", "BC, Saskatchewan, Manitoba, Ontario and Quebec, from each utility's own prices."),
+    ("/stacking-calculator/", "Rebate stacking calculator", "Add up the open rebates you can combine in your city."),
+    ("/solar-quote-checker/", "Solar quote checker", "Is the price on your solar quote fair?"),
+    ("/programs/national-heat-pump-rebate/do-i-qualify/", "Federal heat pump rebate: do I qualify?", "What Ottawa has said so far and what to do now."),
+    ("/rebate-sheet/", "Printable rebate sheets by city", "A one-page list of open rebates for your city."),
+]
 COMING = [(r["name"], f"/{r['path']}/") for r in regions.REGIONS if r["code"] != "bc"]
 
 
@@ -224,12 +232,14 @@ def picker(specs):
     if left:
         coming = ("<h2>Coming next</h2><p>We add a calculator only when every program in it has been checked against the program's own page. Until then, use the rebate guide: "
                   + " · ".join(f'<a href="{u}">{e(n)}</a>' for n, u in left) + ".</p>")
-    body = f"""<header class="hero"><div class="wrap"><h1>Home Rebate Calculators</h1><p>Pick your province or state, answer a few questions and see the rebates you can claim, with the official source for every amount. Free for homeowners, and we show top-rated installers in your city.</p></div></header>
-<section class="body"><div class="wrap rc-wrap"><h2>Canada</h2><ul>{ca}</ul><h2>United States</h2><ul>{us}</ul>{coming}
-<h2>How these calculators work</h2><p>Each amount comes from the program's own page, and every result shows the date we last checked it. We only add up programs that are open today. Programs on a waitlist, paused or closed are shown but never counted. Nobody pays to be included.</p>
+    tools = "".join(f'<li><a href="{u}"><b>{e(t)}</b></a> <span class="small">{e(d)}</span></li>' for u, t, d in TOOLS)
+    body = f"""<header class="hero"><div class="wrap"><h1>Home Rebate Calculators</h1><p>Every calculator on HomePowerRebate in one place. Pick your province or state to see the rebates you can claim, or use a tool to compare heating costs and check a solar quote. Each amount has its official source.</p></div></header>
+<section class="body"><div class="wrap rc-wrap"><h2>Rebate calculators: Canada</h2><ul>{ca}</ul><h2>Rebate calculators: United States</h2><ul>{us}</ul>
+<h2>Other calculators and tools</h2><ul>{tools}</ul>{coming}
+<h2>How these calculators work</h2><p>Each rebate amount comes from the program's own page, and every result shows the date we last checked it. We only add up programs that are open today. Programs on a waitlist, paused or closed are shown but never counted. The heating cost tools are estimates from published utility prices and local winter weather, and they list their assumptions. Nobody pays to be included.</p>
 <h2>Are you an installer?</h2><p>Add our rebate calculator to your website. It links back to us and nothing else changes. <a href="/calculator/widget/">See how</a>.</p></div></section>"""
     return shell("Home Rebate Calculators: Heat Pump, Solar and Battery | HomePowerRebate",
-                 "Free home rebate calculators for 10 provinces and states. Choose yours to see the rebates you can claim, with an official source for every amount.",
+                 "Every home rebate and heating cost calculator in one place, for 23 provinces and states. Official source for every amount.",
                  "/calculator/", "bc", body, [])
 
 

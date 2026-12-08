@@ -213,6 +213,7 @@ def embed_page(spec, pub):
 TOOLS = [
     ("/heat-pump-vs-gas-cost-by-state/", "Heat pump or gas: heating cost by U.S. state", "Yearly cost for a default home in all 50 states and DC, with a home calculator."),
     ("/ca/heat-pump-vs-gas-cost-by-province/", "Heat pump or gas: heating cost by Canadian province", "BC, Saskatchewan, Manitoba, Ontario and Quebec, from each utility's own prices."),
+    ("/heat-pump-electric-bill-increase/", "How much a heat pump raises your electric bill", "Extra kWh and dollars a month in every state and five provinces, plus your own bill."),
     ("/stacking-calculator/", "Rebate stacking calculator", "Add up the open rebates you can combine in your city."),
     ("/solar-quote-checker/", "Solar quote checker", "Is the price on your solar quote fair?"),
     ("/programs/national-heat-pump-rebate/do-i-qualify/", "Federal heat pump rebate: do I qualify?", "What Ottawa has said so far and what to do now."),

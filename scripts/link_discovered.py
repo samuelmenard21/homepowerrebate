@@ -144,6 +144,21 @@ for _parent, _anchor in [
     add(_parent, "Compare running costs:", (CA_GAS, _anchor))
 
 
+# Added 2026-12-08: /heat-pump-electric-bill-increase/ (extra kWh and dollars a heat pump adds). One anchor per parent.
+BILL = "/heat-pump-electric-bill-increase/"
+for _parent, _anchor in [
+    ("/heat-pump-vs-gas-cost-by-state/", "How much a heat pump adds to your electric bill"),
+    ("/ca/heat-pump-vs-gas-cost-by-province/", "Extra electric bill with a heat pump, by province"),
+    ("/technology/cold-climate-heat-pumps-2026/", "What a heat pump adds to the electric bill"),
+    ("/guides/heat-pump-buyers-guide/", "Will a heat pump raise my electric bill?"),
+    ("/installers/heat-pump/", "Heat pump electric bill increase by state"),
+    ("/calculator/", "Heat pump electric bill calculator"),
+    ("/us/", "Heat pump electric bill increase by state"),
+    ("/programs/utility-comparison/", "Extra kWh a heat pump uses by state"),
+]:
+    add(_parent, "Compare running costs:", (BILL, _anchor))
+
+
 def file_of(path):
     return ROOT / path.strip("/") / "index.html"
 

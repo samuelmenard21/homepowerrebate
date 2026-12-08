@@ -174,6 +174,21 @@ for _parent, _anchor in [
     add(_parent, "Compare running costs:", (COLD, _anchor))
 
 
+# Added 2026-12-08: /heat-pump-vs-oil-propane-cost/ (heat pump vs heating oil and propane, by state). One anchor per parent.
+OIL = "/heat-pump-vs-oil-propane-cost/"
+for _parent, _anchor in [
+    ("/heat-pump-vs-gas-cost-by-state/", "Heat pump vs heating oil and propane, by state"),
+    ("/heat-pump-electric-bill-increase/", "Switching from oil or propane to a heat pump"),
+    ("/heat-pump-cold-weather-ranking/", "Heat pump cost against oil and propane"),
+    ("/technology/cold-climate-heat-pumps-2026/", "Heat pump vs oil furnace running cost"),
+    ("/guides/heat-pump-buyers-guide/", "Is a heat pump cheaper than oil or propane?"),
+    ("/installers/heat-pump/", "Heat pump vs oil and propane, by state"),
+    ("/calculator/", "Heat pump vs oil and propane calculator"),
+    ("/us/", "Heat pump vs heating oil and propane cost"),
+]:
+    add(_parent, "Compare running costs:", (OIL, _anchor))
+
+
 def file_of(path):
     return ROOT / path.strip("/") / "index.html"
 

@@ -148,19 +148,65 @@ Questions or corrections: hello@homepowerrebate.com
 """
 
 
-def datapackage(month, today):
+def readme_changes(month, chg, baseline_date, today, note=""):
+    kinds = {}
+    for r in chg:
+        kinds[r["change"]] = kinds.get(r["change"], 0) + 1
+    regions = sorted({r["region"] for r in chg})
+    cols = "\n".join(f"- `{c}`: {DESC[c]}" for c in CHANGE_COLS)
+    return f"""# Home energy rebate programs that changed in Canada and the US ({month})
+
+{len(chg)} home energy rebate programs changed their amount or status between {baseline_date} and {today} ({", ".join(f"{k.replace('_', ' ')} {v}" for k, v in sorted(kinds.items()))}).
+Each row names the program, what it was, what it is now, the official page the new value was read from and the date we read it.
+
+Published by HomePowerRebate (https://homepowerrebate.com/), an independent site, not a government or utility. Snapshot date: {today}.
+
+## File
+
+- `rebate-changes.csv`: {len(chg)} rows. Regions: {", ".join(regions)}.
+
+## Columns
+
+{cols}
+
+## How it was collected
+
+Each row compares our hand-checked rebate facts at {baseline_date} with today. {note}
+A value is only changed after we read the program administrator's own page (utility, provincial or state agency, federal department); `source_url` names that page. Programs that we started covering during this period are left out: those reflect our coverage growing, not a program changing. This list is a hand-picked selection of the clearest changes, not every row that differs between the two dates.
+Rebate rules change often. Treat `verified_on` as the freshness date and confirm with the administrator before relying on a row to apply.
+
+## Limits
+
+- Amounts are text as published (ranges, per-ton rates, conditions), not normalised numbers.
+- Only changes to programs we already tracked at {baseline_date} appear. A program missing here may still have changed.
+- Currency is CAD for Canadian programs and USD for US programs.
+- This is information, not advice, and not an offer or a guarantee of any rebate.
+
+## License and citation
+
+Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ . Use it freely, including commercially, with credit.
+
+Suggested citation: HomePowerRebate (2026). Home energy rebate programs that changed in Canada and the US ({month}). https://homepowerrebate.com/data-release/
+
+Questions or corrections: hello@homepowerrebate.com
+"""
+
+
+def datapackage(month, today, changes_only=False):
     def table(name, cols):
         return {"name": name, "path": f"{name}.csv", "format": "csv", "mediatype": "text/csv", "encoding": "utf-8",
                 "schema": {"fields": [{"name": c, "type": "date" if c == "verified_on" else "string", "description": DESC[c]} for c in cols]}}
-    return {"name": f"home-energy-rebate-programs-{month}", "title": "Home energy rebate programs in Canada and the US, with sources and change history",
+    return {"name": f"home-energy-rebate-programs-{month}", "title": "Home energy rebate programs that changed in Canada and the US" if changes_only else "Home energy rebate programs in Canada and the US, with sources and change history",
             "version": month, "created": today, "licenses": [{"name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Attribution 4.0"}],
-            "homepage": "https://homepowerrebate.com/data-release/", "resources": [table("rebate-programs", PROGRAM_COLS), table("rebate-changes", CHANGE_COLS)]}
+            "homepage": "https://homepowerrebate.com/data-release/", "resources": ([] if changes_only else [table("rebate-programs", PROGRAM_COLS)]) + [table("rebate-changes", CHANGE_COLS)]}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("month")
     ap.add_argument("--baseline")
+    ap.add_argument("--pick", help="JSON file {note, keys:['change:id', ...]}: keep only these rows (with --changes-only)")
+    ap.add_argument("--changes-only", action="store_true", help="publish only amount and status changes (no programs table, no 'added' rows)")
     a = ap.parse_args()
     y, m = a.month.split("-")
     first = f"{y}-{m}-01"
@@ -170,11 +216,27 @@ def main():
     prog, chg = programs(names), changes(base, names)
     out = ROOT / "data-release" / "dataset" / a.month
     out.mkdir(parents=True, exist_ok=True)
-    write_csv(out / "rebate-programs.csv", PROGRAM_COLS, prog)
-    write_csv(out / "rebate-changes.csv", CHANGE_COLS, chg)
     today = date.today().isoformat()
-    (out / "README.md").write_text(readme(a.month, prog, chg, bdate, today), encoding="utf-8")
-    (out / "datapackage.json").write_text(json.dumps(datapackage(a.month, today), indent=2), encoding="utf-8")
+    if a.changes_only:
+        chg = [r for r in chg if r["change"] != "added"]
+        note = ""
+        if a.pick:
+            pk = json.loads(Path(a.pick).read_text())
+            keys = set(pk["keys"])
+            chg = [r for r in chg if f'{r["change"]}:{r["id"]}' in keys]
+            missing = keys - {f'{r["change"]}:{r["id"]}' for r in chg}
+            if missing:
+                sys.exit(f"picked rows not found: {sorted(missing)}")
+            note = pk.get("note", "")
+        for stale in ("rebate-programs.csv",):
+            (out / stale).unlink(missing_ok=True)
+        write_csv(out / "rebate-changes.csv", CHANGE_COLS, chg)
+        (out / "README.md").write_text(readme_changes(a.month, chg, bdate, today, note), encoding="utf-8")
+    else:
+        write_csv(out / "rebate-programs.csv", PROGRAM_COLS, prog)
+        write_csv(out / "rebate-changes.csv", CHANGE_COLS, chg)
+        (out / "README.md").write_text(readme(a.month, prog, chg, bdate, today), encoding="utf-8")
+    (out / "datapackage.json").write_text(json.dumps(datapackage(a.month, today, a.changes_only), indent=2), encoding="utf-8")
     for f in sorted(out.iterdir()):
         print(f"{f.name}: {f.stat().st_size:,} bytes sha256 {hashlib.sha256(f.read_bytes()).hexdigest()[:12]}")
     print(f"{len(prog)} programs, {len(chg)} changes since {bdate} ({base[:8]}) -> {out.relative_to(ROOT)}")

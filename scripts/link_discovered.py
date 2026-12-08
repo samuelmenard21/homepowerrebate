@@ -144,6 +144,36 @@ for _parent, _anchor in [
     add(_parent, "Compare running costs:", (CA_GAS, _anchor))
 
 
+# Added 2026-12-08: /heat-pump-electric-bill-increase/ (extra kWh and dollars a heat pump adds). One anchor per parent.
+BILL = "/heat-pump-electric-bill-increase/"
+for _parent, _anchor in [
+    ("/heat-pump-vs-gas-cost-by-state/", "How much a heat pump adds to your electric bill"),
+    ("/ca/heat-pump-vs-gas-cost-by-province/", "Extra electric bill with a heat pump, by province"),
+    ("/technology/cold-climate-heat-pumps-2026/", "What a heat pump adds to the electric bill"),
+    ("/guides/heat-pump-buyers-guide/", "Will a heat pump raise my electric bill?"),
+    ("/installers/heat-pump/", "Heat pump electric bill increase by state"),
+    ("/calculator/", "Heat pump electric bill calculator"),
+    ("/us/", "Heat pump electric bill increase by state"),
+    ("/programs/utility-comparison/", "Extra kWh a heat pump uses by state"),
+]:
+    add(_parent, "Compare running costs:", (BILL, _anchor))
+
+
+# Added 2026-12-08: /heat-pump-cold-weather-ranking/ (cities ranked by how cold winter is for a heat pump). One anchor per parent.
+COLD = "/heat-pump-cold-weather-ranking/"
+for _parent, _anchor in [
+    ("/heat-pump-vs-gas-cost-by-state/", "Cities ranked by how cold winter is for a heat pump"),
+    ("/ca/heat-pump-vs-gas-cost-by-province/", "Will a heat pump work in a cold Canadian winter?"),
+    ("/heat-pump-electric-bill-increase/", "Which cities are hardest on a heat pump"),
+    ("/technology/cold-climate-heat-pumps-2026/", "Heat pump cold-weather ranking of our cities"),
+    ("/guides/heat-pump-buyers-guide/", "Will a heat pump work where I live?"),
+    ("/installers/heat-pump/", "Heat pumps in cold weather, city by city"),
+    ("/calculator/", "Will a heat pump work where you live?"),
+    ("/us/", "Heat pump cold-weather ranking, by city"),
+]:
+    add(_parent, "Compare running costs:", (COLD, _anchor))
+
+
 def file_of(path):
     return ROOT / path.strip("/") / "index.html"
 

@@ -230,7 +230,7 @@ PROGRAMS = {
             ("New York: EmPower+", "Free up to $12,000 to $14,000", "Low-income homes; moderate income gets 50% up to $6,000 to $7,000.", "https://www.nyserda.ny.gov/All-Programs/EmPower-New-York-Program"),
             ("Massachusetts: Mass Save", "Up to $8,500 (up to $16,000 income-qualified)", "Plus 0% HEAT Loan and 75% to 100% off insulation.", "https://goclean.masscec.com/homeowners/air-source-heat-pumps/"),
             ("Massachusetts: state solar tax credit", "15% of cost", "State income tax credit; still available.", "https://goclean.masscec.com/homeowners/solar-electricity/"),
-            ("California: SMUD (Sacramento)", "Heat pump up to $3,000; water heater up to $4,000", "Plus up to $2,000 Go Electric bonus when replacing gas.", "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home"),
+            ("California: SMUD (Sacramento)", "Heat pump up to $3,000; water heater up to $4,000", "Plus up to $5,500 in Go Electric rebates for panel and circuit work when replacing gas.", "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home"),
             ("California: LADWP (Los Angeles)", "Heat pump up to $2,500 per ton", "Water heater up to $2,500.", "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program"),
             ("California: TECH Clean California and HEEHRA", "Fully reserved", "Waitlist only.", "https://techcleanca.com/incentives/single-family-incentives/"),
             ("Vermont: Efficiency Vermont", "Up to $2,200 ducted heat pump", "Plus income bonuses and up to $2,000 from Green Mountain Power for income-eligible homes.", "https://www.efficiencyvermont.com/rebates/list/heat-pump-heating-cooling-system"),

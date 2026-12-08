@@ -34,6 +34,7 @@ LEARN = {"heat-pumps": ("heat-pump", "heat pump"), "solar": ("solar", "solar"), 
          "ev-chargers": ("ev", "EV charger"), "smart-thermostats": ("thermostat", "smart thermostat"), "appliances": (None, "appliance")}
 COST_STATE = "/heat-pump-vs-gas-cost-by-state/"
 COST_PROV = "/ca/heat-pump-vs-gas-cost-by-province/"
+BILL = "/heat-pump-electric-bill-increase/"
 COST_PROV_CODES = {p["rep"].split("/")[0] for p in json.loads((ROOT / "data/hp-vs-gas/ca-rates.json").read_text())["provinces"]}
 
 
@@ -92,6 +93,7 @@ def city_block(code, country, slug, name, cat, have, href):
             links.append((COST_STATE, f"Heat pump or gas: what does heating cost in {name}?"))
         elif code in COST_PROV_CODES:
             links.append((COST_PROV, f"Heat pump or gas: what does heating cost in {name}?"))
+        links.append((BILL, "How much will a heat pump add to your electric bill?"))
     if cat == "solar":
         links.append(("/solar-quote-checker/", "Is your solar quote fair? Check the price"))
     if (ROOT / "stacking-calculator" / href.strip("/") / "index.html").exists() and cat in (None, "battery", "solar", "insulation", "water-heater", "windows-doors", "windows"):
@@ -131,6 +133,7 @@ def region_block(r, cat, have):
             links.append((COST_STATE, f"Heat pump or gas: what does heating cost in {name}?"))
         elif code in COST_PROV_CODES:
             links.append((COST_PROV, f"Heat pump or gas: what does heating cost in {name}?"))
+        links.append((BILL, "How much will a heat pump add to your electric bill?"))
     if cat == "solar":
         links.append(("/solar-quote-checker/", "Is your solar quote fair? Check the price"))
     if cat is None:
@@ -173,7 +176,8 @@ def main():
         links.append(("/stacking-calculator/", "Which rebates can I combine in my city?"))
         if slug == "heat-pumps":
             links += [(COST_STATE, "Heat pump or gas: yearly heating cost in every U.S. state"),
-                      (COST_PROV, "Heat pump or gas: yearly heating cost by Canadian province")]
+                      (COST_PROV, "Heat pump or gas: yearly heating cost by Canadian province"),
+                      (BILL, "How much will a heat pump raise your electric bill?")]
         links.append(("/get-quotes/", "See my rebates and top-rated installers near me"))
         blk = card("Try the calculators", f"Work out what a {word} could save you and which rebates are open where you live.", links)
         s = f.read_text(encoding="utf-8")

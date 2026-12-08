@@ -417,3 +417,6 @@ html[data-country] .tpl-home main.layout-home > .hm-calcs { order: 2; }
 .tpl-home .hm-calc-list a { display: flex; flex-direction: column; gap: 4px; height: 100%; box-sizing: border-box; padding: 16px 18px; border: 1px solid var(--card-rule); border-top: 4px solid var(--amber); border-radius: 14px; background: #fff; color: var(--teal-deep); text-decoration: none; }
 .tpl-home .hm-calc-list a:hover { border-color: var(--amber); }
 .tpl-home .hm-calc-list span { font-size: 15px; color: var(--muted); }
+
+/* Short answer under the headline (2026-12-07): the one paragraph search and AI answers can lift. */
+.tpl-home .hm-short { max-width: 40em; margin: 0 0 22px; padding: 12px 16px; border-left: 4px solid var(--amber-bright); background: rgba(255, 255, 255, .08); border-radius: 0 10px 10px 0; font-size: clamp(16px, 1.3vw, 18px); line-height: 1.5; color: rgba(250, 247, 242, .95); }

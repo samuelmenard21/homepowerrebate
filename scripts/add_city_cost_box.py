@@ -147,7 +147,7 @@ def block(j, r, rank, total):
 <div class="cb-wide"><label for="cb-reb">Rebates you will get, $ (optional)</label><input id="cb-reb" type="number" min="0" step="100" inputmode="numeric" value="0"></div></div></form>
 <div class="cb-out" id="cb-out" aria-live="polite" hidden></div></details>
 <p class="cb-reb">{reb}</p>
-<p class="cb-src">An estimate, not a quote. It does not include cooling or a gas connection charge. Rates read {date_words(j['read'])}: <a href="{j['esrc']}" rel="noopener" target="_blank">electricity</a>, <a href="{j['gsrc']}" rel="noopener" target="_blank">gas</a>. <a href="{'/ca/heat-pump-vs-gas-cost-by-province/' if j['country'] == 'ca' else '/heat-pump-vs-gas-cost-by-state/'}" data-cb="full">See every {'province' if j['country'] == 'ca' else 'state'} and how we worked it out</a>.</p>
+<p class="cb-src">An estimate, not a quote. It does not include cooling or a gas connection charge. Rates read {date_words(j['read'])}: <a href="{j['esrc']}" rel="noopener" target="_blank">electricity</a>, <a href="{j['gsrc']}" rel="noopener" target="_blank">gas</a>. <a href="{'/ca/heat-pump-vs-gas-cost-by-province/' if j['country'] == 'ca' else '/heat-pump-vs-gas-cost-by-state/'}" data-cb="full">See every {'province' if j['country'] == 'ca' else 'state'} and how we worked it out</a>. <a href="/heat-pump-electric-bill-increase/">How much will it add to your electric bill?</a></p>
 <script>{ENGINE}</script><script type="application/json" id="cb-data">{dj}</script>
 <script>(function(){{var D=JSON.parse(document.getElementById('cb-data').textContent),E=window.HPGAS,$=function(i){{return document.getElementById(i)}};
 var m=function(v){{return(v<0?'-':'')+'$'+Math.round(Math.abs(v)).toLocaleString('en-US')}};

@@ -41,7 +41,9 @@ def main():
     picker = {r["c"]: {k[0] for k in r["k"]} for r in json.loads(m.group(1))} if m else {}
     m = re.search(r"const SURVEY_REGIONS = \[([^\]]*)\]", router)
     survey = set(re.findall(r"'([a-z]+)'", m.group(1))) if m else set()
-    if "import REGION_DATA from './data/regions.json'" in router and "REGION_LIST.map(r => r.code)" in router:
+    cfg = read("worker/config.js") + read("worker/forms.js")  # lead-router.js was split into worker/ modules (#346)
+    if ("import REGION_DATA from './data/regions.json'" in router and "REGION_LIST.map(r => r.code)" in router) or (
+            "import REGION_DATA from '../data/regions.json'" in cfg and "SURVEY_REGIONS" in cfg and "REGION_LIST.map(r => r.code)" in cfg):
         survey = {r["code"] for r in regions.REGIONS}  # the Worker reads data/regions.json itself
     survey_page = read("installers/survey/index.html")
     gaps = []

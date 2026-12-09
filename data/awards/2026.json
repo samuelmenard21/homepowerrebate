@@ -3,7 +3,7 @@
  "live": true,
  "ratings_collected": "2026-12-06",
  "rules": {
-  "companies_per_city": 8,
+  "companies_per_city": 1,
   "winners_per_city": 3,
   "min_reviews": 50,
   "min_rating": 4.5
@@ -3434,6 +3434,37 @@
    },
    {
     "region": "ny",
+    "city": "Babylon",
+    "slug": "babylon",
+    "ranking_url": "/installers/ny/babylon/heat-pump/",
+    "companies": 8,
+    "eligible": 1,
+    "third_vs_fourth_gap": null,
+    "replaced": [
+     {
+      "name": "ALL Seasons Air Conditioning",
+      "reason": "website not checked, no evidence it offers this service"
+     },
+     {
+      "name": "Climate Masters Heating & Air Conditioning",
+      "reason": "website not checked, no evidence it offers this service"
+     }
+    ],
+    "winners": [
+     {
+      "name": "GallettAir Inc. Heating & Air Conditioning",
+      "rating": 4.9,
+      "reviews": 436,
+      "score": 4.878,
+      "profile": "/installers/profiles/ny/babylon/gallettair-inc-heating-air-conditioning/",
+      "has_email": true,
+      "email": "service@gallettair.com",
+      "website": "http://www.gallettair.com/"
+     }
+    ]
+   },
+   {
+    "region": "ny",
     "city": "Brookhaven",
     "slug": "brookhaven",
     "ranking_url": "/installers/ny/brookhaven/heat-pump/",
@@ -3480,7 +3511,7 @@
     "slug": "buffalo",
     "ranking_url": "/installers/ny/buffalo/heat-pump/",
     "companies": 12,
-    "eligible": 7,
+    "eligible": 8,
     "third_vs_fourth_gap": 0.001,
     "replaced": [],
     "winners": [
@@ -4519,6 +4550,53 @@
    },
    {
     "region": "on",
+    "city": "Niagara Falls",
+    "slug": "niagara-falls",
+    "ranking_url": "/installers/on/niagara-falls/heat-pump/",
+    "companies": 7,
+    "eligible": 3,
+    "third_vs_fourth_gap": null,
+    "replaced": [
+     {
+      "name": "Calcon Plumbing and Heating",
+      "reason": "fewer than 50 reviews"
+     }
+    ],
+    "winners": [
+     {
+      "name": "Evans Heating & Cooling",
+      "rating": 4.8,
+      "reviews": 1002,
+      "score": 4.793,
+      "profile": "/installers/profiles/on/niagara-falls/evans-heating-cooling/",
+      "has_email": false,
+      "email": "",
+      "website": "https://www.evansheatingandcooling.ca/?utm_source=gmb&utm_medium=organic"
+     },
+     {
+      "name": "Niagara Home Heating",
+      "rating": 4.8,
+      "reviews": 131,
+      "score": 4.752,
+      "profile": "/installers/profiles/on/niagara-falls/niagara-home-heating/",
+      "has_email": true,
+      "email": "info@niagarahomeheating.com",
+      "website": "https://www.niagarahomeheating.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp"
+     },
+     {
+      "name": "Superior Plumbing & Heating of Niagara Falls",
+      "rating": 4.6,
+      "reviews": 72,
+      "score": 4.574,
+      "profile": "/installers/profiles/on/niagara-falls/superior-plumbing-heating-of-niagara-falls/",
+      "has_email": true,
+      "email": "info@superiorplumbing.ca",
+      "website": "https://superiorplumbing.ca/niagara-falls/?utm_source=gmb&utm_medium=organic&utm_campaign=gmb"
+     }
+    ]
+   },
+   {
+    "region": "on",
     "city": "Oakville",
     "slug": "oakville",
     "ranking_url": "/installers/on/oakville/heat-pump/",
@@ -5249,6 +5327,28 @@
       "reviews": 323,
       "score": 4.871,
       "profile": "/installers/profiles/vt/burlington/lloyd-plumbing-heating-air-electrical/",
+      "has_email": true,
+      "email": "info@calllloyd.com",
+      "website": "https://calllloyd.com/?utm_campaign=google_business&utm_source=google_business"
+     }
+    ]
+   },
+   {
+    "region": "vt",
+    "city": "Montpelier",
+    "slug": "montpelier",
+    "ranking_url": "/us/vt/montpelier/",
+    "companies": 1,
+    "eligible": 1,
+    "third_vs_fourth_gap": null,
+    "replaced": [],
+    "winners": [
+     {
+      "name": "Lloyd Plumbing Heating Air Electrical",
+      "rating": 4.8,
+      "reviews": 987,
+      "score": 4.793,
+      "profile": "/installers/profiles/vt/montpelier/lloyd-plumbing-heating-air-electrical/",
       "has_email": true,
       "email": "info@calllloyd.com",
       "website": "https://calllloyd.com/?utm_campaign=google_business&utm_source=google_business"
@@ -7928,7 +8028,7 @@
     "replaced": [
      {
       "name": "AMM Electric Inc.",
-      "reason": "no working phone or website"
+      "reason": "website mentions solar 2 times"
      }
     ],
     "winners": [
@@ -8348,91 +8448,765 @@
    "region": "bc",
    "city": "Chilliwack",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Universal Electrical Services",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "Huntley Electrical",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Taurus Electric - Chilliwack Electrician",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Canadian Monitoring Services",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Logicworx Electric Ltd",
+     "reason": "website not checked with the strict service test"
+    }
+   ]
   },
   {
    "service": "battery",
    "region": "bc",
    "city": "Nanaimo",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Coastal Energy Ltd",
+     "reason": "website mentions battery work 0 times"
+    },
+    {
+     "name": "CNA Electric Ltd",
+     "reason": "website mentions battery work 2 times"
+    },
+    {
+     "name": "Island Electric Company",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Four Clover Electric LTD.",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "Ridgeline Roofing & Solar",
+     "reason": "hand review: does not offer this service"
+    }
+   ]
   },
   {
    "service": "battery",
    "region": "bc",
    "city": "Penticton",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Albs Electric Ltd",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "Andre's Electronic Experts - TELUS Dealer",
+     "reason": "website mentions battery work 0 times"
+    },
+    {
+     "name": "Goldco Electric",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Wine Country Electric Ltd. - Penticton",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Next Phase Electric Ltd.",
+     "reason": "website not checked with the strict service test"
+    }
+   ]
   },
   {
    "service": "battery",
    "region": "co",
    "city": "Colorado Springs",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "The Electric Way",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Awesome Home Services",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Solar Guard",
+     "reason": "website mentions battery work 0 times"
+    },
+    {
+     "name": "Batteries Plus",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "National Solar Solutions",
+     "reason": "website mentions battery work 3 times"
+    }
+   ]
   },
   {
    "service": "battery",
    "region": "mi",
    "city": "Lansing",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Wire Works",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Vredevoogd Heating & Cooling",
+     "reason": "website mentions battery work 0 times"
+    },
+    {
+     "name": "Vivint",
+     "reason": "hand review: does not offer this service"
+    },
+    {
+     "name": "Wire Works Inc",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "NovaTerra Energy",
+     "reason": "website not checked, no evidence it offers this service"
+    }
+   ]
   },
   {
    "service": "battery",
    "region": "on",
    "city": "Cambridge",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Mod Electrical Inc.",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Eco Pro Plumbing Inc",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Ferguson Electrical Solutions",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Little Electric Inc",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "SNG Electrical Services",
+     "reason": "website not checked with the strict service test"
+    }
+   ]
   },
   {
    "service": "battery",
    "region": "on",
    "city": "Kingston",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Kingston Home Services by Enercare",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Wieser Electric",
+     "reason": "website mentions battery work 3 times"
+    },
+    {
+     "name": "Kanata Elite Residential and Commercial Services",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Southeastern group Inc",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Kode Electrical Services Ltd.",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
   },
   {
    "service": "battery",
    "region": "on",
    "city": "Peterborough",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Cardinal Plumbing Electric & Septic",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "The Generator Centre",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Kawartha Eco Climate Control",
+     "reason": "website mentions battery work 0 times"
+    },
+    {
+     "name": "Central Ontario Protection",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Grounded Electrical Co.",
+     "reason": "website mentions battery work 0 times"
+    }
+   ]
   },
   {
    "service": "battery",
    "region": "on",
    "city": "Whitby",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Wilson Electric Installations Inc",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "North Electrik Inc | 24/7 Whitby Electrician",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "GT electrical Inc",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Aire One East | Whitby Furnace Repair, Heat Pump Installation & AC Services",
+     "reason": "website mentions battery work 0 times"
+    },
+    {
+     "name": "Energy Rich Electric",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "bc",
+   "city": "Fort St. John",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Pro North Heating Inc.",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Marsh & Son Ventures",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ma",
+   "city": "Cambridge",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Minuteman Plumbing, Heating & Cooling",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Hunter & Sons AC & Cooling",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Alewife Co",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ma",
+   "city": "Lawrence",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "67 Degrees Heating & Cooling",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Air Man Heating & Cooling - Mass",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "B.J Services HVAC-R",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Quality Air Solutions LLC",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Andrew plumbing and heating",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ma",
+   "city": "New Bedford",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "R G M Heating and Cooling",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "InMotion Plumbing and Heating Corp",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "JTComforts",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Coelho's Plumbing & Heating",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "K D Heating & Air Conditioning",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ma",
+   "city": "Somerville",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Green Tech Plumbing & Heating",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Briggs AC Services",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Manatee Energy Heat Pumps",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "United Refrigeration Inc",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Jim's Plumbing & Heating",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ma",
+   "city": "Springfield",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Drollett Plumbing and Heating",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Hurley & David - Air Conditioning, Heating, Plumbing, & Electrical",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Clean Air Mechanical",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "HL Bowman Inc Plumbing Heating & AC",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "McNeill Heating & Air Conditioning",
+     "reason": "website not checked, no evidence it offers this service"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "nj",
+   "city": "Atlantic City",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Ryan Laverty Plumbing Heating Cooling",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Fuman",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "Barron Plumbing and Heating LLC",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Charlie DelRoss Plumbing & Heating",
+     "reason": "rating under 4.5"
+    }
+   ]
   },
   {
    "service": "heat-pump",
    "region": "nj",
    "city": "Newark",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "HVAC ZONE INC",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "HVAC Zone Inc",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Garcia Brothers Heating & Air Conditioning",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "Garcia Brothers Heating & Air Conditioning",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "Garcia Brothers Heating & Air Conditioning",
+     "reason": "website not checked, no evidence it offers this service"
+    }
+   ]
   },
   {
    "service": "heat-pump",
    "region": "ny",
-   "city": "Babylon",
+   "city": "Beacon",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Shelter Air",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "MJS Plumbing & Heating Inc.",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Water Heater Express LLC",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
   },
   {
    "service": "heat-pump",
    "region": "ny",
    "city": "Huntington",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Gerken Plumbing and Heating",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Imperial Plumbing & Heating",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "FIX-A-LEAK Plumbing & Heating Inc.",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "JHMoran Plumbing and Heating",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "Huntington Air Conditioning",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ny",
+   "city": "Oyster Bay",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Home+ Air and Heat",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "HarmonAire Ductless Heat Pumps",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "L. Graziose Plumbing Heating & Cooling",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "August Tech Heating & Cooling",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Abalene Plumbing & Heating Inc",
+     "reason": "website not checked with the strict service test"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ny",
+   "city": "Saugerties",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Sinnott's Plumbing & Heating LLC",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Tars HVAC Mini-Split Installation",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Chris Blake Plumbing & HVAC LLC",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ny",
+   "city": "Smithtown",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Riley Plumbing & Heating LLC",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Jen Air Inc",
+     "reason": "website not checked with the strict service test"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ny",
+   "city": "Southampton",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Aire Serv of Long Island-East End",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "RezySave Heating & Air",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Okey Plumbing & Heating, Inc.",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "ny",
+   "city": "White Plains",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "AMHAC",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Jetson Home - White Plains",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Sila Heating, Air Conditioning, Plumbing & Electrical",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Gildas Plumbing & Heating Repair",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "J. Daher Air Conditioning & Heating",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "on",
+   "city": "Timmins",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Manito Plumbing and Heating Ltd.",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "Prestige Plumbing Services",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Tisdale Mechanical Contracting Ltd.",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "Crawford Mechanical",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "vt",
+   "city": "Barre",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Rowell Plumbing & Heating LLC",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "D M Furnace Man",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "J A Gould Plumbing & Heating Inc",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "SERVPRO of Barre, Montpelier",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "vt",
+   "city": "Rutland",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "The Gas Doctors",
+     "reason": "website not checked with the strict service test"
+    },
+    {
+     "name": "HEAT Squad HEAT Squad",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Jim Manley Plumbing & Heating",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Rutland Heating & Air Conditioning",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Bernie's Plumbing & Heating",
+     "reason": "fewer than 50 reviews"
+    }
+   ]
+  },
+  {
+   "service": "heat-pump",
+   "region": "vt",
+   "city": "South Burlington",
+   "result": "no award",
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Air Systems Inc",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "E & M Mechanical Inc",
+     "reason": "fewer than 50 reviews"
+    },
+    {
+     "name": "Benoure Plumbing, Heating & Air Conditioning",
+     "reason": "rating under 4.5"
+    }
+   ]
   },
   {
    "service": "solar",
    "region": "bc",
    "city": "Penticton",
    "result": "no award",
-   "reason": "only 0 eligible companies"
+   "reason": "only 0 eligible companies",
+   "skipped": [
+    {
+     "name": "Albs Electric Ltd",
+     "reason": "website not checked, no evidence it offers this service"
+    },
+    {
+     "name": "Andre's Electronic Experts - TELUS Dealer",
+     "reason": "website mentions solar 0 times"
+    },
+    {
+     "name": "Goldco Electric",
+     "reason": "website mentions solar 0 times"
+    },
+    {
+     "name": "Next Phase Electric Ltd.",
+     "reason": "website mentions solar 1 time"
+    },
+    {
+     "name": "Wine Country Electric Ltd. - Penticton",
+     "reason": "website mentions solar 0 times"
+    }
+   ]
   }
  ]
 }

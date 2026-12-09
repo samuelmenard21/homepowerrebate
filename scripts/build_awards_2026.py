@@ -2,7 +2,7 @@
 """HomePowerRebate Top-Rated Installer Awards 2026: pick the winners and build the pages (2026-11-04).
 
 Rules (docs/seo/awards-2026-plan.md): three equal winners per city and category, the three highest scores on the city ranking (the same published
-score: Google rating weighted by review count) among companies that are eligible. A city needs at least MIN_COMPANIES ranked companies, and a winner
+score: Google rating weighted by review count) among companies that are eligible. Any city we rank can have winners (Sam, 2026-12-09: no minimum number of companies, as long as the best win); a winner
 needs MIN_REVIEWS reviews, a MIN_RATING rating, a working phone or website, and must not be blocked or suppressed. If a company fails a test the next
 one up takes its place. Winners are listed alphabetically, never as 1st, 2nd, 3rd.
 Output: data/awards/2026.json (winners, scores, who was skipped and why, contact flags for the notices),
@@ -26,7 +26,7 @@ import regions as regions_mod  # noqa: E402
 
 LIVE = True
 YEAR = "2026"
-MIN_COMPANIES, MIN_REVIEWS, MIN_RATING, WINNERS = 8, 50, 4.5, 3
+MIN_COMPANIES, MIN_REVIEWS, MIN_RATING, WINNERS = 1, 50, 4.5, 3  # MIN_COMPANIES 8 -> 1 on 2026-12-09
 CATS = {"heat-pump": ("Heat pumps", "heat pump installers"), "battery": ("Home batteries", "home battery installers"), "solar": ("Solar", "solar installers")}
 SINGULAR = {"heat-pump": "Heat pump", "battery": "Home battery", "solar": "Solar"}
 MIN_SERVICE_MENTIONS = 5  # the company's own site must mention the service this often (Oct 2026 scan), unless a hand review says ok
@@ -53,6 +53,22 @@ def site_ok():
             d = json.loads(line)
             ok[(d["name"], d["city"])] = d.get("status") == "ok"
     return ok
+
+
+def rank_url(region, slug, sv, hub):
+    """The city's ranking page, or its rebate hub when we publish no ranking there (a city with one or two companies: Montpelier)."""
+    u = f"/installers/{region}/{slug}/{sv}/"
+    if (ROOT / u.strip("/") / "index.html").exists():
+        return u
+    return hub["url"] if hub else "/installers/"
+
+
+def site_loaded(r, evidence):
+    """The service scan opened the company's website (data/awards/service-evidence.json, in the repo). The website audit file lives
+    only on Sam's computer, so without this a rebuild anywhere else treated every company with no phone as unreachable (2026-12-09:
+    it dropped Babylon's winner, GallettAir, whose site the scan opened on 2026-12-06)."""
+    ev = evidence.get(_domain(r.get("website") or ""))
+    return bool(ev and ev.get("loaded"))
 
 
 def _domain(u):
@@ -126,13 +142,14 @@ def pick():
         for r in ranked:
             why = ("fewer than %d reviews" % MIN_REVIEWS if r["reviews"] < MIN_REVIEWS else "rating under %.1f" % MIN_RATING if r["rating"] < MIN_RATING
                    else "on the suppression list" if (r["email"] or "").strip().lower() in sup
-                   else "no working phone or website" if not (r["phone"] or sites.get((r["name"], r["city"])))
+                   else "no working phone or website" if not (r["phone"] or (sites[(r["name"], r["city"])] if (r["name"], r["city"]) in sites else site_loaded(r, evidence)))
                    else service_ok(r, sv, evidence, reviews))
             if not why and any(_norm(r["name"]) == _norm(x["name"]) or (_domain(r["website"]) and _domain(r["website"]) == _domain(x["website"])) for x, _ in elig):
                 why = "same company listed twice"
             (skipped if why else elig).append((r, why))
         if len(elig) < 1:  # a city with one or two verified companies gets one or two winners (rule changed 2026-12-06)
-            audit.append({"service": sv, "region": region, "city": label, "result": "no award", "reason": f"only {len(elig)} eligible companies"})
+            audit.append({"service": sv, "region": region, "city": label, "result": "no award", "reason": f"only {len(elig)} eligible companies",
+                          "skipped": [{"name": r["name"], "reason": w} for r, w in skipped[:5]]})
             continue
         top = [r for r, _ in elig[:WINNERS]]
         for r in inst:
@@ -142,7 +159,7 @@ def pick():
         nxt = elig[WINNERS][0] if len(elig) > WINNERS else None
         gap = round(br.score(top[-1]) - br.score(nxt), 3) if nxt else None
         out[sv].append({
-            "region": region, "city": label, "slug": slug, "ranking_url": f"/installers/{region}/{slug}/{sv}/", "companies": len(inst), "eligible": len(elig),
+            "region": region, "city": label, "slug": slug, "ranking_url": rank_url(region, slug, sv, hub), "companies": len(inst), "eligible": len(elig),
             "third_vs_fourth_gap": gap, "replaced": replaced,
             "winners": sorted(({"name": br.display_name(r["name"]), "rating": r["rating"], "reviews": r["reviews"], "score": round(br.score(r), 3),
                                 "profile": br.profile_url(region, r["city"], r["name"]) or "", "has_email": "@" in (r["email"] or ""), "email": (r["email"] or "").strip(),
@@ -202,7 +219,7 @@ def main():
              'Do not share this page.</p></div>')
     names = {r["code"]: r for r in regions_mod.REGIONS}
     rules = (f'<ol class="aw-steps"><li><b>Rank by Google reviews</b>Every city page ranks local installers by Google rating, weighted by how many reviews they have. A company with hundreds of good reviews ranks above one with a handful.</li>'
-             f'<li><b>Check the basics</b>At least {MIN_COMPANIES} ranked companies in the city. A winner has {MIN_REVIEWS}+ Google reviews, a rating of {MIN_RATING:.1f} or better, and a working phone or website. The company\'s own website must show that it does this work. If one fails, the next takes its place, and a city with fewer than three qualifying companies has fewer winners.</li>'
+             f'<li><b>Check the basics</b>A winner has {MIN_REVIEWS}+ Google reviews, a rating of {MIN_RATING:.1f} or better, and a working phone or website. The company\'s own website must show that it does this work. If one fails, the next takes its place, and a city with fewer than three qualifying companies has fewer winners.</li>'
              f'<li><b>Up to {WINNERS} win</b>Up to three equal winners, listed alphabetically, because the scores at the top are often very close. Nobody pays, applies or buys anything. Money never changes a ranking.</li></ol>'
              f"<p>Ratings and review counts are from Google Maps, from {e(when)}.</p>")
     sp_rows = ""
@@ -216,7 +233,7 @@ def main():
             ("Can a company pay to win or to rank higher?", "No. Nobody pays to enter, to win or to rank higher, and nobody has to apply. There is nothing to buy."),
             ("Why three winners and not one?", "Because the scores at the top are often very close. A tiny gap in a rating is not a good reason to name one company the best, so up to three are winners, listed in alphabetical order. Where fewer than three companies qualified, there are fewer winners."),
             ("I think my company's rating or listing is wrong. What can I do?", "Email hello@homepowerrebate.com. Ratings and review counts come from Google Maps, so a fix to your Google listing shows up in the next refresh. If you do not want to be listed, we remove you the same day."),
-            ("Why is my city missing?", f"A city needs at least {MIN_COMPANIES} ranked companies in a category before we name winners, and at least one of them must meet the review, rating and service tests.")]
+            ("Why is my city missing?", f"We name winners only where at least one ranked company meets the review, rating and service tests, and only in the cities we rank for that category.")]
     # one record per city across categories, for the finder and the city index
     cmap = {}
     for sv, cs in out.items():
@@ -304,7 +321,7 @@ def main():
             body += f'<h3 id="{rg["code"]}" style="margin:28px 0 12px">{e(rg["name"])}</h3><div class="aw-cities">'
             for c in cl:
                 items = "".join(winner_li(w) for w in c["winners"])
-                body += (f'<div class="aw-city" id="{c["slug"]}"><h4><a href="{c["ranking_url"]}">{e(c["city"])}</a></h4><small>{c["companies"]} companies ranked</small><ol>{items}</ol></div>')
+                body += (f'<div class="aw-city" id="{c["slug"]}"><h4><a href="{c["ranking_url"]}">{e(c["city"])}</a></h4><small>{c["companies"]} {"company" if c["companies"] == 1 else "companies"} ranked</small><ol>{items}</ol></div>')
             body += "</div>"
         body += (f'<h2 class="aw-sec">Why these companies</h2>{rules}<p>For {e(label.lower())}: {len(cs)} cities had enough ranked companies and enough that met the tests. '
                  f"In {close} of them the third and fourth place were within 0.02 of each other, which is why we do not rank the winners against each other. "

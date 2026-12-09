@@ -69,7 +69,15 @@ TOC_SKIP = re.compile(r"calculators for|not sure|weekly email|sources|newsletter
 TOC_LABELS = [(r"rebate finder|rebate program|by category|by utility", "Rebate finder"), (r"question|faq|ask about|what you should know", "FAQ"), (r"which .* rebates can i get", "Rebate finder"), (r"before i sign", "Guides"), (r"which .* programs can i use", "Programs"),
               (r"before you sign|read more|guides|scams", "Guides"), (r"cities", "Cities"), (r"stack", "Rebate stack"),
               (r"utility|serves you", "Your utility"), (r"statewide|federal|covers|program", "Programs"), (r"what to do next|next", "Next steps"),
-              (r"heat pump|furnace", "Heat pumps"), (r"status", "Status by city"), (r"closed", "What closed")]
+              (r"heat pump|furnace", "Heat pumps"), (r"status", "Status by city"), (r"closed", "What closed"),
+              # short labels for long headings (2026-12-08); these run after the rules above, on the heading's old wording
+              (r"pg(&amp;|&)e", "Your utility"), (r"what you can get", "By upgrade"), (r"which nova scotia rebate", "Your rebate"),
+              (r"nova scotia heating|harp", "Heating rebate"), (r"power rebate", "Power rebate"), (r"everything else", "Other rebates"),
+              (r"how .*(rebates|aea).*(work|organi)", "How it works"), (r"what is open", "What is open"), (r"what has ended", "What ended"),
+              (r"getting off oil", "Switch off oil"), (r"already on electric", "Electric heat"), (r"help with .*oil", "Oil bill help"),
+              (r"lower.income", "Lower income"), (r"free (upgrades|help|insulation)", "Free upgrades"), (r"water heating", "Water heating"),
+              (r"insulation", "Insulation"), (r"stoves", "Stoves and appliances"), (r"dependable grid", "Dependable Grid"), (r"financing", "Financing"),
+              (r"could we not|could not confirm|did not find|did not read|not checked", "Not confirmed")]
 
 
 def toc_label(title):

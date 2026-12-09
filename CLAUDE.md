@@ -419,3 +419,6 @@ Sam's rule: do not re-date pages for small edits. `generate_sitemap.py` keeps a 
 
 ## Heat pump vs electric baseboard (added 2026-12-08)
 `/heat-pump-vs-electric-baseboard-cost/` comes from `scripts/build_hp_baseboard.py`, which imports the places and results from `build_hp_bill.py` (same engine, weather and COP model). Baseboard kWh is the home's heating load (`heatMMBtu`) divided by 3,412 Btu per kWh; no new data or prices. `python3 scripts/check_hp_baseboard.py` (in `check_all.py`) fails if the heat pump ever uses more kWh than baseboard heat or the page drifts from the model. Linked from 9 parents (`BB` in `link_discovered.py`), `/calculator/`, and U.S. heat pump pages without the cost box (`add_calculator_links.py`). The page does not model a mini split covering only part of a home.
+
+## Signup failures are logged and time out (added 2026-12-08)
+The Turnstile wrapper in the shared JS (`_partials/nav-footer.html`) covers every POST to `/newsletter` and `/alert` (newsletter, federal alert box and bar, program alerts, quiz opt-in): 15 second limit, and a GA4 `signup_error` event (route, status, page_path; status 0 = network failure or timeout; nothing personal) when one fails. Register `route` and `status` as event-scoped custom dimensions in GA4. Handlers still show their own error text.

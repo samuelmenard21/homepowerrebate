@@ -71,12 +71,14 @@
     <div style="display:flex; align-items:center; gap:16px;" class="nav-desktop-only">
       <a href="/installers/" style="color:var(--ink-soft); font-weight:600; font-size:15px; text-decoration:none;">Find an Installer</a>
       <a href="/get-quotes/" data-query="province=on" style="color:var(--ink-soft); font-weight:600; font-size:15px; text-decoration:none;">See my rebates</a>
+      <a href="/calculator/" style="color:var(--ink-soft); font-weight:600; font-size:15px; text-decoration:none;">Calculators</a>
       <a href="/blog/" style="color:var(--ink-soft); font-weight:600; font-size:15px; text-decoration:none;">Blog</a>
     </div>
-    <div style="display:none; align-items:center; gap:12px;" class="nav-mobile-only">
-      <a href="/installers/" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none;">Installers</a>
-      <a href="/get-quotes/" data-query="province=on" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none;">See my rebates</a>
-      <a href="/blog/" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none;">Blog</a>
+    <div style="display:none; align-items:center; gap:0;" class="nav-mobile-only">
+      <a href="/installers/" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none; padding:0 7px;">Installers</a>
+      <a href="/get-quotes/" data-query="province=on" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none; padding:0 7px;">See my rebates</a>
+      <a href="/calculator/" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none; padding:0 7px;">Calculators</a>
+      <a href="/blog/" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none; padding:0 7px;">Blog</a>
     </div>
     <form class="nav-search" action="/search/" method="get" role="search">
       <svg class="nav-search-glass" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -255,7 +257,7 @@ return {content:[{type:"text",text:JSON.stringify(out)}]}}})}catch(e){}})();</sc
   </div>
 </section>
 <section class="hm-sec hm-calcs" data-track="calculators" aria-labelledby="hm-calc-h">
-  <div class="hm-wrap"><h2 id="hm-calc-h">Run the numbers first</h2><ul class="hm-calc-list"><li><a href="/calculator/"><b>Rebate calculator</b><span>Open rebates for your home, by province or state</span></a></li><li><a href="/ca/heat-pump-vs-gas-cost-by-province/"><b>Heat pump or gas? Canada</b><span>Yearly heating cost by province</span></a></li><li><a href="/heat-pump-vs-gas-cost-by-state/"><b>Heat pump or gas? US</b><span>Yearly heating cost by state</span></a></li><li><a href="/stacking-calculator/"><b>Stacking calculator</b><span>Add up the rebates you can combine</span></a></li><li><a href="/solar-quote-checker/"><b>Solar quote checker</b><span>Is your solar quote fair?</span></a></li></ul></div>
+  <div class="hm-wrap"><h2 id="hm-calc-h">Run the numbers first</h2><ul class="hm-calc-list"><li><a href="/calculator/"><b>Rebate calculator</b><span>Open rebates for your home, by province or state</span></a></li><li><a href="/ca/heat-pump-vs-gas-cost-by-province/"><b>Heat pump or gas? Canada</b><span>Yearly heating cost by province</span></a></li><li><a href="/heat-pump-vs-gas-cost-by-state/"><b>Heat pump or gas? US</b><span>Yearly heating cost by state</span></a></li><li><a href="/stacking-calculator/"><b>Stacking calculator</b><span>Add up the rebates you can combine</span></a></li><li><a href="/roof-check/"><b>Solar roof check</b><span>Panels and output for your address</span></a></li><li><a href="/solar-quote-checker/"><b>Solar quote checker</b><span>Is your solar quote fair?</span></a></li></ul><p class="hm-calc-all" style="margin:14px 0 0;font-weight:600;"><a href="/calculator/">See all calculators &rarr;</a></p></div>
 </section>
 <section class="hm-sec hm-ledger" id="regions" aria-labelledby="hm-reg-h">
   <div class="hm-wrap">
@@ -374,6 +376,7 @@ return {content:[{type:"text",text:JSON.stringify(out)}]}}})}catch(e){}})();</sc
       <div>
         <div class="footer-col-title">Guides &amp; Tools</div>
         <ul class="footer-col-links">
+          <li><a href="/calculator/">All Calculators</a></li>
           <li><a href="/powerscore/">PowerScore Rankings</a></li>
           <li><a href="/programs/national-heat-pump-rebate/">Federal Heat Pump Rebate</a></li>
           <li><a href="/programs/">Rebate Programs by Utility</a></li>

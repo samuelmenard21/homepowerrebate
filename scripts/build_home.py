@@ -290,10 +290,11 @@ def calculators():
              ("/ca/heat-pump-vs-gas-cost-by-province/", "Heat pump or gas? Canada", "Yearly heating cost by province"),
              ("/heat-pump-vs-gas-cost-by-state/", "Heat pump or gas? US", "Yearly heating cost by state"),
              ("/stacking-calculator/", "Stacking calculator", "Add up the rebates you can combine"),
+             ("/roof-check/", "Solar roof check", "Panels and output for your address"),
              ("/solar-quote-checker/", "Solar quote checker", "Is your solar quote fair?")]
     li = "".join(f'<li><a href="{h}"><b>{t}</b><span>{d}</span></a></li>' for h, t, d in items)
     return f'''<section class="hm-sec hm-calcs" data-track="calculators" aria-labelledby="hm-calc-h">
-  <div class="hm-wrap"><h2 id="hm-calc-h">Run the numbers first</h2><ul class="hm-calc-list">{li}</ul></div>
+  <div class="hm-wrap"><h2 id="hm-calc-h">Run the numbers first</h2><ul class="hm-calc-list">{li}</ul><p class="hm-calc-all" style="margin:14px 0 0;font-weight:600;"><a href="/calculator/">See all calculators &rarr;</a></p></div>
 </section>'''
 
 

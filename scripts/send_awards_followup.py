@@ -16,10 +16,10 @@ SINCE, NOT_BEFORE = "2026-12-08", datetime.date(2026, 12, 14)
 LEAD = ('<p style="margin:0 0 14px">Congratulations again. Ranking this high on Google takes real work on the product and the service, '
         'and your customers noticed. If you have not seen it yet, your page on HomePowerRebate is new to you, so it is linked below.</p>')
 OLD_ASK = "<b>Please put your badge on your website.</b> Paste this code into your home page or footer. It links to your winner page on HomePowerRebate.com, so visitors see you were picked on Google reviews and nobody paid for it."
-NEW_ASK = ("<b>One extra, if you want it:</b> a badge for your own website. Paste this code into your home page or footer and it links to "
-           "your winner page, so visitors see you were picked on Google reviews and nobody paid for it. Only if it suits you.")
+NEW_ASK = ("<b>One extra, if you want it:</b> a badge you can link from your own website to your page on HomePowerRebate. "
+           "That page has more about your reviews and the rebates your customers can claim. Paste this code into your home page or footer if it suits you.")
 OLD_TXT = "Please put your badge on your website. Paste this code into your home page or footer. It links to your winner page on HomePowerRebate.com, so visitors see you were picked on Google reviews and nobody paid for it:"
-NEW_TXT = "One extra, if you want it: a badge for your own website. Paste this code into your home page or footer and it links to your winner page, so visitors see you were picked on Google reviews and nobody paid for it. Only if it suits you:"
+NEW_TXT = "One extra, if you want it: a badge you can link from your own website to your page on HomePowerRebate. That page has more about your reviews and the rebates your customers can claim. Paste this code into your home page or footer if it suits you:"
 
 
 def main():

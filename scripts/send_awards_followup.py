@@ -12,14 +12,14 @@ sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import send_awards as S
 
 FOLLOW = S.ROOT / "data/awards/followups.csv"
-SINCE, NOT_BEFORE = "2026-12-08", datetime.date(2026, 12, 14)
+SINCE, UNTIL, NOT_BEFORE = "2026-12-06", "2026-12-09", datetime.date(2026, 12, 14)  # first emails sent Dec 6 to 8 (later ones got the full email)
 
 
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--test")
     a.add_argument("--send", action="store_true")
-    a.add_argument("--limit", type=int, default=120)
+    a.add_argument("--limit", type=int, default=300)
     o = a.parse_args()
     rows = {r["to"].lower(): r for r in csv.DictReader((S.EM / "index.tsv").open(encoding="utf-8"), delimiter="\t")}
     addr, k = S.address(), S.key()
@@ -38,7 +38,7 @@ def main():
         sys.exit("Use --test ADDRESS or --send.")
     if datetime.date.today() < NOT_BEFORE:
         sys.exit(f"Follow-ups wait until {NOT_BEFORE} (Sam: next week).")
-    targets = [x["email"].lower() for x in csv.DictReader(S.LOG.open()) if x["sent_at"].startswith(SINCE) and x["channel"] == "resend"]
+    targets = [x["email"].lower() for x in csv.DictReader(S.LOG.open()) if SINCE <= x["sent_at"][:10] < UNTIL and x["channel"] == "resend"]
     done = {x["email"].lower() for x in csv.DictReader(FOLLOW.open())} if FOLLOW.exists() else set()
     sup = S.suppressed()
     hold = S.ROOT / "data/awards/hold.txt"

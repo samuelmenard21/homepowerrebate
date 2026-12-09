@@ -125,15 +125,17 @@ def build(name, x):
 <p style="margin:0 0 14px">Hi {e(name)} team,</p>
 <p style="margin:0 0 14px">{e(name)} is a <b>2026 HomePowerRebate Award Winner</b>: {e((ONE[0].lower() + ONE[1:]).rstrip(','))}. You are featured on <a href="{SITE}" class="lk" style="color:#0d4f5c">HomePowerRebate.com</a> as a winner, and <a href="{win_url}" class="lk" style="color:#0d4f5c">your winner page is live here</a>. We ranked every installer by Google reviews. Nobody paid and nobody applied. {e(reviews_line)}{e(also_line)}</p>
 <p style="margin:0 0 6px"><img src="cid:att0" width="120" alt="2026 Award Winner badge: {e(HEAD)}" style="display:block;border:0"></p>
-<p style="margin:14px 0 14px">Your badge is ready if you want to show it. One tap on the button copies the code to paste into your website footer.</p>
-<p style="margin:0 0 20px"><a href="{prof}" style="display:inline-block;background:#d4751c;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;padding:12px 22px;border-radius:999px">Get my badge</a></p>
+<p style="margin:14px 0 8px"><b>Please put your badge on your website.</b> Paste this code into your home page or footer. It links to your winner page on HomePowerRebate.com, so visitors see you were picked on Google reviews and nobody paid for it.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 10px"><tr><td class="code" bgcolor="#f1ece2" style="background:#f1ece2;border-radius:10px;padding:12px 14px;font-family:Consolas,Menlo,monospace;font-size:12px;line-height:1.45;color:#0a2a2e;word-break:break-all">{e(code)}</td></tr></table>
+<p style="margin:0 0 14px"><a href="{prof}" style="display:inline-block;background:#d4751c;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;padding:12px 22px;border-radius:999px">Get my badge (tap to copy)</a></p>
+<p style="margin:0 0 14px;font-size:15px"><a href="{web_person}" class="lk" style="color:#0d4f5c;font-weight:700">Someone else runs your website? Email them the code in one click.</a> You can also <a href="{fb}" class="lk" style="color:#0d4f5c;font-weight:700">share your win on Facebook</a>.</p>
 <p style="margin:0 0 14px">If anything on <a href="{win_url}" class="lk" style="color:#0d4f5c">your profile page</a> needs fixing, just reply and I will sort it out today.</p>
 <p style="margin:0 0 14px">Sam Menard<br>President, HomePowerRebate</p>
 <p class="mu" style="margin:22px 0 8px;font-size:13px;line-height:1.5;color:#4a5f62">Winners list: <a href="{SITE}/installers/awards/2026/" class="lk" style="color:#0d4f5c">{wins} wins in {n_cities} cities</a>. Not interested? Reply "remove" and I will not email you again.</p>
 </td></tr></table></td></tr></table></body></html>'''
 
     plain = (f"Hi {name} team,\n\n{name} is a 2026 HomePowerRebate Award Winner: {(ONE[0].lower() + ONE[1:]).rstrip(',')}. You are featured on {SITE} as a winner, and your winner page is live here:\n{win_url}\n\nWe ranked every installer by Google reviews. Nobody paid and nobody applied. {reviews_line}{also_line}\n\n"
-             f"Your badge is ready if you want to show it. Open this page and tap Copy badge, then paste it into your website footer:\n{prof}\n\n"
+             f"Please put your badge on your website. Paste this code into your home page or footer. It links to your winner page on HomePowerRebate.com, so visitors see you were picked on Google reviews and nobody paid for it:\n{code}\n\nOr open this page and tap Copy badge:\n{prof}\n\nShare your win on Facebook: {fb}\n\n"
              f"If anything on your profile page ({win_url}) needs fixing, just reply and I will sort it out today.\n\nSam Menard\nPresident, HomePowerRebate\n\n"
              f"Winners list: {SITE}/installers/awards/2026/\nNot interested? Reply \"remove\" and I will not email you again.\n")
     return subject, body, plain, sv

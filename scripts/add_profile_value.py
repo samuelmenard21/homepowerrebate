@@ -58,7 +58,7 @@ def facts(path):
     s = path.read_text(encoding="utf-8")
     m = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
     name = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
-    sv = re.search(r'data-query="r=[a-z]+&amp;c=[a-z0-9-]+&amp;s=([a-z-]+)"', s) or re.search(r'/installers/[a-z]+/[a-z0-9-]+/([a-z-]+)/', s)
+    sv = re.search(r'(?:data-query="|/installers/badge/\?)r=[a-z]+&amp;c=[a-z0-9-]+&amp;s=([a-z-]+)"', s) or re.search(r'/installers/[a-z]+/[a-z0-9-]+/([a-z-]+)/', s)
     return s, name, sv.group(1) if sv else None
 
 

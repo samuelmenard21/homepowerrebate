@@ -148,20 +148,20 @@ def build(name, x):
     P = 'style="margin:0 0 14px"'
     L = 'class="lk" style="color:#0d4f5c"'
     fu_html = (pre + f'''<p {P}>Hi {e(name)} team,</p>
-<p {P}>I am Sam Menard. I run HomePowerRebate, a website that helps homeowners understand the rebates in their city, then points them to the best local installers. This is a quick follow-up to my email last week.</p>
-<p {P}>We ranked every {e(trade)} installer in {e(city)} by Google reviews. {e(a1)} Nobody paid and nobody applied. Congratulations: that takes real work on the product and the service.</p>
-<p {P}>Your page on our site is here: <a href="{win_url}" {L}>{win_url}</a>. It shows your reviews and the rebates {e(city)} homeowners can claim.</p>
+<p {P}>I'm Sam, and I run HomePowerRebate. I started it to help homeowners find the rebates they can claim in their city, and to connect them with great local installers, so they save money along the way. This is just a quick note to follow up on my email last week.</p>
+<p {P}>We looked at every {e(trade)} installer in {e(city)} and ranked them by Google reviews. {e(a1)} Nobody paid and nobody applied. That comes from doing great work and taking care of your customers, so congratulations!</p>
+<p {P}>We made you a page on our site, in case you want to take a look: <a href="{win_url}" {L}>{win_url}</a>. It shows your reviews and the rebates {e(city)} homeowners can claim.</p>
 <p style="margin:0 0 6px"><img src="cid:att0" width="120" alt="2026 Award Winner badge: {e(HEAD)}" style="display:block;border:0"></p>
-<p style="margin:14px 0 8px">If you like, you can add this badge to your own website. It links to your page above. Paste this code into your home page or footer:</p>
+<p style="margin:14px 0 8px">If you'd like, you're welcome to add this badge to your own website. It links to your page above, which helps homeowners find you. Here's the code to paste into your home page or footer:</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 10px"><tr><td class="code" bgcolor="#f1ece2" style="background:#f1ece2;border-radius:10px;padding:12px 14px;font-family:Consolas,Menlo,monospace;font-size:12px;line-height:1.45;color:#0a2a2e;word-break:break-all">{e(code)}</td></tr></table>
 <p style="margin:0 0 14px;font-size:15px"><a href="{prof}" {L}><b>Tap to copy the code</b></a>, or <a href="{web_person}" {L}><b>email it to whoever runs your website</b></a>. You can also <a href="{fb}" {L}>share your win on Facebook</a>.</p>
-<p {P}>If anything on your page needs fixing, just reply and I will sort it out today.</p>
+<p {P}>If anything on your page looks off, just reply and I'll fix it today. And if you ever have questions or ideas, I'd love to hear them.</p>
 ''' + post)
-    fu_txt = (f"Hi {name} team,\n\nI am Sam Menard. I run HomePowerRebate, a website that helps homeowners understand the rebates in their city, then points them to the best local installers. This is a quick follow-up to my email last week.\n\n"
-              f"We ranked every {trade} installer in {city} by Google reviews. {a1} Nobody paid and nobody applied. Congratulations: that takes real work on the product and the service.\n\n"
-              f"Your page on our site is here: {win_url}\nIt shows your reviews and the rebates {city} homeowners can claim.\n\n"
-              f"If you like, you can add our badge to your own website. It links to your page above. Paste this code into your home page or footer:\n{code}\n\nOr open this page and tap Copy badge:\n{prof}\n\nShare your win on Facebook: {fb}\n\n"
-              f"If anything on your page needs fixing, just reply and I will sort it out today.\n\nSam Menard\nPresident, HomePowerRebate\n\n"
+    fu_txt = (f"Hi {name} team,\n\nI'm Sam, and I run HomePowerRebate. I started it to help homeowners find the rebates they can claim in their city, and to connect them with great local installers, so they save money along the way. This is just a quick note to follow up on my email last week.\n\n"
+              f"We looked at every {trade} installer in {city} and ranked them by Google reviews. {a1} Nobody paid and nobody applied. That comes from doing great work and taking care of your customers, so congratulations!\n\n"
+              f"We made you a page on our site, in case you want to take a look: {win_url}\nIt shows your reviews and the rebates {city} homeowners can claim.\n\n"
+              f"If you'd like, you're welcome to add this badge to your own website. It links to your page above, which helps homeowners find you. Here's the code to paste into your home page or footer:\n{code}\n\nOr open this page and tap Copy badge:\n{prof}\n\nShare your win on Facebook: {fb}\n\n"
+              f"If anything on your page looks off, just reply and I'll fix it today. And if you ever have questions or ideas, I'd love to hear them.\n\nSam Menard\nPresident, HomePowerRebate\n\n"
               f"Winners list: {SITE}/installers/awards/2026/\nNot interested? Reply \"remove\" and I will not email you again.\n")
     FU[name] = (fu_subject, fu_html, fu_txt)
     return subject, body, plain, sv

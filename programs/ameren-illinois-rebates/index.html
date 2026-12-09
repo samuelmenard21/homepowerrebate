@@ -548,6 +548,15 @@ document.addEventListener('click', function (e) {
   var u; try { u = new URL(a.href); } catch (x) { return; }
   window.gtag('event', 'official_click', { link_domain: u.hostname.replace(/^www\./, ''), link_path: u.pathname.slice(0, 100), page_path: location.pathname, transport_type: 'beacon' });
 }, true);
+// Homepage block clicks (2026-12-09): one GA4 event per click on a link inside a block marked data-track (awards band, calculators row), so we can
+// see which block earns the click. Register `block` and `link_path` as event-scoped custom dimensions in GA4. No personal data.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('[data-track] a');
+  if (!a || !window.gtag) return;
+  var b = a.closest('[data-track]').getAttribute('data-track');
+  var u; try { u = new URL(a.href); } catch (x) { return; }
+  window.gtag('event', 'home_block_click', { block: b, link_path: u.pathname.slice(0, 100), page_path: location.pathname, transport_type: 'beacon' });
+}, true);
 // Installer ranking pages: which lead actions each city page earns (2026-11-04). One GA4 event per click on a ranking card's call, email, profile,
 // website or Google reviews link, with the city, service and rank (read from the page path and the card), and one when someone starts the quote
 // form. generate_lead (on submit) already exists. No personal data: no phone number, email or company name is sent.

@@ -227,7 +227,7 @@ def awards_banner():
     cities = len({(c["region"], c["slug"]) for v in d["winners"].values() for c in v})
     y = d["year"]
     shields = "".join(f'<img src="/assets/awards/shield-{sv}-{y}.svg" width="150" height="156" alt="{y} Award Winner badge for {lab}">' for sv, lab in (("battery", "home batteries"), ("heat-pump", "heat pumps"), ("solar", "solar")))
-    return (f'<section class="hm-awards" aria-label="{y} Best Installers awards"><div class="hm-awards-in"><div class="hm-awards-copy">'
+    return (f'<section class="hm-awards" data-track="awards" aria-label="{y} Best Installers awards"><div class="hm-awards-in"><div class="hm-awards-copy">'
             f'<span class="hm-awards-tag">{y} Awards</span><h2 class="hm-awards-h">The Best Installers of {y} are here</h2>'
             f'<p class="hm-awards-text">{wins} award wins in {cities} cities. Your neighbours left the reviews, and these are the companies they loved most. Nobody paid to be on the list.</p>'
             f'<a class="hm-awards-go" href="/installers/awards/{y}/">Find the winners in your city</a></div>'
@@ -292,7 +292,7 @@ def calculators():
              ("/stacking-calculator/", "Stacking calculator", "Add up the rebates you can combine"),
              ("/solar-quote-checker/", "Solar quote checker", "Is your solar quote fair?")]
     li = "".join(f'<li><a href="{h}"><b>{t}</b><span>{d}</span></a></li>' for h, t, d in items)
-    return f'''<section class="hm-sec hm-calcs" aria-labelledby="hm-calc-h">
+    return f'''<section class="hm-sec hm-calcs" data-track="calculators" aria-labelledby="hm-calc-h">
   <div class="hm-wrap"><h2 id="hm-calc-h">Run the numbers first</h2><ul class="hm-calc-list">{li}</ul></div>
 </section>'''
 

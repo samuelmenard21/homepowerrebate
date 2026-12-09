@@ -23,6 +23,7 @@ STEPS = [
     "fix_profile_layout",                          # responsive layout block
     "fix_installer_places",                        # Google Maps attribution, no rating markup
     "add_profile_badge_links",                     # "Is this your company?" badge card per ranking
+    "add_profile_value",                           # rebate links, calculators, running cost, questions, compare (PROFILE-VALUE)
     "fix_profile_nearby_links",                    # profile-to-profile links to pages that exist
     "add_profile_photos",                          # initials tile and view-time photo
     "add_owner_notes",                             # company-supplied notes

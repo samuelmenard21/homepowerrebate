@@ -210,36 +210,70 @@ def embed_page(spec, pub):
 </body></html>"""
 
 
-TOOLS = [
-    ("/heat-pump-vs-gas-cost-by-state/", "Heat pump or gas: heating cost by U.S. state", "Yearly cost for a default home in all 50 states and DC, with a home calculator."),
-    ("/ca/heat-pump-vs-gas-cost-by-province/", "Heat pump or gas: heating cost by Canadian province", "BC, Saskatchewan, Manitoba, Ontario and Quebec, from each utility's own prices."),
-    ("/heat-pump-electric-bill-increase/", "How much a heat pump raises your electric bill", "Extra kWh and dollars a month in every state and five provinces, plus your own bill."),
-    ("/heat-pump-vs-oil-propane-cost/", "Heat pump vs heating oil and propane", "Yearly running cost in each state at EIA's latest weekly prices, plus your own case."),
-    ("/heat-pump-vs-electric-baseboard-cost/", "Heat pump vs electric baseboard heat", "Yearly kWh and dollars saved over baseboards or an electric furnace, by state and province."),
-    ("/heat-pump-cold-weather-ranking/", "Will a heat pump work where you live?", "Cities ranked by design temperature, hours below -15°F and seasonal efficiency."),
-    ("/stacking-calculator/", "Rebate stacking calculator", "Add up the open rebates you can combine in your city."),
-    ("/solar-quote-checker/", "Solar quote checker", "Is the price on your solar quote fair?"),
-    ("/programs/national-heat-pump-rebate/do-i-qualify/", "Federal heat pump rebate: do I qualify?", "What Ottawa has said so far and what to do now."),
-    ("/rebate-sheet/", "Printable rebate sheets by city", "A one-page list of open rebates for your city."),
+# The tool cards at the top of /calculator/ (2026-12-09): grouped by what people want to know, one card each.
+# (group heading, [(url, title, what you find out)]). Every live calculator or tool on the site belongs in one group.
+TOOL_GROUPS = [
+    ("Rebates", [
+        ("#rc-pick", "Rebate calculator", "Pick your province or state and see the open rebates for your home."),
+        ("/stacking-calculator/", "Rebate stacking calculator", "Add up the open rebates you can combine in your city."),
+        ("/programs/national-heat-pump-rebate/do-i-qualify/", "Federal heat pump rebate: do I qualify?", "Check Ottawa's income line and rules for your household."),
+        ("/rebate-sheet/", "Printable rebate sheets", "A one-page list of open rebates for your city."),
+    ]),
+    ("Heating costs", [
+        ("/heat-pump-vs-gas-cost-by-state/", "Heat pump or gas? U.S.", "Yearly heating cost in all 50 states and DC, plus your own home."),
+        ("/ca/heat-pump-vs-gas-cost-by-province/", "Heat pump or gas? Canada", "Yearly heating cost by province, from each utility's own prices."),
+        ("/heat-pump-vs-oil-propane-cost/", "Heat pump vs oil and propane", "Yearly running cost in each state at the latest weekly prices."),
+        ("/heat-pump-vs-electric-baseboard-cost/", "Heat pump vs electric baseboard", "Yearly kWh and dollars saved over baseboard heat."),
+        ("/heat-pump-electric-bill-increase/", "How much will my electric bill go up?", "Extra kWh and dollars a month with a heat pump."),
+        ("/heat-pump-cold-weather-ranking/", "Will a heat pump work where I live?", "Cities ranked by how cold their winters get."),
+    ]),
+    ("Solar", [
+        ("/roof-check/", "Solar roof check", "Type your address to see panels, yearly output and solar rebates."),
+        ("/solar-quote-checker/", "Solar quote checker", "Is the price on your solar quote fair?"),
+    ]),
 ]
+TOOLS = [t for _, ts in TOOL_GROUPS for t in ts if t[0].startswith("/")]  # every tool page, for other scripts
 COMING = [(r["name"], f"/{r['path']}/") for r in regions.REGIONS if r["code"] != "bc"]
+
+HUB_CSS = """<style>
+.calc-hub .calc-pick{background:#fff;border:1px solid var(--card-rule,#d9d0c1);border-top:4px solid var(--amber,#d4751c);border-radius:14px;padding:18px 20px;margin:8px 0 28px}
+.calc-hub .calc-pick h2{margin-top:0}
+.calc-hub .calc-pick-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.calc-hub .calc-pick select{min-height:46px;font:inherit;font-size:16px;padding:8px 12px;border:1px solid #d9d0c1;border-radius:8px;background:#fff;color:inherit;flex:1 1 240px;max-width:360px}
+.calc-hub .calc-pick button{min-height:46px;font:inherit;font-size:16px;font-weight:700;padding:10px 20px;color:#fff;background:var(--amber-text,#a4540a);border:0;border-radius:8px;cursor:pointer}
+.calc-hub .calc-grid{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.calc-hub .calc-grid a{display:flex;flex-direction:column;gap:4px;height:100%;box-sizing:border-box;padding:16px 18px;border:1px solid var(--card-rule,#d9d0c1);border-radius:14px;background:#fff;text-decoration:none}
+.calc-hub .calc-grid a:hover,.calc-hub .calc-grid a:focus-visible{border-color:var(--amber,#d4751c)}
+.calc-hub .calc-grid b{color:var(--teal-deep,#0d4f5c)}
+.calc-hub .calc-grid span{font-size:15px;color:var(--muted,#4f5b5d)}
+.calc-hub .calc-regions{columns:2 220px;column-gap:24px;padding-left:20px}
+.calc-hub .calc-regions li{break-inside:avoid;margin:0 0 6px}
+</style>"""
 
 
 def picker(specs):
     def li(s):
-        return f'<li><a href="/calculator/{s["code"]}/"><b>{e(s["name"])} rebate calculator</b></a> <span class="small">rules verified {e(s["_v"])}</span></li>'
-    ca = "".join(li(s) for s in specs if s["country"] == "ca")
-    us = "".join(li(s) for s in specs if s["country"] == "us")
+        return f'<li><a href="/calculator/{s["code"]}/">{e(s["name"])}</a> <span class="small">checked {e(s["_v"])}</span></li>'
+    groups = [("Canada", [s for s in specs if s["country"] == "ca"]), ("United States", [s for s in specs if s["country"] == "us"])]
+    opts = "".join(f'<optgroup label="{g}">' + "".join(f'<option value="{s["code"]}">{e(s["name"])}</option>' for s in sorted(ss, key=lambda s: s["name"])) + "</optgroup>"
+                   for g, ss in groups)
+    lists = "".join(f'<h3>{g}</h3><ul class="calc-regions">{"".join(li(s) for s in sorted(ss, key=lambda s: s["name"]))}</ul>' for g, ss in groups)
     live = {s["name"].lower() for s in specs}
     left = [(n, u) for n, u in COMING if n.lower() not in live]
     coming = ""
     if left:
         coming = ("<h2>Coming next</h2><p>We add a calculator only when every program in it has been checked against the program's own page. Until then, use the rebate guide: "
                   + " · ".join(f'<a href="{u}">{e(n)}</a>' for n, u in left) + ".</p>")
-    tools = "".join(f'<li><a href="{u}"><b>{e(t)}</b></a> <span class="small">{e(d)}</span></li>' for u, t, d in TOOLS)
-    body = f"""<header class="hero"><div class="wrap"><h1>Home Rebate Calculators</h1><p>Every calculator on HomePowerRebate in one place. Pick your province or state to see the rebates you can claim, or use a tool to compare heating costs and check a solar quote. Each amount has its official source.</p></div></header>
-<section class="body"><div class="wrap rc-wrap"><h2>Rebate calculators: Canada</h2><ul>{ca}</ul><h2>Rebate calculators: United States</h2><ul>{us}</ul>
-<h2>Other calculators and tools</h2><ul>{tools}</ul>{coming}
+    cards = "".join(f'<h2>{e(g)}</h2><ul class="calc-grid">'
+                    + "".join(f'<li><a href="{u}"><b>{e(t)}</b><span>{e(d)}</span></a></li>' for u, t, d in ts) + "</ul>"
+                    for g, ts in TOOL_GROUPS)
+    body = f"""<header class="hero"><div class="wrap"><h1>Home Rebate Calculators</h1><p>Every calculator on HomePowerRebate in one place: what you can claim, what a heat pump costs to run, and whether your roof and solar quote make sense. Each amount has its official source.</p></div></header>
+<section class="body calc-hub">{HUB_CSS}<div class="wrap rc-wrap">
+<div class="calc-pick" id="rc-pick"><h2>Find your rebates</h2><form class="calc-pick-row" action="/calculator/" onsubmit="var v=this.r.value;if(v){{location.href='/calculator/'+v+'/';}}return false;">
+<label for="rc-region" class="small" style="flex-basis:100%"><b>Your province or state</b></label>
+<select id="rc-region" name="r" required><option value="">Choose one</option>{opts}</select><button type="submit">Open the calculator</button></form></div>
+{cards}
+<h2>Rebate calculators by province and state</h2>{lists}{coming}
 <h2>How these calculators work</h2><p>Each rebate amount comes from the program's own page, and every result shows the date we last checked it. We only add up programs that are open today. Programs on a waitlist, paused or closed are shown but never counted. The heating cost tools are estimates from published utility prices and local winter weather, and they list their assumptions. Nobody pays to be included.</p>
 <h2>Are you an installer?</h2><p>Add our rebate calculator to your website. It links back to us and nothing else changes. <a href="/calculator/widget/">See how</a>.</p></div></section>"""
     return shell("Home Rebate Calculators: Heat Pump, Solar and Battery | HomePowerRebate",

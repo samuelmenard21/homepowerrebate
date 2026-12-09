@@ -32,7 +32,7 @@ def read(p):
 
 def main():
     home, llms, gq, sitemap = read("index.html"), read("llms.txt"), read("get-quotes/index.html"), read("sitemap.xml")
-    calc, router, sample = read("calculator/index.html"), read("lead-router.js") + "".join(f.read_text(encoding="utf-8") for f in sorted((ROOT / "worker").glob("*.js"))), read("about.html")
+    calc, router, sample = read("calculator/index.html"), read("lead-router.js"), read("about.html")
     lookup = json.loads(read("city-rebate-lookup.json") or "{}")
     ps = read("powerscore-data.json")
     m = re.search(r'name="description" content="([^"]*)"', home)
@@ -41,7 +41,9 @@ def main():
     picker = {r["c"]: {k[0] for k in r["k"]} for r in json.loads(m.group(1))} if m else {}
     m = re.search(r"const SURVEY_REGIONS = \[([^\]]*)\]", router)
     survey = set(re.findall(r"'([a-z]+)'", m.group(1))) if m else set()
-    if re.search(r"import REGION_DATA from '(?:\.\./|\./)data/regions.json'", router) and "REGION_LIST.map(r => r.code)" in router:
+    cfg = read("worker/config.js") + read("worker/forms.js")  # lead-router.js was split into worker/ modules (#346)
+    if ("import REGION_DATA from './data/regions.json'" in router and "REGION_LIST.map(r => r.code)" in router) or (
+            "import REGION_DATA from '../data/regions.json'" in cfg and "SURVEY_REGIONS" in cfg and "REGION_LIST.map(r => r.code)" in cfg):
         survey = {r["code"] for r in regions.REGIONS}  # the Worker reads data/regions.json itself
     survey_page = read("installers/survey/index.html")
     gaps = []

@@ -24,6 +24,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import build_installer_rankings as br  # noqa: E402
 
 MAIN = Path("/Users/sammenard/Downloads/Powerrebate")
+FU = {}
 SING = {"heat-pump": "heat pump", "battery": "home battery", "solar": "solar"}
 SITE = "https://homepowerrebate.com"
 OUT = ROOT / "data" / "awards" / "emails"
@@ -138,6 +139,31 @@ def build(name, x):
              f"Please put your badge on your website. Paste this code into your home page or footer. It links to your winner page on HomePowerRebate.com, so visitors see you were picked on Google reviews and nobody paid for it:\n{code}\n\nOr open this page and tap Copy badge:\n{prof}\n\nShare your win on Facebook: {fb}\n\n"
              f"If anything on your profile page ({win_url}) needs fixing, just reply and I will sort it out today.\n\nSam Menard\nPresident, HomePowerRebate\n\n"
              f"Winners list: {SITE}/installers/awards/2026/\nNot interested? Reply \"remove\" and I will not email you again.\n")
+    # follow-up (sent a week after the first email, 2026-12-09 rewrite): reads cold, in the order a stranger needs it
+    fu_subject = f"{name}: 2026 {'Top 3' if top3 else 'Top-Rated'} {TRADE} Installer in {city}"
+    won = (ONE[0].lower() + ONE[1:]).rstrip(",")
+    a1 = f"{name} is {won}, with {a['reviews']:,} Google reviews at {a['rating']:.1f} stars."
+    pre = body[:body.index('<p style="margin:0 0 14px">Hi ')]
+    post = body[body.index('<p style="margin:0 0 14px">Sam Menard'):]
+    P = 'style="margin:0 0 14px"'
+    L = 'class="lk" style="color:#0d4f5c"'
+    fu_html = (pre + f'''<p {P}>Hi {e(name)} team,</p>
+<p {P}>I'm Sam, and I run HomePowerRebate. I started it to help homeowners find the rebates they can claim in their city, and to connect them with great local installers, so they save money along the way. This is just a quick note to follow up on my email last week.</p>
+<p {P}>We looked at every {e(trade)} installer in {e(city)} and ranked them by Google reviews. {e(a1)} Nobody paid and nobody applied. That comes from doing great work and taking care of your customers, so congratulations!</p>
+<p {P}>We made you a page on our site, in case you want to take a look: <a href="{win_url}" {L}>{win_url}</a>. It shows your reviews and the rebates {e(city)} homeowners can claim.</p>
+<p style="margin:0 0 6px"><img src="cid:att0" width="120" alt="2026 Award Winner badge: {e(HEAD)}" style="display:block;border:0"></p>
+<p style="margin:14px 0 8px">If you'd like, you're welcome to add this badge to your own website. It links to your page above, which helps homeowners find you. Here's the code to paste into your home page or footer:</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 10px"><tr><td class="code" bgcolor="#f1ece2" style="background:#f1ece2;border-radius:10px;padding:12px 14px;font-family:Consolas,Menlo,monospace;font-size:12px;line-height:1.45;color:#0a2a2e;word-break:break-all">{e(code)}</td></tr></table>
+<p style="margin:0 0 14px;font-size:15px"><a href="{prof}" {L}><b>Tap to copy the code</b></a>, or <a href="{web_person}" {L}><b>email it to whoever runs your website</b></a>. You can also <a href="{fb}" {L}>share your win on Facebook</a>.</p>
+<p {P}>If anything on your page looks off, just reply and I'll fix it today. And if you have ideas for where I can help, whether for homeowners or for your business, please share them anytime. I'd love to hear them. Have a great holiday season!</p>
+''' + post)
+    fu_txt = (f"Hi {name} team,\n\nI'm Sam, and I run HomePowerRebate. I started it to help homeowners find the rebates they can claim in their city, and to connect them with great local installers, so they save money along the way. This is just a quick note to follow up on my email last week.\n\n"
+              f"We looked at every {trade} installer in {city} and ranked them by Google reviews. {a1} Nobody paid and nobody applied. That comes from doing great work and taking care of your customers, so congratulations!\n\n"
+              f"We made you a page on our site, in case you want to take a look: {win_url}\nIt shows your reviews and the rebates {city} homeowners can claim.\n\n"
+              f"If you'd like, you're welcome to add this badge to your own website. It links to your page above, which helps homeowners find you. Here's the code to paste into your home page or footer:\n{code}\n\nOr open this page and tap Copy badge:\n{prof}\n\nShare your win on Facebook: {fb}\n\n"
+              f"If anything on your page looks off, just reply and I'll fix it today. And if you have ideas for where I can help, whether for homeowners or for your business, please share them anytime. I'd love to hear them. Have a great holiday season!\n\nSam Menard\nPresident, HomePowerRebate\n\n"
+              f"Winners list: {SITE}/installers/awards/2026/\nNot interested? Reply \"remove\" and I will not email you again.\n")
+    FU[name] = (fu_subject, fu_html, fu_txt)
     return subject, body, plain, sv
 
 
@@ -159,6 +185,9 @@ def main():
         stem = f"{n:03d}-{slugify(name)}"
         (OUT / f"{stem}.htm").write_text(body, encoding="utf-8")
         (OUT / f"{stem}.txt").write_text(plain, encoding="utf-8")
+        (OUT / f"{stem}.fu.htm").write_text(FU[name][1], encoding="utf-8")
+        (OUT / f"{stem}.fu.txt").write_text(FU[name][2], encoding="utf-8")
+        (OUT / f"{stem}.fu.subject").write_text(FU[name][0], encoding="utf-8")
         idx.append([em, subject, f"{stem}.htm", f"{stem}.txt", f"assets/awards/shield-{sv}-2026.png", f"assets/awards/share-{sv}-2026.png",
                     "already-contacted" if em in sent else "", "; ".join(f"{SING[a['sv']]} {a['city']}" for a in x["awards"])])
     with (OUT / "index.tsv").open("w", newline="", encoding="utf-8") as f:

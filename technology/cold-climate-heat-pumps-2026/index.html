@@ -200,7 +200,7 @@
 <h2>What we could not confirm</h2>
 <p>Model lists and ratings for Lennox, Bosch, Trane, Daikin and Rheem's 2026 launches. Prices for any brand.</p></div></section>
 </main>
-<!-- DISCOVERED-LINKS-START --><section style="max-width:880px;margin:24px auto;padding:0 20px;"><p style="background:#f5efe5;border-radius:8px;padding:14px 18px;margin:0;"><b>Compare running costs:</b> <a href="/heat-pump-vs-gas-cost-by-state/">Yearly running cost: heat pump versus gas</a> · <a href="/heat-pump-electric-bill-increase/">What a heat pump adds to the electric bill</a> · <a href="/heat-pump-cold-weather-ranking/">Heat pump cold-weather ranking of our cities</a> · <a href="/heat-pump-vs-oil-propane-cost/">Heat pump vs oil furnace running cost</a></p></section><!-- DISCOVERED-LINKS-END --><!-- CANONICAL-FOOTER-START -->
+<!-- DISCOVERED-LINKS-START --><section style="max-width:880px;margin:24px auto;padding:0 20px;"><p style="background:#f5efe5;border-radius:8px;padding:14px 18px;margin:0;"><b>Compare running costs:</b> <a href="/heat-pump-vs-gas-cost-by-state/">Yearly running cost: heat pump versus gas</a> · <a href="/heat-pump-electric-bill-increase/">What a heat pump adds to the electric bill</a> · <a href="/heat-pump-cold-weather-ranking/">Heat pump cold-weather ranking of our cities</a> · <a href="/heat-pump-vs-oil-propane-cost/">Heat pump vs oil furnace running cost</a> · <a href="/heat-pump-vs-electric-baseboard-cost/">Heat pump vs baseboard heat running cost</a></p></section><!-- DISCOVERED-LINKS-END --><!-- CANONICAL-FOOTER-START -->
 <!-- Newsletter — every page, parameterize city dropdown default to  where relevant -->
 <section class="hpr-newsletter" style="background: linear-gradient(135deg, rgba(13, 79, 92, 0.95), rgba(8, 54, 63, 0.98)); padding: 56px 24px; margin: 0;">
   <div class="wrap" style="text-align: center; color: #fff; max-width: 600px; margin: 0 auto;">
@@ -305,6 +305,19 @@
 <!-- CANONICAL-FOOTER-END -->
 <script>
 /* CANONICAL-NAV-FOOTER-JS-START */
+/* Lead sender for every installer quote form (profile and ranking pages): one POST to the Worker with a 15 second limit and an honest result {ok, status}, so a failed send never looks like a sent one. GA4 gets generate_lead on success and lead_form_error on failure (method, status and page only, nothing personal). Pass quiet=true when the form sends one event for several installers itself. */
+window.hprSendLead = function(payload, method, quiet){
+  var ctl = window.AbortController ? new AbortController() : null;
+  var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 15000) : 0;
+  return fetch('https://leads.homepowerrebate.com/estimate-lead', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload), signal: ctl ? ctl.signal : undefined})
+    .then(function(r){ return {ok:r.ok, status:r.status}; }, function(){ return {ok:false, status:0}; })
+    .then(function(res){
+      clearTimeout(timer);
+      if (window.gtag && !(quiet && res.ok)) gtag('event', res.ok ? 'generate_lead' : 'lead_form_error', {method: method || 'quote_form', status: res.status, page_path: location.pathname});
+      return res;
+    });
+};
+window.HPR_LEAD_ERROR = 'Something went wrong and your request was not sent. Please try again, or email hello@homepowerrebate.com.';
 /* Links that carry a prefill (quote finder, contact correction, installer badge) keep the bare path in the HTML, so crawlers only see one URL per page; the query is added when a visitor points at or focuses the link. */
 (function(){
   function full(a){ var q = a.getAttribute('data-query'); if (q && !a.dataset.full) { a.setAttribute('href', a.getAttribute('href') + '?' + q); a.dataset.full = '1'; } }
@@ -382,7 +395,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (typeof url === 'string' && /^https:\/\/leads\.homepowerrebate\.com\/(newsletter|alert)$/.test(url) && opts && opts.method === 'POST' && typeof opts.body === 'string') {
       return token().then(function (tk) {
         try { var b = JSON.parse(opts.body); b.cf_token = tk; opts = Object.assign({}, opts, { body: JSON.stringify(b) }); } catch (e) {}
-        return native(url, opts);
+        // 15 second limit so a hung request cannot leave a button on "Saving...", and one GA4 event (no personal data) when a signup fails.
+        var ctl = window.AbortController ? new AbortController() : null, timer = ctl ? setTimeout(function () { ctl.abort(); }, 15000) : 0, route = url.split('/').pop();
+        if (ctl) opts = Object.assign({}, opts, { signal: ctl.signal });
+        function fail(status) { if (window.gtag) gtag('event', 'signup_error', { route: route, status: status, page_path: location.pathname }); }
+        return native(url, opts).then(function (r) { clearTimeout(timer); if (!r.ok) fail(r.status); return r; }, function (err) { clearTimeout(timer); fail(0); throw err; });
       });
     }
     return native(url, opts);

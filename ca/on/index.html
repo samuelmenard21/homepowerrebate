@@ -354,7 +354,7 @@
 <section class="section-tight" style="background:var(--paper-warm);">
   <div class="wrap">
     <div class="eyebrow-dark">HRSP at a glance</div>
-    <h2 id="programs" class="big">What the <a href="https://www.homerenovationsavings.ca?utm_source=homepowerrebate&amp;utm_medium=referral&amp;utm_campaign=program-link" target="_blank" rel="noopener" style="color:inherit;" data-official="1">Home Renovation Savings Program</a> covers.</h2>
+    <h2 id="programs" class="big">Which Home Renovation Savings programs can I use?</h2>
 
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:20px; margin-top:32px; align-items:start;">
       <div style="background:#fff; border:1px solid var(--rule); border-radius:12px; padding:20px;">
@@ -400,7 +400,7 @@
 <section id="rebate-finder" style="background:var(--paper-warm);">
   <div class="wrap">
     <div class="eyebrow-dark">Rebate finder</div>
-    <h2 class="big" id="every-ontario-rebate-program-by-category">Every Ontario rebate program, by category.</h2>
+    <h2 class="big" id="every-ontario-rebate-program-by-category">Which Ontario rebates can I get?</h2>
     <p class="lede">These are the real, published rebate amounts already shown on our city pages &mdash; sampled from Toronto, whose HRSP figures apply province-wide unless a card says otherwise. Filter by category below.</p>
 <details class="hub-fold"><summary>Open the full rebate list</summary>
 
@@ -506,7 +506,7 @@
 <section>
   <div class="wrap">
     <div class="eyebrow-dark">Common questions</div>
-    <h2 id="faq" class="big">What you should know about the HRSP.</h2>
+    <h2 id="faq" class="big">What questions do people ask about the Home Renovation Savings Program?</h2>
 <details class="hub-fold"><summary>Read the questions and answers</summary>
 
     <div class="faq-item">
@@ -553,7 +553,7 @@
 <section id="blog" class="section-tight" style="background:var(--paper-warm);">
   <div class="wrap">
     <div class="eyebrow-dark">From the blog</div>
-    <h2 class="big" id="before-you-sign-anything-read-this">Before you sign anything, read this.</h2>
+    <h2 class="big" id="before-you-sign-anything-read-this">What should I check before I sign anything?</h2>
 <details class="hub-fold"><summary>See the guides</summary>
     <div class="cities-grid">
       <div class="city-card">
@@ -726,6 +726,19 @@
 
 <script>
 /* CANONICAL-NAV-FOOTER-JS-START */
+/* Lead sender for every installer quote form (profile and ranking pages): one POST to the Worker with a 15 second limit and an honest result {ok, status}, so a failed send never looks like a sent one. GA4 gets generate_lead on success and lead_form_error on failure (method, status and page only, nothing personal). Pass quiet=true when the form sends one event for several installers itself. */
+window.hprSendLead = function(payload, method, quiet){
+  var ctl = window.AbortController ? new AbortController() : null;
+  var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 15000) : 0;
+  return fetch('https://leads.homepowerrebate.com/estimate-lead', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload), signal: ctl ? ctl.signal : undefined})
+    .then(function(r){ return {ok:r.ok, status:r.status}; }, function(){ return {ok:false, status:0}; })
+    .then(function(res){
+      clearTimeout(timer);
+      if (window.gtag && !(quiet && res.ok)) gtag('event', res.ok ? 'generate_lead' : 'lead_form_error', {method: method || 'quote_form', status: res.status, page_path: location.pathname});
+      return res;
+    });
+};
+window.HPR_LEAD_ERROR = 'Something went wrong and your request was not sent. Please try again, or email hello@homepowerrebate.com.';
 /* Links that carry a prefill (quote finder, contact correction, installer badge) keep the bare path in the HTML, so crawlers only see one URL per page; the query is added when a visitor points at or focuses the link. */
 (function(){
   function full(a){ var q = a.getAttribute('data-query'); if (q && !a.dataset.full) { a.setAttribute('href', a.getAttribute('href') + '?' + q); a.dataset.full = '1'; } }
@@ -803,7 +816,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (typeof url === 'string' && /^https:\/\/leads\.homepowerrebate\.com\/(newsletter|alert)$/.test(url) && opts && opts.method === 'POST' && typeof opts.body === 'string') {
       return token().then(function (tk) {
         try { var b = JSON.parse(opts.body); b.cf_token = tk; opts = Object.assign({}, opts, { body: JSON.stringify(b) }); } catch (e) {}
-        return native(url, opts);
+        // 15 second limit so a hung request cannot leave a button on "Saving...", and one GA4 event (no personal data) when a signup fails.
+        var ctl = window.AbortController ? new AbortController() : null, timer = ctl ? setTimeout(function () { ctl.abort(); }, 15000) : 0, route = url.split('/').pop();
+        if (ctl) opts = Object.assign({}, opts, { signal: ctl.signal });
+        function fail(status) { if (window.gtag) gtag('event', 'signup_error', { route: route, status: status, page_path: location.pathname }); }
+        return native(url, opts).then(function (r) { clearTimeout(timer); if (!r.ok) fail(r.status); return r; }, function (err) { clearTimeout(timer); fail(0); throw err; });
       });
     }
     return native(url, opts);

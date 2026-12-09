@@ -3,6 +3,8 @@
 legacy sections (rebate finder, FAQ, guides) into closed <details> so the page is short. Content stays in the HTML.
 Run after build_hub_showcase.py; safe to re-run.   python3 scripts/build_hub_tidy.py
 """
+import html
+import json
 import re
 from pathlib import Path
 
@@ -64,10 +66,18 @@ def tidy_article(t, have):
 TOC_SKIP = re.compile(r"calculators for|not sure|weekly email|sources|newsletter|installers|not ready to talk|learn the rules before|quiz", re.I)  # last three: the LEARN block (add_learn_blocks.py)
 
 
-TOC_LABELS = [(r"rebate finder|rebate program|by category|by utility", "Rebate finder"), (r"question|faq|what you should know", "FAQ"), (r"which .* rebates can i get", "Rebate finder"),
+TOC_LABELS = [(r"rebate finder|rebate program|by category|by utility", "Rebate finder"), (r"question|faq|ask about|what you should know", "FAQ"), (r"which .* rebates can i get", "Rebate finder"), (r"before i sign", "Guides"), (r"which .* programs can i use", "Programs"),
               (r"before you sign|read more|guides|scams", "Guides"), (r"cities", "Cities"), (r"stack", "Rebate stack"),
               (r"utility|serves you", "Your utility"), (r"statewide|federal|covers|program", "Programs"), (r"what to do next|next", "Next steps"),
-              (r"heat pump|furnace", "Heat pumps"), (r"status", "Status by city"), (r"closed", "What closed")]
+              (r"heat pump|furnace", "Heat pumps"), (r"status", "Status by city"), (r"closed", "What closed"),
+              # short labels for long headings (2026-12-08); these run after the rules above, on the heading's old wording
+              (r"pg(&amp;|&)e", "Your utility"), (r"what you can get", "By upgrade"), (r"which nova scotia rebate", "Your rebate"),
+              (r"nova scotia heating|harp", "Heating rebate"), (r"power rebate", "Power rebate"), (r"everything else", "Other rebates"),
+              (r"how .*(rebates|aea).*(work|organi)", "How it works"), (r"what is open", "What is open"), (r"what has ended", "What ended"),
+              (r"getting off oil", "Switch off oil"), (r"already on electric", "Electric heat"), (r"help with .*oil", "Oil bill help"),
+              (r"lower.income", "Lower income"), (r"free (upgrades|help|insulation)", "Free upgrades"), (r"water heating", "Water heating"),
+              (r"insulation", "Insulation"), (r"stoves", "Stoves and appliances"), (r"dependable grid", "Dependable Grid"), (r"financing", "Financing"),
+              (r"could we not|could not confirm|did not find|did not read|not checked", "Not confirmed")]
 
 
 def toc_label(title):
@@ -139,7 +149,7 @@ def tidy(t):
     mid = toc_ids(mid)
     links = ['<a href="#find-city">Find your city</a>']
     for m in re.finditer(r'<h2[^>]*\bid="([^"]+)"[^>]*>(.*?)</h2>', mid, re.S):
-        title = strip(m.group(2))
+        title = INV.get(_norm(strip(m.group(2))), strip(m.group(2)))
         if TOC_SKIP.search(title) or len(links) >= 7:
             continue
         label = toc_label(title)
@@ -165,7 +175,22 @@ Q_HEADINGS = [(r"common questions|quick questions", "What do people ask about {n
               (r"statewide programs that apply no matter your utility", "Which {n} programs apply on any utility?")]
 
 
-def question_headings(t, name):
+# Region-specific legacy headings (BC and Ontario, 2026-12-08), keyed by hub path. Same ids, so contents links keep working.
+REGION_Q = json.loads((ROOT / "data" / "hub-headings.json").read_text(encoding="utf-8"))
+
+
+def _norm(x):
+    return html.unescape(x).replace("\u2019", "'").replace("\u2014", "-").strip()
+
+
+# a renamed heading maps back to its old text so the contents-bar label does not depend on the new wording
+INV = {_norm(v): _norm(k) for d in REGION_Q.values() for k, v in d.items()}
+
+
+def question_headings(t, name, path=""):
+    own = {_norm(k): v for k, v in REGION_Q.get(path, {}).items()}
+    t = re.sub(r"<h2([^>]*)>(.*?)</h2>", lambda m: f"<h2{m.group(1)}>{html.escape(own[_norm(strip(m.group(2)))], quote=False)}</h2>" if _norm(strip(m.group(2))) in own else m.group(0), t, flags=re.S)
+
     def sub(m):
         title = strip(m.group(2))
         for rx, q in Q_HEADINGS:
@@ -186,7 +211,7 @@ def main():
     for reg in HUBS:
         f = ROOT / reg / "index.html"
         t = clean_head(f.read_text(encoding="utf-8"))
-        n = question_headings(tidy(t), regions.BY_CODE[regions.CODE_BY_PATH[reg]]["name"])
+        n = question_headings(tidy(t), regions.BY_CODE[regions.CODE_BY_PATH[reg]]["name"], reg)
         f.write_text(n, encoding="utf-8")
         print(reg, len(t), "->", len(n))
 

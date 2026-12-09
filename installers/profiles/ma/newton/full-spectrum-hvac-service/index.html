@@ -349,27 +349,36 @@ h+=' <img class="ipf-g" src="/assets/google-maps-logo-gray.svg" alt="Google Maps
     e.preventDefault();
     if (document.getElementById('ip-hp').value) return;
     var btn = document.getElementById('ip-quote-btn');
+    var err = document.getElementById('ip-quote-err');
+    if (!err) {
+      err = document.createElement('p');
+      err.id = 'ip-quote-err'; err.setAttribute('role', 'alert');
+      err.style.cssText = 'margin:8px 0 0;color:#f3b4b4;font-size:15px;font-weight:600;line-height:1.4';
+      btn.insertAdjacentElement('afterend', err);
+    }
+    err.textContent = '';
+    var label = btn.textContent;
     btn.disabled = true; btn.textContent = 'Sending…';
-    fetch('https://leads.homepowerrebate.com/estimate-lead', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        firstname: document.getElementById('ip-name').value,
-        email: document.getElementById('ip-email').value,
-        phone: document.getElementById('ip-phone').value,
-        page_url: location.pathname,
-        city: "Newton",
+    window.hprSendLead({
+      firstname: document.getElementById('ip-name').value,
+      email: document.getElementById('ip-email').value,
+      phone: document.getElementById('ip-phone').value,
+      page_url: location.pathname,
+      city: "Newton",
         province: "MA",
         service: "heat-pump",
         source: "installer-ma-full-spectrum-hvac-service",
         installer_name: "Full Spectrum HVAC Service",
         installer_email: ""
-      })
-    }).catch(function(err) { console.error('quote request error', err); })
-      .finally(function() {
+    }, 'profile_quote_form').then(function(res) {
+      if (res.ok) {
         form.style.display = 'none';
         document.getElementById('ip-quote-done').style.display = 'block';
-      });
+      } else {
+        btn.disabled = false; btn.textContent = label;
+        err.textContent = window.HPR_LEAD_ERROR;
+      }
+    });
   });
 })();
 </script>
@@ -480,6 +489,19 @@ h+=' <img class="ipf-g" src="/assets/google-maps-logo-gray.svg" alt="Google Maps
 <!-- CANONICAL-FOOTER-END -->
 <script>
 /* CANONICAL-NAV-FOOTER-JS-START */
+/* Lead sender for every installer quote form (profile and ranking pages): one POST to the Worker with a 15 second limit and an honest result {ok, status}, so a failed send never looks like a sent one. GA4 gets generate_lead on success and lead_form_error on failure (method, status and page only, nothing personal). Pass quiet=true when the form sends one event for several installers itself. */
+window.hprSendLead = function(payload, method, quiet){
+  var ctl = window.AbortController ? new AbortController() : null;
+  var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 15000) : 0;
+  return fetch('https://leads.homepowerrebate.com/estimate-lead', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload), signal: ctl ? ctl.signal : undefined})
+    .then(function(r){ return {ok:r.ok, status:r.status}; }, function(){ return {ok:false, status:0}; })
+    .then(function(res){
+      clearTimeout(timer);
+      if (window.gtag && !(quiet && res.ok)) gtag('event', res.ok ? 'generate_lead' : 'lead_form_error', {method: method || 'quote_form', status: res.status, page_path: location.pathname});
+      return res;
+    });
+};
+window.HPR_LEAD_ERROR = 'Something went wrong and your request was not sent. Please try again, or email hello@homepowerrebate.com.';
 /* Links that carry a prefill (quote finder, contact correction, installer badge) keep the bare path in the HTML, so crawlers only see one URL per page; the query is added when a visitor points at or focuses the link. */
 (function(){
   function full(a){ var q = a.getAttribute('data-query'); if (q && !a.dataset.full) { a.setAttribute('href', a.getAttribute('href') + '?' + q); a.dataset.full = '1'; } }
@@ -557,7 +579,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (typeof url === 'string' && /^https:\/\/leads\.homepowerrebate\.com\/(newsletter|alert)$/.test(url) && opts && opts.method === 'POST' && typeof opts.body === 'string') {
       return token().then(function (tk) {
         try { var b = JSON.parse(opts.body); b.cf_token = tk; opts = Object.assign({}, opts, { body: JSON.stringify(b) }); } catch (e) {}
-        return native(url, opts);
+        // 15 second limit so a hung request cannot leave a button on "Saving...", and one GA4 event (no personal data) when a signup fails.
+        var ctl = window.AbortController ? new AbortController() : null, timer = ctl ? setTimeout(function () { ctl.abort(); }, 15000) : 0, route = url.split('/').pop();
+        if (ctl) opts = Object.assign({}, opts, { signal: ctl.signal });
+        function fail(status) { if (window.gtag) gtag('event', 'signup_error', { route: route, status: status, page_path: location.pathname }); }
+        return native(url, opts).then(function (r) { clearTimeout(timer); if (!r.ok) fail(r.status); return r; }, function (err) { clearTimeout(timer); fail(0); throw err; });
       });
     }
     return native(url, opts);

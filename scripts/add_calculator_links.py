@@ -36,6 +36,7 @@ COST_STATE = "/heat-pump-vs-gas-cost-by-state/"
 COST_PROV = "/ca/heat-pump-vs-gas-cost-by-province/"
 BILL = "/heat-pump-electric-bill-increase/"
 OIL = "/heat-pump-vs-oil-propane-cost/"
+BB = "/heat-pump-vs-electric-baseboard-cost/"
 COST_PROV_CODES = {p["rep"].split("/")[0] for p in json.loads((ROOT / "data/hp-vs-gas/ca-rates.json").read_text())["provinces"]}
 
 
@@ -97,6 +98,7 @@ def city_block(code, country, slug, name, cat, have, href):
         links.append((BILL, "How much will a heat pump add to your electric bill?"))
         if country == "us":
             links.append((OIL, "Heating with oil or propane? Compare the yearly cost"))
+            links.append((BB, "Heating with baseboards? See what a heat pump saves"))
     if cat == "solar":
         links.append(("/solar-quote-checker/", "Is your solar quote fair? Check the price"))
     if (ROOT / "stacking-calculator" / href.strip("/") / "index.html").exists() and cat in (None, "battery", "solar", "insulation", "water-heater", "windows-doors", "windows"):
@@ -139,6 +141,7 @@ def region_block(r, cat, have):
         links.append((BILL, "How much will a heat pump add to your electric bill?"))
         if country == "us":
             links.append((OIL, "Heating with oil or propane? Compare the yearly cost"))
+            links.append((BB, "Heating with baseboards? See what a heat pump saves"))
     if cat == "solar":
         links.append(("/solar-quote-checker/", "Is your solar quote fair? Check the price"))
     if cat is None:

@@ -30,7 +30,7 @@ STATE_REP = {"Alabama": ("Birmingham", 33.52, -86.80), "Alaska": ("Anchorage", 6
 
 # Canadian cities that have no installer folder (so no entry in city-centres.json) but are in the Canada comparison (added 2026-12-07)
 EXTRA_CITIES = {"sk/saskatoon": (52.13, -106.67), "sk/regina": (50.45, -104.61), "mb/winnipeg": (49.90, -97.14), "mb/brandon": (49.85, -99.95),
-                "qc/montreal": (45.50, -73.57), "qc/quebec-city": (46.81, -71.21)}
+                "qc/montreal": (45.50, -73.57), "qc/quebec-city": (46.81, -71.21), "vt/montpelier": (44.26, -72.58)}
 
 
 def fetch(lat, lon):

@@ -390,7 +390,8 @@
     </ul>
 
     <p style="font-size:13px; color:var(--ink-soft); margin-top:32px;"><strong>Sources, checked September 28, 2026:</strong> <a href="https://www.efficiencyns.ca/programs-rebates/instant-rebates?utm_source=homepowerrebate&amp;utm_medium=referral&amp;utm_campaign=program-link" target="_blank" rel="noopener" data-official="1">Efficiency Nova Scotia Instant Rebates</a>, <a href="https://assets.ctfassets.net/hro74sf4x6k2/3WUCMiBurFYsS5L8O0Dg0K/e980fabca778e3ed2e7c2a0b4ff8e56a/Home-Energy-Assessment-Rebate-Guide-Aug-2026.pdf" target="_blank" rel="noopener">Home Energy Assessment Rebate Guide (Aug 2026)</a>, <a href="https://www.efficiencyns.ca/programs-rebates/homewarming?utm_source=homepowerrebate&amp;utm_medium=referral&amp;utm_campaign=program-link" target="_blank" rel="noopener" data-official="1">HomeWarming</a>, <a href="https://www.nspower.ca/docs/default-source/regulatory/tariff-book-2026.pdf" target="_blank" rel="noopener">Nova Scotia Power tariffs (2026)</a>. By <a href="/author/sam-menard/">Sam Menard</a>.</p>
-
+  
+<div class="related" data-auto-links="region-siblings"><h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 16px">Water heater buying guide for other regions</h3><a href="/blog/water-heater-buying-guide-ab/">Water heater buying guide: Alberta</a><a href="/blog/water-heater-buying-guide-bc/">Water heater buying guide: British Columbia</a><a href="/blog/water-heater-buying-guide-ca/">Water heater buying guide: California</a><a href="/blog/water-heater-buying-guide-ma/">Water heater buying guide: Massachusetts</a></div>
   </div>
 </article>
 <!-- INSTALLER-HUB-START --><section style="max-width:880px;margin:24px auto;padding:16px 22px;background:#f5efe5;border-left:4px solid #d4751c;border-radius:8px;font-size:15.5px;line-height:1.6;"><b>Ready to hire?</b> <a href="/installers/heat-pump/">See the top-rated heat pump installers in your city</a> (ranked by Google reviews). Free to compare.</section><!-- INSTALLER-HUB-END -->
@@ -511,6 +512,19 @@
 
 <script>
 /* CANONICAL-NAV-FOOTER-JS-START */
+/* Lead sender for every installer quote form (profile and ranking pages): one POST to the Worker with a 15 second limit and an honest result {ok, status}, so a failed send never looks like a sent one. GA4 gets generate_lead on success and lead_form_error on failure (method, status and page only, nothing personal). Pass quiet=true when the form sends one event for several installers itself. */
+window.hprSendLead = function(payload, method, quiet){
+  var ctl = window.AbortController ? new AbortController() : null;
+  var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 15000) : 0;
+  return fetch('https://leads.homepowerrebate.com/estimate-lead', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload), signal: ctl ? ctl.signal : undefined})
+    .then(function(r){ return {ok:r.ok, status:r.status}; }, function(){ return {ok:false, status:0}; })
+    .then(function(res){
+      clearTimeout(timer);
+      if (window.gtag && !(quiet && res.ok)) gtag('event', res.ok ? 'generate_lead' : 'lead_form_error', {method: method || 'quote_form', status: res.status, page_path: location.pathname});
+      return res;
+    });
+};
+window.HPR_LEAD_ERROR = 'Something went wrong and your request was not sent. Please try again, or email hello@homepowerrebate.com.';
 /* Links that carry a prefill (quote finder, contact correction, installer badge) keep the bare path in the HTML, so crawlers only see one URL per page; the query is added when a visitor points at or focuses the link. */
 (function(){
   function full(a){ var q = a.getAttribute('data-query'); if (q && !a.dataset.full) { a.setAttribute('href', a.getAttribute('href') + '?' + q); a.dataset.full = '1'; } }
@@ -588,7 +602,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (typeof url === 'string' && /^https:\/\/leads\.homepowerrebate\.com\/(newsletter|alert)$/.test(url) && opts && opts.method === 'POST' && typeof opts.body === 'string') {
       return token().then(function (tk) {
         try { var b = JSON.parse(opts.body); b.cf_token = tk; opts = Object.assign({}, opts, { body: JSON.stringify(b) }); } catch (e) {}
-        return native(url, opts);
+        // 15 second limit so a hung request cannot leave a button on "Saving...", and one GA4 event (no personal data) when a signup fails.
+        var ctl = window.AbortController ? new AbortController() : null, timer = ctl ? setTimeout(function () { ctl.abort(); }, 15000) : 0, route = url.split('/').pop();
+        if (ctl) opts = Object.assign({}, opts, { signal: ctl.signal });
+        function fail(status) { if (window.gtag) gtag('event', 'signup_error', { route: route, status: status, page_path: location.pathname }); }
+        return native(url, opts).then(function (r) { clearTimeout(timer); if (!r.ok) fail(r.status); return r; }, function (err) { clearTimeout(timer); fail(0); throw err; });
       });
     }
     return native(url, opts);

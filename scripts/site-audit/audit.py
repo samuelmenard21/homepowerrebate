@@ -51,6 +51,99 @@ def check_ssl(url):
     return True
 
 
+PLATFORM_SIGNS = [
+    ("WordPress", ["wp-content", "wp-includes"]),
+    ("Wix", ["wixstatic.com", "wix.com", "_wixcss"]),
+    ("Squarespace", ["squarespace.com", "static1.squarespace"]),
+    ("GoDaddy Builder", ["wsimg.com", "godaddy.com/websites"]),
+    ("Weebly", ["weebly.com", "editmysite.com"]),
+    ("Shopify", ["cdn.shopify.com"]),
+    ("Webflow", ["webflow.com", "w-webflow"]),
+    ("Duda", ["dudaone.com", "multiscreensite.com"]),
+    ("HighLevel/ClickFunnels", ["leadconnectorhq.com", "clickfunnels"]),
+]
+DIY_PLATFORMS = {"Wix", "Squarespace", "GoDaddy Builder", "Weebly", "Duda"}
+
+
+def detect_platform(html):
+    low = html.lower()
+    for name, sigs in PLATFORM_SIGNS:
+        if any(sig in low for sig in sigs):
+            return name
+    return "Custom/unknown"
+
+
+def find_copyright_year(text):
+    years = [int(y) for y in re.findall(r"(?:©|&copy;|copyright)[^0-9]{0,15}(?:\d{4}\s*[-–]\s*)?(20\d{2}|199\d)", text, flags=re.I)]
+    return max(years) if years else None
+
+
+def crawl_sitemap(base_url, max_urls=2000):
+    """Return (urls, newest_lastmod). Follows robots.txt Sitemap: line and one level of sitemap index."""
+    parsed = urlparse(base_url)
+    root = f"{parsed.scheme}://{parsed.netloc}"
+    candidates = []
+    robots, _, _ = safe_get(root + "/robots.txt", timeout=6)
+    if robots is not None and robots.status_code == 200:
+        candidates += re.findall(r"(?im)^sitemap:\s*(\S+)", robots.text)
+    candidates += [root + "/sitemap.xml", root + "/sitemap_index.xml", root + "/wp-sitemap.xml"]
+    seen, urls, lastmods, queue = set(), [], [], list(dict.fromkeys(candidates))
+    fetched = 0
+    while queue and fetched < 12 and len(urls) < max_urls:
+        sm = queue.pop(0)
+        if sm in seen:
+            continue
+        seen.add(sm)
+        resp, _, _ = safe_get(sm, timeout=8)
+        if resp is None or resp.status_code != 200 or "<" not in resp.text[:200]:
+            continue
+        fetched += 1
+        body = resp.text
+        locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", body)
+        if "<sitemapindex" in body:
+            queue += locs
+        else:
+            urls += locs
+            lastmods += re.findall(r"<lastmod>\s*(\d{4}-\d{2}-\d{2})", body)
+    return list(dict.fromkeys(urls))[:max_urls], (max(lastmods) if lastmods else None)
+
+
+FREE_MAIL = {"gmail.com", "yahoo.com", "yahoo.ca", "hotmail.com", "outlook.com", "shaw.ca",
+             "telus.net", "icloud.com", "live.com", "msn.com", "aol.com", "me.com", "bell.net", "sympatico.ca"}
+
+
+def help_needed_score(email, technical, has_ssl, has_sitemap, page_count, newest_lastmod, reviews):
+    """Internal 0-100 lead-fit score: higher = more likely to need (and not be able to DIY) this service."""
+    pts, why = 0, []
+    domain = (email or "").split("@")[-1].lower()
+    if domain in FREE_MAIL:
+        pts += 20; why.append(f"free-mail address ({domain})")
+    if page_count is not None:
+        if page_count <= 5:
+            pts += 15; why.append(f"only {page_count} pages in sitemap")
+        elif page_count <= 15:
+            pts += 8; why.append(f"small site ({page_count} pages)")
+    elif technical.get("internal_link_count", 0) < 8:
+        pts += 10; why.append("no sitemap and few internal pages")
+    year = technical.get("copyright_year")
+    this_year = datetime.utcnow().year
+    if year and this_year - year >= 2:
+        pts += 20; why.append(f"copyright {year}")
+    elif year and this_year - year == 1:
+        pts += 8; why.append(f"copyright {year}")
+    if newest_lastmod and int(newest_lastmod[:4]) <= this_year - 2:
+        pts += 10; why.append(f"sitemap last updated {newest_lastmod[:4]}")
+    if technical.get("platform") in DIY_PLATFORMS:
+        pts += 10; why.append(f"DIY platform ({technical['platform']})")
+    if not technical.get("has_schema"):
+        pts += 5; why.append("no schema")
+    if not has_ssl or not technical.get("has_viewport"):
+        pts += 10; why.append("no SSL or not mobile-ready")
+    if (reviews or 0) < 30:
+        pts += 10; why.append(f"{reviews or 0} Google reviews")
+    return min(pts, 100), why
+
+
 def analyze_html(html, base_url):
     soup = BeautifulSoup(html, "html.parser")
     findings = {}
@@ -96,8 +189,21 @@ def analyze_html(html, base_url):
     findings["mentions_phone"] = bool(re.search(r"\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}", body_lower))
 
     # city-service page signal: look for internal links containing city/service-like slugs
-    links = [a.get("href", "") for a in soup.find_all("a", href=True)]
-    findings["internal_link_count"] = sum(1 for l in links if l.startswith("/") or base_url in l)
+    host = urlparse(base_url).netloc.lower().removeprefix("www.")
+    internal = set()
+    for a in soup.find_all("a", href=True):
+        href = a["href"].split("#")[0].strip()
+        if not href or href.startswith(("mailto:", "tel:", "javascript:")):
+            continue
+        if href.startswith("/") and not href.startswith("//"):
+            internal.add(href.rstrip("/"))
+        elif urlparse(href).netloc.lower().removeprefix("www.") == host:
+            internal.add(urlparse(href).path.rstrip("/"))
+    internal.discard("")
+    findings["internal_link_count"] = len(internal)
+
+    findings["copyright_year"] = find_copyright_year(text)
+    findings["platform"] = detect_platform(html)
 
     return findings
 
@@ -236,9 +342,17 @@ def audit_installer(installer):
         result["recommendations"] = ["Website did not load during audit — verify it's still live. An unreachable site loses every visitor who clicks through from Google."]
         return result
 
+    if resp.status_code in (401, 403, 429, 503) or "Checking search engine crawler" in resp.text[:500]:
+        result["error"] = f"Blocked by site firewall (HTTP {resp.status_code}) — could not audit; verify manually"
+        result["score"] = None
+        result["blocked"] = True
+        return result
+
     has_ssl = check_ssl(website)
     has_robots, has_sitemap = check_robots_sitemap(resp.url)
     technical = analyze_html(resp.text, resp.url)
+    sitemap_urls, newest_lastmod = crawl_sitemap(resp.url)
+    has_sitemap = has_sitemap or bool(sitemap_urls)
 
     score, breakdown = score_site(
         technical,
@@ -249,6 +363,9 @@ def audit_installer(installer):
         has_sitemap,
     )
     recs = build_recommendations(technical, installer, has_ssl, has_robots, has_sitemap, load_time)
+    page_count = len(sitemap_urls) if sitemap_urls else None
+    need_score, need_why = help_needed_score(
+        installer.get("email"), technical, has_ssl, has_sitemap, page_count, newest_lastmod, installer.get("reviews"))
 
     result.update({
         "score": score,
@@ -260,6 +377,12 @@ def audit_installer(installer):
         "has_sitemap": has_sitemap,
         "technical": technical,
         "recommendations": recs,
+        "site_page_count": page_count,
+        "sitemap_newest_lastmod": newest_lastmod,
+        "old_urls": sitemap_urls,
+        "help_needed_score": need_score,
+        "help_needed_reasons": need_why,
+        "email_domain": (installer.get("email") or "").split("@")[-1].lower(),
     })
     return result
 

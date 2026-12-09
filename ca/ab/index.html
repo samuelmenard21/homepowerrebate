@@ -379,7 +379,7 @@
 <h2 class="hs-h" style="margin-top:34px;">Explore more</h2>
 <div class="hs-chips"><a class="hs-chip" href="/programs/alberta-energy-rebates/">Alberta rebates guide</a><a class="hs-chip" href="/blog/greener-homes-grant-explained/">Greener Homes Grant: what replaced it</a><a class="hs-chip" href="/insulation-rebates/">Insulation rebates by region</a><a class="hs-chip" href="/rebate-tracker/">What ended and what&#x27;s new</a><a class="hs-chip" href="/installers/">Top-rated installers</a><a class="hs-chip" href="/powerscore/">PowerScore rankings</a></div>
 </section><!-- HUB-SHOWCASE-END -->
-<!-- HUB-TOC-START --><nav class="toc" aria-label="On this page"><span class="toc-lbl">On this page:</span><a href="#find-city">Find your city</a><a href="#is-there-a-heat-pump-or-furnace-rebate-i">Heat pumps</a><a href="#ceip-status-by-city-september-2026">Status by city</a><a href="#what-you-can-get-by-upgrade">What you can get, by…</a><a href="#what-to-do-next">Next steps</a><a href="#common-questions">What do people ask about…</a><a href="#more-alberta-guides">Guides</a></nav><!-- HUB-TOC-END -->
+<!-- HUB-TOC-START --><nav class="toc" aria-label="On this page"><span class="toc-lbl">On this page:</span><a href="#find-city">Find your city</a><a href="#is-there-a-heat-pump-or-furnace-rebate-i">Heat pumps</a><a href="#ceip-status-by-city-september-2026">Status by city</a><a href="#what-you-can-get-by-upgrade">By upgrade</a><a href="#what-to-do-next">Next steps</a><a href="#common-questions">FAQ</a><a href="#more-alberta-guides">Guides</a></nav><!-- HUB-TOC-END -->
 <!-- CALC-LINK-START --><p style="max-width:880px;margin:12px auto;padding:0 20px;"><b>Not sure what you qualify for?</b> <a href="/calculator/ab/">Use the Alberta rebate calculator</a>.</p><!-- CALC-LINK-END -->
 <!-- CITY-CALC-LINK-START --><section class="cb calc-links" aria-labelledby="cl-h"><div class="cb-top"><span class="cb-tag">Calculators</span><h2 id="cl-h">Calculators for Alberta</h2></div><p>See which rebates your home can claim in Alberta, with the official source for each.</p><ul><li><a href="/calculator/ab/?src=region">Estimate my rebates in Alberta</a></li><li><a href="/heat-pump-electric-bill-increase/">How much will a heat pump add to your electric bill?</a></li><li><a href="/stacking-calculator/">Which rebates can I combine?</a></li><li><a href="/calculator/">See all our calculators</a></li></ul></section><!-- CITY-CALC-LINK-END -->
 <article class="article">
@@ -392,7 +392,7 @@
     <h2 id="is-there-a-heat-pump-or-furnace-rebate-i">Is there a heat pump or furnace rebate in Alberta?</h2>
     <p>Not from the province. We also couldn't find a current published heat pump or furnace rebate from ENMAX, ATCO or EPCOR in September 2026. Utility offers can appear and disappear, so call yours before you buy. Your real options are CEIP financing (if your city has room) and, for new mortgages, <a href="https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-eco-products?utm_source=homepowerrebate&amp;utm_medium=referral&amp;utm_campaign=program-link" target="_blank" rel="noopener" data-official="1">CMHC Eco Plus</a>, a partial refund of mortgage insurance premiums for energy-efficient homes.</p>
 
-    <h2 id="ceip-status-by-city-september-2026">CEIP status by city (September 2026)</h2>
+    <h2 id="ceip-status-by-city-september-2026">What is the CEIP status in my city? (September 2026)</h2>
 <details class="hub-fold"><summary>Open this section</summary>
     <div style="overflow-x:auto;">
     <table style="width:100%; border-collapse:collapse; font-size:14px; margin:16px 0;">
@@ -410,7 +410,7 @@
     <p>CEIP is a loan, not free money. You pay it back with interest. It can cover up to 100% of an eligible project, up to $50,000, over up to 20 years. You must be approved <strong>before</strong> work starts. (<a href="https://ceip.abmunis.ca/residential/residential-program-locations/?utm_source=homepowerrebate&amp;utm_medium=referral&amp;utm_campaign=program-link" target="_blank" rel="noopener" data-official="1">CEIP program locations</a>)</p>
 
     </details>
-<h2 id="what-you-can-get-by-upgrade">What you can get, by upgrade</h2>
+<h2 id="what-you-can-get-by-upgrade">What can I get for each upgrade in Alberta?</h2>
     <div class="rebate-grid">
       <div class="rebate-card none">
         <h3>🔥 Heat Pump / Furnace</h3>
@@ -453,7 +453,7 @@
     <div class="faq-item"><h3>Are there furnace rebates in Alberta?</h3><p>We found none from the province or from ENMAX, ATCO or EPCOR in September 2026. CEIP may finance a qualifying heating upgrade if your city's program is open.</p></div>
     <div class="faq-item"><h3>Is the oil to heat pump grant open in Alberta?</h3><p>No. July 31, 2026 was the last day for Albertans to apply.</p></div>
 
-    <h2 id="more-alberta-guides">More Alberta guides</h2>
+    <h2 id="more-alberta-guides">Where can I find more Alberta guides?</h2>
 <details class="hub-fold"><summary>Open this section</summary>
     <ul>
       <li><a href="/blog/alberta-100-energy-rebate-vs-heat-pump-rebate/">The Alberta "energy rebate" vs a heat pump rebate</a></li>
@@ -605,6 +605,19 @@
 
 <script>
 /* CANONICAL-NAV-FOOTER-JS-START */
+/* Lead sender for every installer quote form (profile and ranking pages): one POST to the Worker with a 15 second limit and an honest result {ok, status}, so a failed send never looks like a sent one. GA4 gets generate_lead on success and lead_form_error on failure (method, status and page only, nothing personal). Pass quiet=true when the form sends one event for several installers itself. */
+window.hprSendLead = function(payload, method, quiet){
+  var ctl = window.AbortController ? new AbortController() : null;
+  var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 15000) : 0;
+  return fetch('https://leads.homepowerrebate.com/estimate-lead', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload), signal: ctl ? ctl.signal : undefined})
+    .then(function(r){ return {ok:r.ok, status:r.status}; }, function(){ return {ok:false, status:0}; })
+    .then(function(res){
+      clearTimeout(timer);
+      if (window.gtag && !(quiet && res.ok)) gtag('event', res.ok ? 'generate_lead' : 'lead_form_error', {method: method || 'quote_form', status: res.status, page_path: location.pathname});
+      return res;
+    });
+};
+window.HPR_LEAD_ERROR = 'Something went wrong and your request was not sent. Please try again, or email hello@homepowerrebate.com.';
 /* Links that carry a prefill (quote finder, contact correction, installer badge) keep the bare path in the HTML, so crawlers only see one URL per page; the query is added when a visitor points at or focuses the link. */
 (function(){
   function full(a){ var q = a.getAttribute('data-query'); if (q && !a.dataset.full) { a.setAttribute('href', a.getAttribute('href') + '?' + q); a.dataset.full = '1'; } }
@@ -682,7 +695,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (typeof url === 'string' && /^https:\/\/leads\.homepowerrebate\.com\/(newsletter|alert)$/.test(url) && opts && opts.method === 'POST' && typeof opts.body === 'string') {
       return token().then(function (tk) {
         try { var b = JSON.parse(opts.body); b.cf_token = tk; opts = Object.assign({}, opts, { body: JSON.stringify(b) }); } catch (e) {}
-        return native(url, opts);
+        // 15 second limit so a hung request cannot leave a button on "Saving...", and one GA4 event (no personal data) when a signup fails.
+        var ctl = window.AbortController ? new AbortController() : null, timer = ctl ? setTimeout(function () { ctl.abort(); }, 15000) : 0, route = url.split('/').pop();
+        if (ctl) opts = Object.assign({}, opts, { signal: ctl.signal });
+        function fail(status) { if (window.gtag) gtag('event', 'signup_error', { route: route, status: status, page_path: location.pathname }); }
+        return native(url, opts).then(function (r) { clearTimeout(timer); if (!r.ok) fail(r.status); return r; }, function (err) { clearTimeout(timer); fail(0); throw err; });
       });
     }
     return native(url, opts);

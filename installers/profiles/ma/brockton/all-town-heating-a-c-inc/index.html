@@ -570,7 +570,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (typeof url === 'string' && /^https:\/\/leads\.homepowerrebate\.com\/(newsletter|alert)$/.test(url) && opts && opts.method === 'POST' && typeof opts.body === 'string') {
       return token().then(function (tk) {
         try { var b = JSON.parse(opts.body); b.cf_token = tk; opts = Object.assign({}, opts, { body: JSON.stringify(b) }); } catch (e) {}
-        return native(url, opts);
+        // 15 second limit so a hung request cannot leave a button on "Saving...", and one GA4 event (no personal data) when a signup fails.
+        var ctl = window.AbortController ? new AbortController() : null, timer = ctl ? setTimeout(function () { ctl.abort(); }, 15000) : 0, route = url.split('/').pop();
+        if (ctl) opts = Object.assign({}, opts, { signal: ctl.signal });
+        function fail(status) { if (window.gtag) gtag('event', 'signup_error', { route: route, status: status, page_path: location.pathname }); }
+        return native(url, opts).then(function (r) { clearTimeout(timer); if (!r.ok) fail(r.status); return r; }, function (err) { clearTimeout(timer); fail(0); throw err; });
       });
     }
     return native(url, opts);

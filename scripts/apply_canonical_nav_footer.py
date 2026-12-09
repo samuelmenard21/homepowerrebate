@@ -97,9 +97,25 @@ def get_context(rel_path: Path, content: str):
     # installers/profiles/<city-or-region>/... — no province in the path
     # itself; pull it from the page's own breadcrumb link to the city hub.
     if len(parts) >= 2 and parts[0] == "installers" and parts[1] == "profiles":
+        # The folder says where the company is: installers/profiles/<code>/<city>/<slug>/ or, for the
+        # older BC profiles, installers/profiles/<city>/<slug>/. Use it before the breadcrumb (2026-12-09:
+        # the breadcrumb's first link can be a category page such as /ca/ab/calgary/heat-pump/, and old
+        # BC profiles have no city link at all, so the menu's "See my rebates" pointed at the wrong place).
+        codes = set(REGION_PREFIX_TO_CODE.values())
+        if len(parts) >= 5 and parts[2] in codes:
+            code, leaf = parts[2], parts[3]
+            return code, leaf, CITY_LABELS.get(code, {}).get(leaf, leaf.replace("-", " ").title()), page_path
+        if len(parts) >= 4:
+            owners = [c for c, cities in CITY_LABELS.items() if parts[2] in cities]
+            if "bc" in owners:  # the code-less folders are all BC (Vancouver, WA lives under profiles/wa/)
+                owners = ["bc"]
+            if len(owners) == 1:
+                return owners[0], parts[2], CITY_LABELS[owners[0]][parts[2]], page_path
         for m in BREADCRUMB_HREF_RE.finditer(content):
             href_parts = [p for p in m.group(1).split("/") if p]
-            if len(href_parts) >= 2 and href_parts[0] in ("ca", "us"):
+            while len(href_parts) > 2 and href_parts[-1] in CATEGORY_NAMES:
+                href_parts = href_parts[:-1]
+            if len(href_parts) >= 3 and href_parts[0] in ("ca", "us"):
                 code = REGION_PREFIX_TO_CODE.get((href_parts[0], href_parts[1]))
                 if code:
                     leaf = href_parts[-1]

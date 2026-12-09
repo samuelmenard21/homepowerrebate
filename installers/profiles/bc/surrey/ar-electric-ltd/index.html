@@ -109,13 +109,13 @@
     </a>
     <div style="display:flex; align-items:center; gap:16px;" class="nav-desktop-only">
       <a href="/installers/" style="color:var(--ink-soft); font-weight:600; font-size:15px; text-decoration:none;">Find an Installer</a>
-      <a href="/get-quotes/" data-query="province=on" style="color:var(--ink-soft); font-weight:600; font-size:15px; text-decoration:none;">See my rebates</a>
+      <a href="/get-quotes/" data-query="city=surrey&province=bc" style="color:var(--ink-soft); font-weight:600; font-size:15px; text-decoration:none;">See my rebates</a>
       <a href="/calculator/" style="color:var(--ink-soft); font-weight:600; font-size:15px; text-decoration:none;">Calculators</a>
       <a href="/blog/" style="color:var(--ink-soft); font-weight:600; font-size:15px; text-decoration:none;">Blog</a>
     </div>
     <div style="display:none; align-items:center; gap:0;" class="nav-mobile-only">
       <a href="/installers/" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none; padding:0 7px;">Installers</a>
-      <a href="/get-quotes/" data-query="province=on" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none; padding:0 7px;">See my rebates</a>
+      <a href="/get-quotes/" data-query="city=surrey&province=bc" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none; padding:0 7px;">See my rebates</a>
       <a href="/calculator/" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none; padding:0 7px;">Calculators</a>
       <a href="/blog/" style="color:var(--ink-soft); font-weight:600; font-size:14px; text-decoration:none; padding:0 7px;">Blog</a>
     </div>
@@ -391,7 +391,7 @@ h+=' <img class="ipf-g" src="/assets/google-maps-logo-gray.svg" alt="Google Maps
 <!-- PROFILE-QUOTE-END -->
 </main>
 <!-- CANONICAL-FOOTER-START -->
-<!-- Newsletter — every page, parameterize city dropdown default to  where relevant -->
+<!-- Newsletter — every page, parameterize city dropdown default to Surrey where relevant -->
 <section class="hpr-newsletter" style="background: linear-gradient(135deg, rgba(13, 79, 92, 0.95), rgba(8, 54, 63, 0.98)); padding: 56px 24px; margin: 0;">
   <div class="wrap" style="text-align: center; color: #fff; max-width: 600px; margin: 0 auto;">
     <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #f2b77a; margin-bottom: 14px;">From Sam</div>
@@ -400,7 +400,7 @@ h+=' <img class="ipf-g" src="/assets/google-maps-logo-gray.svg" alt="Google Maps
     <form id="newsletter-form" style="display: flex; flex-direction: column; gap: 10px;">
       <input type="email" id="newsletter-email" placeholder="your@email.com" required aria-label="Your email address" autocomplete="email" style="min-height: 46px; padding: 12px 14px; border: none; border-radius: 6px; font-family: 'Inter Tight', 'Inter Tight Fallback', sans-serif; font-size: 16px; background: #fff; color: var(--ink);">
       <select id="newsletter-region" required aria-label="Your province or state" style="min-height: 46px; padding: 12px 14px; border: none; border-radius: 6px; font-family: 'Inter Tight', 'Inter Tight Fallback', sans-serif; font-size: 16px; background: #fff; color: var(--ink);"><option value="">Your province or state</option><optgroup label="Canada"><option value="AB">Alberta</option><option value="BC">British Columbia</option><option value="MB">Manitoba</option><option value="NB">New Brunswick</option><option value="NL">Newfoundland and Labrador</option><option value="NT">Northwest Territories</option><option value="NS">Nova Scotia</option><option value="ON">Ontario</option><option value="PE">Prince Edward Island</option><option value="QC">Quebec</option><option value="SK">Saskatchewan</option><option value="YT">Yukon</option></optgroup><optgroup label="United States"><option value="CA">California</option><option value="CO">Colorado</option><option value="IL">Illinois</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="NJ">New Jersey</option><option value="NY">New York</option><option value="PA">Pennsylvania</option><option value="VT">Vermont</option><option value="WA">Washington</option></optgroup></select>
-      <select id="newsletter-city" aria-label="Your closest city (optional)" data-current="" style="min-height: 46px; padding: 12px 14px; border: none; border-radius: 6px; font-family: 'Inter Tight', 'Inter Tight Fallback', sans-serif; font-size: 16px; background: #fff; color: var(--ink);"><option value="">Closest city (optional)</option></select>
+      <select id="newsletter-city" aria-label="Your closest city (optional)" data-current="Surrey" style="min-height: 46px; padding: 12px 14px; border: none; border-radius: 6px; font-family: 'Inter Tight', 'Inter Tight Fallback', sans-serif; font-size: 16px; background: #fff; color: var(--ink);"><option value="">Closest city (optional)</option></select>
       <script type="application/json" id="newsletter-cities">{"ON":["Toronto","Ottawa","Mississauga","Brampton","Hamilton","Markham","Vaughan","Richmond Hill","Barrie","London","Kitchener","Windsor","Oakville","Oshawa","Whitby","Burlington","Cambridge","Greater Sudbury"],"BC":["Abbotsford","Burnaby","Chilliwack","Coquitlam","Fort St. John","Kamloops","Kelowna","Langley","Maple Ridge","Nanaimo","Penticton","Prince George","Richmond","Squamish","Surrey","Vancouver","Vernon","Victoria"],"CA":["Los Angeles","Sacramento","Bay Area","San Diego","Inland Empire"],"AB":["Calgary","Edmonton","Red Deer","Lethbridge","St. Albert"],"NS":["Halifax"],"NL":["St. John's","Mount Pearl","Paradise","Corner Brook","Labrador City"],"MA":["Boston","Worcester","Springfield","Cambridge","Lowell","Brockton","New Bedford","Quincy","Lynn","Fall River","Newton","Somerville"],"NY":["New York City","Yonkers","Mount Vernon","New Rochelle","White Plains","Brookhaven","Islip","Babylon","Huntington","Smithtown","Oyster Bay","Southampton","Poughkeepsie","Newburgh","Kingston","Beacon","Saugerties","Albany","Buffalo","Rochester","Syracuse"],"PA":["Philadelphia","Pittsburgh","Allentown","Erie"],"CO":["Denver","Colorado Springs","Aurora","Fort Collins","Boulder"],"VT":["Burlington","South Burlington","Rutland","Barre","Montpelier"],"MI":["Detroit","Grand Rapids","Ann Arbor","Lansing"],"NJ":["Newark","Jersey City","Toms River","Atlantic City"],"IL":["Chicago","Aurora","Naperville","Peoria"],"WA":["Seattle","Spokane","Tacoma","Vancouver","Bellevue"],"MN":["Minneapolis","Saint Paul","Rochester","Duluth"],"PE":["Charlottetown","Summerside"],"NB":["Moncton","Fredericton"],"MB":["Winnipeg","Brandon"],"SK":["Saskatoon","Regina"],"QC":["Montréal","Quebec City"],"YT":["Whitehorse"],"NT":["Yellowknife"]}</script>
       <input type="hidden" id="newsletter-page" value="/installers/profiles/bc/surrey/ar-electric-ltd/">
       <button type="submit" style="padding: 12px 24px; background: #d4751c; color: #fff; border: none; border-radius: 6px; font-weight: 600; font-size: 15px; min-height: 46px; cursor: pointer; font-family: 'Inter Tight', 'Inter Tight Fallback', sans-serif;">Subscribe</button>
@@ -464,7 +464,7 @@ h+=' <img class="ipf-g" src="/assets/google-maps-logo-gray.svg" alt="Google Maps
           <li><a href="/installers/awards/2026/">Best Installers 2026</a></li>
           <li><a href="/installers/heat-pump/">Heat Pump Installers by City</a></li>
           <li><a href="/search/">Search the Site</a></li>
-          <li><a href="/get-quotes/" data-query="province=on">See My Rebates</a></li>
+          <li><a href="/get-quotes/" data-query="city=surrey&province=bc">See My Rebates</a></li>
           <li><a href="/share-your-cost/">Share Your Cost</a></li>
           <li><a href="/blog/">Full Blog</a></li>
           <li><a href="/questions/">Rebate Questions</a></li>

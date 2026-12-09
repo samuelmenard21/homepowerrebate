@@ -23,6 +23,15 @@ for t in TOOLS:
         bad.append(f"{t}: tools strip missing")
     if "/" + t + "/" not in (R / "llms.txt").read_text():
         bad.append(f"{t}: not in llms.txt")
+sys.path.insert(0, str(R / "scripts"))
+import add_cost_blog_links as BL  # noqa: E402
+for slug, links in BL.POSTS.items():
+    s = (R / "blog" / slug / "index.html").read_text()
+    if s.count("<!-- COST-BLOG-LINK-START -->") != 1:
+        bad.append(f"blog/{slug}: cost tool links missing")
+    for p, _ in links:
+        if f'href="{p}"' not in s:
+            bad.append(f"blog/{slug}: no link to {p}")
 print("cost seo check:", "FAIL" if bad else "ok")
 for b in bad: print(" -", b)
 sys.exit(1 if bad else 0)

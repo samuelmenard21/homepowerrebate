@@ -14,7 +14,8 @@ import send_awards as S
 FOLLOW = S.ROOT / "data/awards/followups.csv"
 SINCE, NOT_BEFORE = "2026-12-08", datetime.date(2026, 12, 14)
 LEAD = ('<p style="margin:0 0 14px">Congratulations again. Ranking this high on Google takes real work on the product and the service, '
-        'and your customers noticed. If you have not seen it yet, your page on HomePowerRebate is new to you, so it is linked below.</p>')
+        'and your customers noticed. If you have not seen it yet, your page on HomePowerRebate is new to you, so it is linked below.</p>'
+        '<p style="margin:0 0 14px">HomePowerRebate helps homeowners understand the rebates in their city, then points them to the best local installers. That is why we rank by Google reviews.</p>')
 OLD_ASK = "<b>Please put your badge on your website.</b> Paste this code into your home page or footer. It links to your winner page on HomePowerRebate.com, so visitors see you were picked on Google reviews and nobody paid for it."
 NEW_ASK = ("<b>One extra, if you want it:</b> a badge you can link from your own website to your page on HomePowerRebate. "
            "That page has more about your reviews and the rebates your customers can claim. Paste this code into your home page or footer if it suits you.")
@@ -36,7 +37,7 @@ def main():
         i = htm.index("<p ", htm.index("<td class=\"pg tx\""))
         htm = (htm[:i] + LEAD + htm[i:]).replace(OLD_ASK, NEW_ASK)
         txt = ("Congratulations again. Ranking this high on Google takes real work on the product and the service, and your customers noticed. "
-               "If you have not seen it yet, your page on HomePowerRebate is new to you, so it is linked below.\n\n" + txt).replace(OLD_TXT, NEW_TXT)
+               "If you have not seen it yet, your page on HomePowerRebate is new to you, so it is linked below.\n\nHomePowerRebate helps homeowners understand the rebates in their city, then points them to the best local installers. That is why we rank by Google reviews.\n\n" + txt).replace(OLD_TXT, NEW_TXT)
         assert NEW_ASK in htm and NEW_TXT in txt
         subj = r["subject"].split(" made our ")[0] + ": your 2026 award"
         return subj, htm, txt, att

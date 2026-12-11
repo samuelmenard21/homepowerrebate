@@ -240,7 +240,7 @@ def build_hp(c, slug):
                  f"Income-qualified homes can get up to <strong>$12,000</strong>. If you heat with gas, only income-qualified homes get CleanBC money now.")
     else:
         short = (f"If you heat with <strong>electric baseboards or an electric furnace</strong>, BC Hydro pays up to <strong>$4,000</strong> for a whole-home heat pump "
-                 f"or <strong>$1,500</strong> for a partial one, plus up to <strong>$1,000</strong> extra for installs finished Aug 1 to Oct 31, 2026. "
+                 f"or <strong>$1,500</strong> for a partial one. "
                  f"If you heat with <strong>gas, oil or propane</strong>, only income-qualified homes get a rebate now: up to <strong>$13,000</strong> at the lowest income level"
                  + (", plus a <strong>$3,000</strong> northern top-up here." if c and c["north"] else ".")
                  + (" In Kelowna and Penticton, FortisBC runs the electric rebates instead." if not c else ""))
@@ -257,7 +257,7 @@ def build_hp(c, slug):
     rows = []
     if not c or not fortis(c):
         rows += [
-            ("Electric baseboards or electric furnace (any income)", "BC Hydro", "Up to $4,000 whole home, $1,500 partial, plus up to $1,000 bonus for installs done Aug 1 - Oct 31, 2026"),
+            ("Electric baseboards or electric furnace (any income)", "BC Hydro", "Up to $4,000 whole home, $1,500 partial"),
             ("Gas, oil or propane, income-qualified", "CleanBC Energy Savings Program", "Up to $13,000 (Level 1), $7,000 (Level 2), $3,500 (Level 3) for a central or 3-head system" + (" + $3,000 northern top-up" if (c and c["north"]) else "")),
             ("Electric heat, income Level 1", "CleanBC Energy Savings Program", "Up to $5,000 (Level 1 only)"),
             ("Gas, oil or propane, not income-qualified", "None right now", "The general fuel-switching rebate ended April 11, 2025"),

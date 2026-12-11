@@ -41,7 +41,7 @@ REGIONS = {
         "table": [
             ("New gas furnace", "FortisBC (gas customers)", "Has offered up to $1,000 for a 95%+ AFUE ENERGY STAR furnace replacing one 10+ years old. Confirm it's still open in the FortisBC rebate finder."),
             ("New air conditioner", "BC Hydro", "None. BC Hydro's air conditioner offer has ended."),
-            ("Heat pump (replacing electric heat)", "BC Hydro", "Up to $4,000 whole-home, or $1,500 partial. Plus up to $1,000 bonus for installs done Aug 1 to Oct 31, 2026."),
+            ("Heat pump (replacing electric heat)", "BC Hydro", "Up to $4,000 whole-home, or $1,500 partial."),
             ("Heat pump (replacing gas, oil or propane)", "CleanBC Energy Savings Program", "Income-qualified only: $13,000 / $7,000 / $3,500 by income level. +$3,000 northern top-up for levels 1 and 2."),
             ("Heat pump + gas furnace backup (dual fuel)", "FortisBC (income-qualified)", "FortisBC has offered a large income-qualified dual fuel rebate. Confirm the current amount with FortisBC."),
             ("Free upgrades", "BC Hydro / FortisBC ECAP", "Free assessment and upgrades for income-qualified homes. Some homes get a free heat pump."),
@@ -54,7 +54,7 @@ REGIONS = {
             ("You only want air conditioning", "Buy a heat pump instead of an AC. It costs about the same, cools just as well, and heats too. A plain AC gets no rebate."),
         ],
         "faq": [
-            ("Does BC Hydro give a rebate for a new furnace?", "No. BC Hydro doesn't rebate furnaces. It rebates heat pumps that replace electric heat: up to $4,000, plus up to $1,000 bonus for installs finished by October 31, 2026."),
+            ("Does BC Hydro give a rebate for a new furnace?", "No. BC Hydro doesn't rebate furnaces. It rebates heat pumps that replace electric heat: up to $4,000."),
             ("Does BC Hydro have an air conditioner rebate?", "No. BC Hydro's air conditioner offer has ended. A heat pump cools like an AC and can qualify for a rebate if it replaces electric heat."),
             ("Can I get a rebate to replace my gas furnace with a heat pump in BC?", "Only if your household income qualifies. The CleanBC Energy Savings Program pays $13,000, $7,000 or $3,500 depending on income. The general gas-to-heat-pump rebate ended April 11, 2025."),
             ("Is there a FortisBC furnace rebate?", "FortisBC has offered up to $1,000 for replacing a 10+ year old gas furnace with a 95%+ efficient ENERGY STAR model. Its rebate pages were being reorganized when we checked, so confirm in the FortisBC rebate finder before you buy."),

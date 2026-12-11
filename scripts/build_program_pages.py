@@ -28,7 +28,7 @@ PROGRAMS = {
         "title": "BC Hydro Rebates 2026: Every Offer, Amount and Rule",
         "desc": "All BC Hydro rebates in 2026: heat pumps up to $4,000, solar up to $5,000, batteries up to $5,000, Peak Saver credits and free thermostats. Rules and official sources.",
         "h1": "BC Hydro Rebates 2026: What They Pay and How to Qualify",
-        "short": "BC Hydro pays up to $4,000 for a heat pump that replaces electric heat (plus a bonus up to $1,000 for installs done by October 31, 2026), up to $5,000 for solar, and up to $5,000 for a battery if you join Peak Saver. Baseboard-heated homes can get free smart thermostats. You must be a BC Hydro customer; FortisBC customers aren't eligible.",
+        "short": "BC Hydro pays up to $4,000 for a heat pump that replaces electric heat, up to $5,000 for solar, and up to $5,000 for a battery if you join Peak Saver. Baseboard-heated homes can get free smart thermostats. You must be a BC Hydro customer; FortisBC customers aren't eligible.",
         "rows": [
             ("Heat pump, whole home", "Up to $4,000", "Replacing electric heat; covers 100% of heating at -5°C; HPCN installer.", "https://www.bchydro.com/powersmart/residential/rebates-programs/home-renovation/renovating-heating-system.html"),
             ("Heat pump, partial", "$1,500", "Covers at least 50% of heating; replacing electric heat.", "https://www.bchydro.com/powersmart/residential/rebates-programs/home-renovation/renovating-heating-system.html"),

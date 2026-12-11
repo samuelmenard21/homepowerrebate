@@ -94,13 +94,13 @@ def rules(slug, name):
         (r'(<h4>&#128293; Heat Pump</h4>\s*<div class="amount">)\$4,000&ndash;\$13,000(</div>\s*<p>)Replaces a gas furnace or electric baseboards\. Income-qualified reaches up to \$13,000 &mdash; an electrical panel upgrade can push this higher \(ask your installer for the current combined ceiling\)',
          lambda m: (f"{m.group(1)}Up to $4,000{m.group(2)}"
                     + ("Up to $4,000 from FortisBC ($12,000 for a central system if income-qualified)" if fortis else
-                       "Up to $4,000 from BC Hydro when it replaces electric heat (+ up to $1,000 bonus to Oct 31, 2026)")
+                       "Up to $4,000 from BC Hydro when it replaces electric heat")
                     + f". Switching from gas, oil or propane? Income-qualified households get up to $13,000 through CleanBC{north}")),
         # heat pump card, any wording
         (r'(<h4>&#128293; Heat Pump</h4>\s*<div class="amount">)\$4,000&ndash;\$13,000(</div>\s*<p>).*?(</p>)',
          lambda m: (f"{m.group(1)}Up to $4,000{m.group(2)}"
                     + ("Up to $4,000 from FortisBC ($12,000 for a central system if income-qualified)" if fortis else
-                       "Up to $4,000 from BC Hydro when it replaces electric heat (+ up to $1,000 bonus to Oct 31, 2026)")
+                       "Up to $4,000 from BC Hydro when it replaces electric heat")
                     + f". Switching from gas, oil or propane? Income-qualified households get up to $13,000 through CleanBC{north}.{m.group(3)}")),
         # FAQ with unverified municipal top-up
         (r'CleanBC pays \$4,000&ndash;\$13,000, and the City adds up to \$2,000 more\.',
@@ -122,7 +122,7 @@ def rules(slug, name):
         (r'<p>A typical household keeps <strong>\$5,000&ndash;\$13,000</strong>.*?</p>',
          lambda m: ("<p>" + ("On FortisBC, a whole-home heat pump gets up to <strong>$4,000</strong> (up to $12,000 for a central system if income-qualified). "
                              if fortis else
-                             "If you heat with electricity, expect up to <strong>$4,000</strong> for a whole-home heat pump (plus up to $1,000 if it's finished by October 31, 2026), "
+                             "If you heat with electricity, expect up to <strong>$4,000</strong> for a whole-home heat pump, "
                              "and add insulation (up to $5,500), windows (up to $2,000) and solar ($5,000) where they fit. ")
                     + f"If you heat with gas, the provincial heat pump money is income-qualified: up to <strong>$13,000</strong> at Level 1{north}.</p>")),
         # stack image alt text
@@ -148,7 +148,7 @@ def rules(slug, name):
         (r'<p>A typical household[^<]*keeps <strong>\$5,000&ndash;\$13,000</strong>.*?</p>',
          lambda m: ("<p>" + ("On FortisBC, a whole-home heat pump gets up to <strong>$4,000</strong> (up to $12,000 for a central system if income-qualified). "
                              if fortis else
-                             "If you heat with electricity, expect up to <strong>$4,000</strong> for a whole-home heat pump (plus up to $1,000 if it's finished by October 31, 2026), "
+                             "If you heat with electricity, expect up to <strong>$4,000</strong> for a whole-home heat pump, "
                              "and add insulation (up to $5,500), windows (up to $2,000) and solar ($5,000) where they fit. ")
                     + f"If you heat with gas, the provincial heat pump money is income-qualified: up to <strong>$13,000</strong> at Level 1{north}.</p>")),
         # Fraser Valley regional page

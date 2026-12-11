@@ -1,0 +1,21 @@
+# After a merge to main, tell IndexNow engines (Bing, Yandex...) about sitemap URLs that are new or whose lastmod moved.
+# Stateless: compares sitemap.xml with the copy from the commit before the push. A failure here never blocks a deploy.
+name: indexnow
+on:
+  push:
+    branches: [main]
+    paths: [sitemap.xml]
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for Cloudflare Pages to publish the pages
+        run: sleep 240
+      - name: Check the key file is live
+        run: test "$(curl -s https://homepowerrebate.com/128e460777465d0f18b1a1d82780a08b.txt)" = "128e460777465d0f18b1a1d82780a08b"
+      - name: Submit changed URLs
+        run: python3 scripts/submit_indexnow.py --since "${{ github.event.before }}" --send

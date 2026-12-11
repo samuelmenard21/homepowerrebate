@@ -3,7 +3,7 @@
 Correct stale/wrong rebate claims on the 18 BC city hubs (ca/bc/<city>/index.html)
 to the verified facts in data/verified-facts/bc-pages.json and bc-blog.json
 (checked 2026-09-26/27): BC Hydro heat pump $4,000 (electric-heat replacements
-only) + $1,000 bonus to Oct 31 2026; CleanBC income-qualified $13,000/$7,000/
+only) (the $1,000 bonus ended Oct 31 2026); CleanBC income-qualified $13,000/$7,000/
 $3,500 for gas/oil/propane; FortisBC areas (Kelowna, Penticton) differ.
 
 Idempotent: each rule only matches the old wording.
@@ -31,7 +31,7 @@ def rules(slug, name):
     cleanbc = f"CleanBC's income-qualified program pays up to $13,000 / $7,000 / $3,500 (income levels 1 / 2 / 3) to switch from gas, oil or propane{north}."
     snippet = (
         f'<p class="snippet-answer"><strong>In 2026, {name} homeowners can get up to $4,000 from {util} for a whole-home heat pump'
-        + ("" if fortis else " when it replaces electric heat (plus up to $1,000 more for installs finished by October 31, 2026)")
+        + ("" if fortis else " when it replaces electric heat")
         + f". Income-qualified households switching from gas, oil or propane can get up to $13,000 through CleanBC{north}. "
         + ("Solar, battery, insulation and window rebates here come from FortisBC or the City, not BC Hydro." if fortis else
            "BC Hydro also pays up to $5,000 for solar panels, up to $5,500 for insulation, up to $1,000 for a heat-pump water heater and up to $550 for an EV charger.")
@@ -73,7 +73,7 @@ def rules(slug, name):
         (r'<h4>BC Hydro whole-home heat pump</h4>\s*<div class="finder-amount">\$4,000&ndash;\$13,000</div>\s*<p>Depends on income and project scope; income-qualified households can reach up to \$16,000 through CleanBC\.</p>',
          lambda m: (f'<h4>{util} whole-home heat pump</h4>\n        <div class="finder-amount">Up to $4,000</div>\n        <p>'
                     + ("FortisBC rebate; up to $12,000 for a central system if income-qualified." if fortis else
-                       "Replacing electric heat ($1,500 partial), plus up to $1,000 for installs finished by Oct 31, 2026. Income-qualified gas/oil/propane switches: up to $13,000 via CleanBC.")
+                       "Replacing electric heat ($1,500 partial). Income-qualified gas/oil/propane switches: up to $13,000 via CleanBC.")
                     + '</p>')),
         # heat pump water heater (program card + finder)
         (r'(<h4>Heat pump water heater rebate</h4>\s*<span class="program-amount">)\$1,000&ndash;\$3,000(</span>\s*</div>\s*<p>A heat pump water heater uses ~&#8531; the energy of a standard electric tank\.) Replaces gas, electric, or oil tanks\.(</p>\s*<div class="how"><strong>How it works:</strong>) Rebate amount depends on your utility and income level\.',

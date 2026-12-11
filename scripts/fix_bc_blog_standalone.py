@@ -175,7 +175,7 @@ P["bc-cities-ranked-total-rebate-stack"] = dict(
     crumb="BC rebates by city",
     body=[
         short("Most BC rebates are the <strong>same everywhere</strong>. What changes by city is: <strong>which utility</strong> you're on (Kelowna and Penticton use FortisBC programs), whether you're <strong>north of 100 Mile House</strong> (a CleanBC top-up for income-qualified homes), and a few <strong>local loans and EV charger top-ups</strong>. We don't rank cities by dollar totals, because those totals were guesses."),
-        "<h2>What's the same in every BC Hydro city</h2><ul><li>Heat pump replacing electric heat: up to $4,000 (+ up to $1,000 for installs Aug 1 - Oct 31, 2026)</li><li>Solar: $1,000/kW up to $5,000; battery up to $5,000 with Peak Saver</li><li>Insulation: attic up to $900, walls or basement up to $1,200</li><li>Windows and doors: $100 each up to $2,000 (not in City of Vancouver)</li><li>CleanBC income-qualified heat pump: up to $13,000 / $7,000 / $3,500 by income level</li></ul>",
+        "<h2>What's the same in every BC Hydro city</h2><ul><li>Heat pump replacing electric heat: up to $4,000</li><li>Solar: $1,000/kW up to $5,000; battery up to $5,000 with Peak Saver</li><li>Insulation: attic up to $900, walls or basement up to $1,200</li><li>Windows and doors: $100 each up to $2,000 (not in City of Vancouver)</li><li>CleanBC income-qualified heat pump: up to $13,000 / $7,000 / $3,500 by income level</li></ul>",
         "<h2>What's different, city by city</h2>" + table(["City", "What's different"], [
             ["Kelowna", "FortisBC electricity: use FortisBC rebates (heat pump up to $4,000, or $12,000 income-qualified). No BC Hydro solar/battery rebates or Peak Saver."],
             ["Penticton", "City electric utility; FortisBC rebates apply. City Home Energy Loan Program: up to $10,000 on your electric bill."],
@@ -290,7 +290,7 @@ P["bc-hydro-rebate-deadlines-2026"] = dict(
         "<h2>Deadlines that repeat</h2><ul><li><strong>6 months:</strong> apply for BC Hydro heat pump, insulation, window and water heater rebates within six months of the invoice.</li><li><strong>14 days:</strong> enroll a new battery in Peak Saver within 14 calendar days of its in-service date for the $5,000 cap.</li><li><strong>Before install:</strong> solar and battery need an accepted self-generation application before you install.</li><li><strong>180 days:</strong> EV charger rebate applications.</li></ul>",
         "<h2>Contractor rules</h2><p>BC Hydro's heat pump, insulation, solar and battery rebates all require a Home Performance Contractor Network (HPCN) member. Ask for their membership before you sign.</p>",
     ],
-    faqs=[("When does the BC Hydro heat pump bonus end?", "Installs must be completed by October 31, 2026. It's up to $1,000, first come, first served."),
+    faqs=[("When does the BC Hydro heat pump bonus end?", "It ended on October 31, 2026. Installs had to be finished by then."),
           ("How long do I have to apply for a BC Hydro rebate?", "Six months from the invoice date for most home renovation rebates. For EV chargers, 180 days.")],
     sources=["bch_hp", "esp", "rs2289", "sb_tc", "thermo", "nanaimo", "bch_ev"],
     related=[("/blog/cleanbc-rebate-changes-july-2026/", "CleanBC changes July 2026"), ("/blog/bc-net-metering-ended-self-generation-rate-2026/", "Net metering ended")],
@@ -303,7 +303,7 @@ P["heat-pump-or-solar-bc"] = dict(
     body=[
         short("For most BC homes with <strong>electric baseboards, an electric furnace or oil heat</strong>, do the <strong>heat pump first</strong>: it cuts the biggest bill, it adds cooling, and the rebate is up to $4,000 (or much more if income-qualified). Solar makes more sense after, sized to your new, lower use. Since July 2026, exported solar earns only 10 cents/kWh, so oversizing solar doesn't pay."),
         "<h2>Rebates side by side</h2>" + table(["", "Heat pump", "Solar (+ battery)"], [
-            ["BC Hydro", "Up to $4,000 (from electric heat), + up to $1,000 bonus to Oct 31, 2026", "$1,000/kW up to $5,000; battery up to $5,000 with Peak Saver"],
+            ["BC Hydro", "Up to $4,000 (from electric heat)", "$1,000/kW up to $5,000; battery up to $5,000 with Peak Saver"],
             ["Income-qualified (CleanBC)", "Up to $13,000 from gas/oil/propane; $5,000 from electric (Level 1)", "None"],
             ["FortisBC areas", "Up to $4,000; $12,000 income-qualified", "No BC Hydro solar rebate"]]),
         "<h2>Why the heat pump usually wins first</h2><ul><li>Heating is usually the biggest part of a BC home's energy bill.</li><li>A heat pump makes each unit of electricity go further than baseboards.</li><li>It adds summer cooling.</li><li>Solar sized after the heat pump fits your real new use.</li></ul>",
@@ -408,7 +408,7 @@ P["stack-bc-hydro-greener-homes"] = dict(
     body=[
         short("You can stack rebates that cover <strong>different upgrades</strong>: for example, BC Hydro solar (up to $5,000), battery with Peak Saver (up to $5,000), a heat pump replacing electric heat (up to $4,000) and insulation (by area, e.g. up to $900 for the attic). The federal Greener Homes Grant is closed. You can't claim two rebates for the same heat pump."),
         "<h2>A worked example (BC Hydro, electric baseboards)</h2>" + table(["Upgrade", "Rebate", "Rule"], [
-            ["Whole-home heat pump", "Up to $4,000 (+ up to $1,000 if done by Oct 31, 2026)", "Replaces electric heat; HPCN"],
+            ["Whole-home heat pump", "Up to $4,000", "Replaces electric heat; HPCN"],
             ["Attic insulation, 1,000 sq. ft., +R40", "$800", "$0.02 x R x sq. ft., max $900"],
             ["Multi-upgrade bonus", "Up to $2,000", "More than one upgrade"],
             ["Solar, 5 kW", "$5,000", "$1,000/kW, max 50% of cost"],

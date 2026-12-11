@@ -34,7 +34,7 @@ FAQ = [
     ("Do I need my strata's approval for a heat pump rebate?", "Yes. BC Hydro requires strata or co-op board approval before you request the pre-approval code. CleanBC requires the strata corporation to complete a consent form, which you submit when you register."),
     ("Can I get both the BC Hydro and CleanBC condo rebates?", "BC Hydro's page says households that qualify for the CleanBC condo and apartment rebates are not eligible for its condo rebate. Check your income level first, then pick the program that pays more."),
     ("How much can a condo owner get for a heat pump in BC?", "BC Hydro pays $1,000 for a mini-split or $750 per head for a multi-split, up to three heads, so up to $2,250. CleanBC pays up to $5,000 at Income Level 1 and $4,000 at Level 2."),
-    ("What is the deadline for the BC Hydro heat pump bonus?", "Work must be finished by October 31, 2026, and the application submitted by November 30, 2026. The bonus is up to $1,000."),
+    ("What is the deadline for the BC Hydro heat pump bonus?", "The bonus ended on October 31, 2026."),
     ("Can a strata council get rebates for the whole building?", "Yes. BC Hydro's Multi-Unit Residential Building Retrofit Program pays for heat pumps, in-suite heat pump water heaters and windows in buildings three storeys or higher, and adds a 30% bonus on electrical projects submitted by February 12, 2027."),
 ]
 
@@ -65,7 +65,7 @@ def page():
 <ol><li><b>Check your suite first.</b> BC Hydro needs the suite to be primarily heated by electricity, such as baseboards, and the building to be an apartment building, stacked townhome or multiplex of six or more units. CleanBC also needs primarily electric heat.</li>
 <li><b>Ask for approval in writing before you buy anything.</b> BC Hydro wants board approval before you request a pre-approval code. For CleanBC, the strata corporation fills in the <a href="{CB}" rel="nofollow noopener" target="_blank">consent form</a> and you submit it when you register.</li>
 <li><b>Hire an installer who qualifies.</b> BC Hydro requires a Home Performance Contractor Network (HPCN) member for heat pumps. See <a href="/installers/">top-rated installers by city</a>, ranked by Google reviews.</li>
-<li><b>Watch the clocks.</b> A BC Hydro pre-approval code is valid for six months. The limited-time bonus needs work finished by October 31, 2026.</li>
+<li><b>Watch the clocks.</b> A BC Hydro pre-approval code is valid for six months.</li>
 <li><b>Check your strata's own rules.</b> Bylaws differ from building to building. We have not verified any noise limit or outdoor-unit rule, so ask your council and your installer where the outdoor unit can go.</li></ol>
 <h2>Common questions</h2>
 {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in FAQ)}

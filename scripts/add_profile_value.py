@@ -59,7 +59,12 @@ def facts(path):
     m = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
     name = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
     sv = re.search(r'(?:data-query="|/installers/badge/\?)r=[a-z]+&amp;c=[a-z0-9-]+&amp;s=([a-z-]+)"', s) or re.search(r'/installers/[a-z]+/[a-z0-9-]+/([a-z-]+)/', s)
-    return s, name, sv.group(1) if sv else None
+    svc = sv.group(1) if sv else None
+    if svc not in SERVICE:  # a company on a ranking with no badge: read the service from its own "<Service> Rebates This Installer..." heading
+        h2 = re.search(r"<h2>([^<]*?) (?:Installation )?Rebates This Installer", s)
+        w = (h2.group(1) if h2 else "").lower()
+        svc = next((k for k, v in SERVICE.items() if v[0] in w), None)
+    return s, name, svc
 
 
 def build(f, region_dir, city_dir):

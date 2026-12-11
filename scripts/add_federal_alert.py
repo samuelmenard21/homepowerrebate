@@ -271,7 +271,11 @@ def place(t, blk, how=PLACE):
     # add_federal_links re-inserts its callout with a newline in front, which lands between the callout and this box;
     # drop it so running both scripts again changes nothing.
     t = t.replace(FED_HP_END + "\n" + S, FED_HP_END + S)
-    t = re.sub(re.escape(S) + r"[\s\S]*?" + re.escape(E) + r"\n?", "", t)
+    pat = re.compile(re.escape(S) + r"[\s\S]*?" + re.escape(E) + r"\n?")
+    first = pat.search(t)
+    if first:  # a box already on the page is replaced where it sits (re-inserting it at its anchor moved it past the quiz and other boxes)
+        keep_nl = "\n" if first.group(0).endswith("\n") else ""
+        return t[:first.start()] + blk.rstrip("\n") + keep_nl + pat.sub("", t[first.end():])
     for h in how:
         i = -1
         if h == "here":  # hand-edited posts mark the spot themselves

@@ -57,20 +57,37 @@ def main():
             print("missing page", p["page"])
             continue
         t0 = f.read_text(encoding="utf-8")
-        t = strip(strip(t0, CALC), VER)
-        if p.get("verified") and not re.search(r"Last verified|Checked [A-Z][a-z]+ \d", re.sub(r"<[^>]+>", " ", t)):
+        base = strip(strip(t0, CALC), VER)  # the page without our two boxes: the "already has it" tests look at this
+        ver_text = calc_text = None
+        if p.get("verified") and not re.search(r"Last verified|Checked [A-Z][a-z]+ \d", re.sub(r"<[^>]+>", " ", base)):
             ds = [dates[i] for i in p["verified"] if dates.get(i)]
             missing = [i for i in p["verified"] if i not in dates]
             if missing:
                 print("unknown fact id", missing)
-            elif ds:
-                m = re.search(r"</h1>", t)
-                if m:
-                    t = t[:m.end()] + "\n" + VER[0] + ver_line(date.fromisoformat(min(ds))) + VER[1] + "\n" + t[m.end():]
-        if p.get("calc") and not re.search(r'href="' + re.escape(p["calc"]) + r'"', t):
-            i = navfooter.content_insert_point(t)
-            if i >= 0:
-                t = t[:i] + "\n" + CALC[0] + calc_box(p["calc"], p.get("where", "your area")) + CALC[1] + "\n" + t[i:]
+            elif ds and re.search(r"</h1>", base):
+                ver_text = ver_line(date.fromisoformat(min(ds)))
+        if p.get("calc") and not re.search(r'href="' + re.escape(p["calc"]) + r'"', base):
+            calc_text = calc_box(p["calc"], p.get("where", "your area"))
+        t = t0
+        # A box already on the page is replaced where it sits (other steps place their boxes next to it, so removing and re-inserting it moved it on
+        # every re-run); a new box goes in at its usual place; a box that is no longer wanted is removed.
+        for marks, text, where in ((VER, ver_text, "h1"), (CALC, calc_text, "footer")):
+            pat = re.compile(r"\n?" + re.escape(marks[0]) + r"[\s\S]*?" + re.escape(marks[1]) + r"\n?")
+            m = pat.search(t)
+            box = marks[0] + text + marks[1] if text else ""
+            if m and text:
+                g = m.group(0)
+                t = t[:m.start()] + ("\n" if g.startswith("\n") else "") + box + ("\n" if g.endswith("\n") else "") + pat.sub("", t[m.end():])
+            elif m:
+                t = strip(t, marks)
+            elif text:
+                if where == "h1":
+                    i = re.search(r"</h1>", t).end()
+                    t = t[:i] + "\n" + box + "\n" + t[i:]
+                else:
+                    i = navfooter.content_insert_point(t)
+                    if i >= 0:
+                        t = t[:i] + "\n" + box + "\n" + t[i:]
         if t != t0:
             f.write_text(t, encoding="utf-8")
             changed += 1

@@ -43,15 +43,20 @@ def blog_quiz_index(t, fallback):
 
 
 def place(f, t, block):
-    """Replace any old block, then insert the new one; returns the new text or None when the page has no place for it."""
-    t2 = OLD.sub("", t)
-    if "<footer" not in t2 and navfooter.FOOTER_MARKER_START not in t2:
+    """Put the learn row on the page; returns the new text or None when the page has no place for it. A row already on the page is replaced where it
+    sits (other steps place their boxes next to it, so removing and re-inserting it moved it on every re-run); a page without one gets it at the
+    insert point."""
+    if "<footer" not in t and navfooter.FOOTER_MARKER_START not in t:
         return None
-    i = navfooter.content_insert_point(t2)
-    j = t2.find("<!-- DISCOVERED-LINKS-START -->")
+    m = OLD.search(t)
+    if m:
+        new = block.rstrip("\n") + ("\n" if m.group(0).endswith("\n") else "")
+        return t[:m.start()] + new + OLD.sub("", t[m.end():])  # any further copies are dropped
+    i = navfooter.content_insert_point(t)
+    j = t.find("<!-- DISCOVERED-LINKS-START -->")
     if 0 <= j < i:
         i = j  # same order as a fresh rebuild: learn row, then the related-pages box (link_discovered inserts before the footer)
-    return t2[:i] + block + t2[i:]
+    return t[:i] + block + t[i:]
 
 
 def quiz_for(f, region, kind, service, region_hub=False):
@@ -174,9 +179,14 @@ def wide():
         row = lk.not_ready_row(service, key=key, heading=heading, sub=sub)
         quiz = post_quiz(f.parent.name) if kind == "blog" else quiz_for(f, region, kind, service, region_hub=region_hub)
         # the quiz goes at the top of the page (the most engaging thing); the card row stays at the bottom
-        t2 = QOLD.sub("", OLD.sub("", t))
+        old_quiz = QOLD.search(t)
+        # A quiz already on the page is replaced where it sits (like the row, see place()): the cold box and the calculator box insert themselves at the
+        # same anchor and then keep their position, so removing the quiz and re-inserting it there moved it ahead of them on every re-run.
+        t2 = QOLD.sub("", t)
         anchor = next((m for m in ("<!-- HUB-TOC-END -->" if region_hub else "", "<!-- HUB-STATS-END -->" if region_hub else "", "<!-- HUB-SEARCH-END -->", "<!-- BLOG-PHOTO-START -->") if m and m in t2), None)
-        if quiz and anchor:
+        if quiz and old_quiz:
+            t2 = t[:old_quiz.start()] + f"\n{QS}\n<div class=\"learn-wrap\">{quiz}</div>\n{QE}" + QOLD.sub("", t[old_quiz.end():])
+        elif quiz and anchor:
             i = t2.index(anchor) + (0 if anchor.endswith("PHOTO-START -->") else len(anchor))  # blog posts: the quiz goes above the photo
             if kind == "blog":
                 i = blog_quiz_index(t2, i)

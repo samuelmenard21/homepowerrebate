@@ -27,13 +27,18 @@ def main():
             print("missing English page", d["en"])
             continue
         t = page.read_text(encoding="utf-8")
-        t = re.sub(r"\n?" + re.escape(S) + r".*?" + re.escape(E), "", t, flags=re.S)
-        if re.search(r"<link[^>]+hreflang", t):  # a head alternate only: the visible "Version française" link also has an hreflang attribute
-            page.write_text(t, encoding="utf-8")  # already has its own pair
+        pat = re.compile(r"\n?" + re.escape(S) + r".*?" + re.escape(E), re.S)
+        stripped = pat.sub("", t)
+        if re.search(r"<link[^>]+hreflang", stripped):  # a head alternate only: the visible "Version française" link also has an hreflang attribute
+            page.write_text(stripped, encoding="utf-8")  # already has its own pair
             continue
         block = (f'\n{S}<link rel="alternate" hreflang="en-CA" href="{BASE}{d["en"]}"><link rel="alternate" hreflang="fr-CA" href="{BASE}{d["path"]}">'
                  f'<link rel="alternate" hreflang="x-default" href="{BASE}{d["en"]}">{E}')
-        t = t.replace("</head>", block + "\n</head>", 1)
+        old = pat.search(t)
+        if old:  # replace where it sits: other head blocks (OG card) are placed next to it and keep their position
+            t = t[:old.start()] + block + pat.sub("", t[old.end():])
+        else:
+            t = t.replace("</head>", block + "\n</head>", 1)
         page.write_text(t, encoding="utf-8")
         changed += 1
     print("hreflang added to", changed, "English pages")

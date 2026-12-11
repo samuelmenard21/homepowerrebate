@@ -55,7 +55,10 @@ def card(heading, intro, links):
 
 def place(s, blk, mark):
     a, b = f"<!-- {mark}-START -->", f"<!-- {mark}-END -->"
-    s = re.sub(r"\n?" + re.escape(a) + ".*?" + re.escape(b), "", s, flags=re.S)
+    pat = re.compile(re.escape(a) + ".*?" + re.escape(b), re.S)
+    if pat.search(s):  # a box already on the page is replaced where it sits (re-inserting it at the anchor moved it past boxes placed beside it)
+        first = pat.search(s)
+        return s[:first.start()] + a + blk + b + pat.sub("", s[first.end():])
     m = re.search(r"<!-- LEARN-QUIZ-START -->", s) or re.search(r"<article\b", s)
     i = m.start() if m else content_insert_point(s)
     return s[:i] + a + blk + b + "\n" + s[i:]

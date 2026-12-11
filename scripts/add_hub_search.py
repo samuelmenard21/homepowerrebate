@@ -113,6 +113,7 @@ def main():
             if (code, slug) not in names or f.parts[-2] == "fr":
                 continue
             t = f.read_text(encoding="utf-8")
+            old_bar = OLD.search(t)
             t2 = OLD.sub("", t)
             m = re.search(r'<(section|header) class="hero([^"]*)"([\s\S]*?)</\1>', t2)
             if not m:
@@ -122,7 +123,13 @@ def main():
             tag = m.group(1)
             hero = f'<{tag} class="hero{m.group(2).replace(" hero-photo", "").split(" hero-img-")[0]} hero-photo hero-img-{img}"{m.group(3)}</{tag}>'
             bar = "" if (code, cat) in NO_BAR else "\n" + city_bar(code, slug, names[(code, slug)])
-            t2 = t2[:m.start()] + hero + bar + t2[m.end():]
+            if old_bar and bar and old_bar.start() >= m.end():
+                # the bar already on the page keeps its place (the deadline note and other boxes sit next to it); only the hero is rewritten
+                p = old_bar.start() + len(hero) - (m.end() - m.start())
+                t2 = t2[:m.start()] + hero + t2[m.end():]
+                t2 = t2[:p] + bar + t2[p:]
+            else:
+                t2 = t2[:m.start()] + hero + bar + t2[m.end():]
             if t2 != t:
                 f.write_text(t2, encoding="utf-8")
                 n += 1

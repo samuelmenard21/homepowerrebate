@@ -35,7 +35,10 @@ def strip(t):
 
 
 def put(t, block):
-    t = strip(t)
+    pat = re.compile(re.escape(S) + r"[\s\S]*?" + re.escape(E))
+    first = pat.search(t)
+    if first:  # replace the note where it sits (removing and re-inserting it moved it past the search bar on re-runs)
+        return t[:first.start()] + S + block + E + pat.sub("", t[first.end():])
     m = re.search(r"<!-- HUB-TOP-END -->", t) or re.search(r'<(section|header) class="hero[^"]*"[\s\S]*?</\1>', t)
     i = m.end() if m else navfooter.content_insert_point(t)
     return t[:i] + "\n" + S + block + E + "\n" + t[i:]

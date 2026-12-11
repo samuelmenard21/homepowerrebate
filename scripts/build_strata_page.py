@@ -26,8 +26,8 @@ CB = "https://betterhomesbc.ca/learn-about-programs/energy-savings-program/energ
 
 TITLE = "BC Strata and Condo Heat Pump Rebates 2026: Owners and Strata Councils"
 DESC = "What BC condo owners and strata councils can claim in 2026: BC Hydro up to $2,250 per suite plus a bonus, CleanBC up to $5,000, and building-wide retrofit rebates. Rules and deadlines."
-SHORT = ("A BC condo owner can get up to $2,250 from BC Hydro for a heat pump that replaces electric heat, plus up to $1,000 more if the work is done by "
-         "October 31, 2026. Income-qualified owners can get up to $5,000 from CleanBC instead. Both programs need your strata's approval first. "
+SHORT = ("A BC condo owner can get up to $2,250 from BC Hydro for a heat pump that replaces electric heat. "
+         "Income-qualified owners can get up to $5,000 from CleanBC instead. Both programs need your strata's approval first. "
          "A strata council can also claim building-wide rebates for heat pumps, windows and lighting.")
 
 FAQ = [

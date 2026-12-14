@@ -163,9 +163,13 @@ def build(f, region_dir, city_dir):
 
 def main():
     changed = added = 0
-    for f in sorted((ROOT / "installers/profiles").glob("*/*/*/index.html")):
+    base = ROOT / "installers/profiles"
+    # older BC profiles sit one folder up (installers/profiles/<city>/<company>/); the region is bc
+    legacy = sorted(f for f in base.glob("*/*/index.html") if f.parent.parent.name not in REGIONS and (base / "bc" / f.parent.parent.name).is_dir())
+    for f in sorted(base.glob("*/*/*/index.html")) + legacy:
         s = f.read_text(encoding="utf-8")
-        region_dir, city_dir = f.relative_to(ROOT / "installers/profiles").parts[:2]
+        parts = f.relative_to(base).parts
+        region_dir, city_dir = ("bc", parts[0]) if len(parts) == 3 else parts[:2]
         new = BLOCK_RE.sub("\n", s)
         blk = build(f, region_dir, city_dir) if ANCHOR in new else None
         if blk:

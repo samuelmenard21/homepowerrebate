@@ -163,7 +163,12 @@ def build(name, x):
               f"If you'd like, you're welcome to add this badge to your own website. It links to your page above, which helps homeowners find you. Here's the code to paste into your home page or footer:\n{code}\n\nOr open this page and tap Copy badge:\n{prof}\n\nShare your win on Facebook: {fb}\n\n"
               f"If anything on your page looks off, just reply and I'll fix it today. And if you have ideas for where I can help, whether for homeowners or for your business, please share them anytime. I'd love to hear them. Have a great holiday season!\n\nSam Menard\nPresident, HomePowerRebate\n\n"
               f"Winners list: {SITE}/installers/awards/2026/\nNot interested? Reply \"remove\" and I will not email you again.\n")
-    FU[name] = (fu_subject, fu_html, fu_txt)
+    pl_txt = (f"Hi {name} team,\n\nI'm Sam, and I run HomePowerRebate. I started it to help homeowners find the rebates they can claim in their city, and to connect them with great local installers, so they save money along the way. This is just a quick note to follow up on my email last week.\n\n"
+              f"We looked at every {trade} installer in {city} and ranked them by Google reviews. {a1} Nobody paid and nobody applied. That comes from doing great work and taking care of your customers, so congratulations!\n\n"
+              f"We made you a page on our site, in case you want to take a look:\n{win_url}\n\n"
+              f"If you'd like a badge for your own website that links to that page, just reply \"badge\" and I'll send it over, ready to paste or ready to forward to whoever runs your site.\n\n"
+              f"If anything on your page looks off, just reply and I'll fix it today. And if you have ideas for where I can help, whether for homeowners or for your business, please share them anytime. I'd love to hear them. Have a great holiday season!\n\nSam\nHomePowerRebate\n")
+    FU[name] = (fu_subject, fu_html, fu_txt, pl_txt)
     return subject, body, plain, sv
 
 
@@ -187,6 +192,7 @@ def main():
         (OUT / f"{stem}.txt").write_text(plain, encoding="utf-8")
         (OUT / f"{stem}.fu.htm").write_text(FU[name][1], encoding="utf-8")
         (OUT / f"{stem}.fu.txt").write_text(FU[name][2], encoding="utf-8")
+        (OUT / f"{stem}.pl.txt").write_text(FU[name][3], encoding="utf-8")
         (OUT / f"{stem}.fu.subject").write_text(FU[name][0], encoding="utf-8")
         idx.append([em, subject, f"{stem}.htm", f"{stem}.txt", f"assets/awards/shield-{sv}-2026.png", f"assets/awards/share-{sv}-2026.png",
                     "already-contacted" if em in sent else "", "; ".join(f"{SING[a['sv']]} {a['city']}" for a in x["awards"])])

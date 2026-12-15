@@ -185,7 +185,10 @@ def wide():
         t2 = QOLD.sub("", t)
         anchor = next((m for m in ("<!-- HUB-TOC-END -->" if region_hub else "", "<!-- HUB-STATS-END -->" if region_hub else "", "<!-- HUB-SEARCH-END -->", "<!-- BLOG-PHOTO-START -->") if m and m in t2), None)
         if quiz and old_quiz:
-            t2 = t[:old_quiz.start()] + f"\n{QS}\n<div class=\"learn-wrap\">{quiz}</div>\n{QE}" + QOLD.sub("", t[old_quiz.end():])
+            # the YouTube step puts its video between the quiz markers, right before the quiz; keep it there
+            yt = re.search(r"<!-- YT-EMBED-START -->[\s\S]*?<!-- YT-EMBED-END -->\n?", old_quiz.group(0))
+            keep = yt.group(0) if yt else ""
+            t2 = t[:old_quiz.start()] + f"\n{QS}\n{keep}<div class=\"learn-wrap\">{quiz}</div>\n{QE}" + QOLD.sub("", t[old_quiz.end():])
         elif quiz and anchor:
             i = t2.index(anchor) + (0 if anchor.endswith("PHOTO-START -->") else len(anchor))  # blog posts: the quiz goes above the photo
             if kind == "blog":

@@ -66,7 +66,9 @@ def main():
                 print("unknown fact id", missing)
             elif ds and re.search(r"</h1>", base):
                 ver_text = ver_line(date.fromisoformat(min(ds)))
-        if p.get("calc") and not re.search(r'href="' + re.escape(p["calc"]) + r'"', base):
+        # links inside other steps' marker blocks (the calculators box, the quiz button) do not count: they come and go, so counting them removed this box on re-runs
+        bare = re.sub(r"<!-- ([A-Z0-9-]+)-START -->[\s\S]*?<!-- \1-END -->", "", base)
+        if p.get("calc") and not re.search(r'href="' + re.escape(p["calc"]) + r'"', bare):
             calc_text = calc_box(p["calc"], p.get("where", "your area"))
         t = t0
         # A box already on the page is replaced where it sits (other steps place their boxes next to it, so removing and re-inserting it moved it on

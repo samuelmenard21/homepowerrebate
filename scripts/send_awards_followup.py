@@ -73,7 +73,7 @@ def main():
                 break
             if e in done or e in sup or e not in rows:
                 continue
-            plain = i % 10 == 0  # every 10th winner (about 25) gets the plain-text note: tests design vs plain
+            plain = True  # 2026-12-14 (Sam): everyone gets the plain-text note; the designed email is no longer sent
             s, h, t, att = build(rows[e])
             try:
                 rid = send_plain(rows[e]["to"], s, plain_text(rows[e], addr), k) if plain else S.send(rows[e]["to"], s, h, t, att, k)

@@ -69,7 +69,7 @@ CITIES["san-francisco"] = dict(area="bay-area", area_name="Bay Area", name="San 
     "appliances": ("Up to $300", "$150 for electric cooking, $300 for an electric dryer and $300 for removing your gas meter.", [S + "17-cleanpowersf-cooking-dryer-meter"], None)})
 CITIES["san-jose"] = dict(area="bay-area", area_name="Bay Area", name="San Jose", utility="sjce", utility_name="San Jose Clean Energy (SJCE)",
     intro="San Jose Clean Energy (SJCE) pays cash rebates through its EcoHome program for replacing gas appliances.", offers={
-    "water-heater": ("$3,000", "$4,000 in Environmental Justice communities. This includes a $500 bonus for applications from Sept 1 to Oct 31, 2026. It must replace a gas water heater, and you apply before you install.", [S + "18-sjce-ecohome-hpwh"], None),
+    "water-heater": ("$2,500", "$3,500 in Environmental Justice communities. A $500 bonus for applications from Sept 1 to Oct 31, 2026 has ended. It must replace a gas water heater, and you apply before you install.", [S + "18-sjce-ecohome-hpwh"], None),
     "heat-pump": ("$1,500", "$2,500 in Environmental Justice communities. It must replace a gas heating system, and you apply before you install.", [S + "20-sjce-ecohome-hvac"], None),
     "insulation": ("$0.75 per sq ft", "Up to $700, or $1,000 in Environmental Justice communities. It must be paired with a heat pump heating and cooling rebate.", [S + "21-sjce-ecohome-insulation"], "Insulating a 1,000 sq ft attic earns 1,000 x $0.75 = $750, but the $700 cap applies."),
     "ev-charger": ("$500", "$500 for EV circuit prewiring and $1,000 for a panel upgrade. You must also install a heat pump HVAC or water heater.", [S + "22-sjce-ecohome-prewiring-panel"], None),

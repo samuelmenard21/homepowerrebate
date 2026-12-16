@@ -81,7 +81,7 @@ def build(f, region_dir, city_dir):
         hit = next(iter(sorted((ROOT / reg["path"]).glob(f"*/{city_dir}/index.html"))), None)
         cityhref = "/" + str(hit.parent.relative_to(ROOT)) + "/" if hit else None
         city = re.sub(r"\s+", " ", city_dir.replace("-", " ").title().replace("Mcmurray", "McMurray"))
-        m = re.search(r"in ([^<]+?) by Google rating", s)
+        m = re.search(r'class="ip-rank">[^<]*?<strong>[^<]*</strong>[^<]*? installers in ([^<\n"]+?) by Google rating', s)  # anchored to the rank line: a loose match ran across the FAQ JSON-LD and put its text into the page (635 profiles, 2026-12-09)
         city = m.group(1).strip() if m else city
     lk = LOOKUP.get(f"{code}|{city_dir.replace('-', ' ')}") or {}
     amt = (lk.get("categories") or {}).get(lk_cat, "")

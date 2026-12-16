@@ -156,33 +156,22 @@ def ca_body(cfg):
     cities = json.loads((ROOT / "powerscore-data.json").read_text())["regions"]["us/ca"]["cities"].values()
     grid = "".join(f'<a href="{c["url"]}" style="display:block;padding:12px 14px;background:#fff;border:1px solid #d9d0c1;border-radius:8px;text-decoration:none;color:#0a2a2e;font-weight:600;">{e(c["label"])}</a>'
                    for c in sorted(cities, key=lambda c: c["label"]))
-    faq = [
-        ("Can I still get the federal tax credit for a heat pump or solar in California?",
-         "No, not for 2026 installs. The federal 25C and 25D credits ended for systems installed after December 31, 2025."),
-        ("Is TECH Clean California still open?",
-         "Not for new single-family requests. TECH's heat pump incentives were fully reserved on November 14, 2025, and new requests go on a waitlist."),
-        ("What about the HEEHRA heat pump rebate?",
-         "HEEHRA, the income-qualified rebate that paid up to $8,000, was fully reserved statewide on February 24, 2026. New requests are waitlisted."),
-        ("Which utility am I on?",
-         "Look at the top of your electric bill. Most of the state is PG&E, SCE or SDG&E. Sacramento is SMUD, and Los Angeles, Glendale, Burbank and Pasadena have their own city utilities with their own rebates."),
-        ("Is solar still worth it under net billing?",
-         "Since April 15, 2023, new solar customers of PG&E, SCE and SDG&E are paid much less for power they send to the grid. Savings now depend on using your own solar power, which is why many quotes include a battery. Check any quote with our solar quote checker."),
-    ]
+    prose = json.loads((ROOT / "data" / "us-ca-hub-body.json").read_text())
+    faq = [tuple(x) for x in prose["faq"]]
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
     return (f'{BODY_S}<header class="hero" style="padding:44px 20px 36px;background:#08363f;color:#faf7f2;text-align:center;"><div class="wrap">'
             f'<div style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#e88a2e;margin-bottom:10px;">{e(cfg["eyebrow"])}</div>'
             f'<h1 style="font-family:Fraunces,Georgia,serif;font-size:clamp(28px,5vw,42px);color:#fff;margin:0 0 12px;">{e(cfg["h1"])}</h1>'
-            f'<p style="max-width:640px;margin:0 auto;color:rgba(250,247,242,.85);">What each utility still pays, what closed, and what to do instead. Updated {CHECKED_H}.</p></div></header>'
+            f'<p style="max-width:640px;margin:0 auto;color:rgba(250,247,242,.85);">{prose["hero_sub_prefix"]}{CHECKED_H}.</p></div></header>'
             + top_block(cfg) + changes_box("us/ca", cfg) +
-            f'<section style="max-width:880px;margin:24px auto;padding:0 20px;"><h2 style="font-family:Fraunces,Georgia,serif;font-size:24px;">If you\'re on PG&amp;E, SCE or SDG&amp;E</h2>'
-            f'<p>Upfront rebates are thin right now. Your best options: income-qualified free upgrades (SCE Energy Savings Assistance, and PG&amp;E\'s and SDG&amp;E\'s own programs), SGIP for a battery if you qualify, and joining the TECH or HEEHRA waitlist in case funds return. '
-            f'Before you sign, make sure a quote isn\'t counting on a rebate or tax credit that has closed.</p>'
-            f'<h2 style="font-family:Fraunces,Georgia,serif;font-size:24px;margin-top:28px;">California cities</h2>'
+            f'<section style="max-width:880px;margin:24px auto;padding:0 20px;"><h2 style="font-family:Fraunces,Georgia,serif;font-size:24px;">{prose["utility_heading_html"]}</h2>'
+            f'<p>{prose["utility_html"]}</p>'
+            f'<h2 style="font-family:Fraunces,Georgia,serif;font-size:24px;margin-top:28px;">{prose["cities_heading"]}</h2>'
             f'<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;">{grid}</div>'
-            f'<h2 style="font-family:Fraunces,Georgia,serif;font-size:24px;margin-top:28px;">Common questions</h2>'
+            f'<h2 style="font-family:Fraunces,Georgia,serif;font-size:24px;margin-top:28px;">{prose["faq_heading"]}</h2>'
             + "".join(f"<h3 style=\"font-size:18px;margin:18px 0 6px;\">{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)
-            + '<p><b>Related:</b> <a href="/rebate-tracker/">Rebate tracker</a> · <a href="/solar-quote-checker/">Solar quote checker</a> · <a href="/batteries/">Home battery guides</a> · <a href="/installers/">Top-rated installers by city</a></p></section>'
+            + '<p><b>Related:</b> ' + ' · '.join(f'<a href="{u}">{n}</a>' for u, n in prose["related"]) + '</p></section>'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>{BODY_E}')
 
 

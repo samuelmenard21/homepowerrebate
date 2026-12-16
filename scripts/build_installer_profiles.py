@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 STEPS = [
     "generate_installer_profiles",                 # profiles of installers in installers/json (overwrites)
     "add_missing_installer_profiles --refresh",    # every other ranked installer, from the ranking CSVs
+    "sync_profile_rankings",                       # rank, total, rating and review count from the ranking CSVs (same rows and order as the ranking pages)
     "refresh_profile_details",                     # rating format, the city's rebate amount, the quote box city
     "enrich_installer_profiles",                   # "Also installs", area notes, and the FAQ (after the rebate card is refreshed)
     "fix_profile_layout",                          # responsive layout block

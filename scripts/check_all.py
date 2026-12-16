@@ -28,6 +28,7 @@ FAST = [
     ("Heat pump vs gas: US rates and page", ["scripts/check_hp_gas_tool.py"]),
     ("Heat pump vs gas: Canada rates and page", ["scripts/check_hp_gas_ca.py"]),
     ("Heat pump vs oil and propane: prices and page", ["scripts/check_hp_oil.py"]),
+    ("Installer profiles match their ranking pages", ["scripts/check_profile_rankings.py"]),
     ("Heat pump vs baseboard: page matches the model", ["scripts/check_hp_baseboard.py"]),
     ("Running-cost tools: hub boxes, Dataset markup, llms.txt", ["scripts/check_cost_seo.py"]),
 ]

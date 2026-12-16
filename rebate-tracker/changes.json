@@ -1,5 +1,5 @@
 {
- "checked": "2026-10-01",
+ "checked": "2026-12-13",
  "note": "Every entry comes from data/verified-facts/*.json, checked against the official source. Monthly: re-check each source_url, update status, add new programs.",
  "entries": [
   {
@@ -227,6 +227,34 @@
    "change": "Ottawa's page now lists the income threshold by province and household size (for example $46,981 for one person in Ontario), says homes heated by electricity, natural gas, oil, propane, diesel, coal or wood can qualify, and says the program closes in March 2034. Rentals you own can qualify. Ottawa says the rules can still change.",
    "instead": "Check your household's after-tax income against the table, keep your invoices, and use the open provincial rebates.",
    "source": "https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits.html"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "BC",
+   "status": "paused",
+   "program": "Province-funded BC rebates (CleanBC Energy Savings Program and part of BC Hydro's Home Renovation Rebate)",
+   "change": "Better Homes BC says rebates funded by the Province are paused. BC Hydro says that from December 1, 2026 its home renovation program is not accepting applications for rebates funded by the Province. Rebates funded by BC Hydro and by FortisBC are not affected. Neither page says which part of each BC Hydro amount is provincial.",
+   "instead": "Before you sign, check the program page and ask your installer to confirm in writing which part of the rebate is still open.",
+   "source": "https://betterhomesbc.ca/"
+  },
+  {
+   "date": "2026-12-13",
+   "region": "ON",
+   "status": "cut",
+   "program": "Ontario smart thermostat rebate (Home Renovation Savings)",
+   "change": "The program page now says $100 for a smart thermostat. It said $125 when we read it in October.",
+   "instead": "Ask for your code on the program page before you buy, and plan on $100.",
+   "source": "https://homerenovationsavings.ca/without-assessment/smart-thermostat"
+  },
+  {
+   "date": "2027-01-01",
+   "region": "MA",
+   "status": "coming",
+   "program": "Mass Save air source heat pump rebates",
+   "change": "For installs on or after January 1, 2027 the whole-home rebate drops to $2,350 per ton (up to $7,500) and the partial-home rebate to $1,000 per ton (up to $7,500). The 2026 amounts are up to $8,500 for whole-home.",
+   "instead": "If you can finish your install in 2026, the higher rebate applies. Rebate forms are due by February 28, 2027.",
+   "source": "https://www.masssave.com/en/Rebates-and-Incentives/residential/air-source-heat-pumps",
+   "deadline": "2026-12-31"
   }
  ]
 }

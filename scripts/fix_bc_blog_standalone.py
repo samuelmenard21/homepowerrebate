@@ -179,7 +179,7 @@ P["bc-cities-ranked-total-rebate-stack"] = dict(
         "<h2>What's different, city by city</h2>" + table(["City", "What's different"], [
             ["Kelowna", "FortisBC electricity: use FortisBC rebates (heat pump up to $4,000, or $12,000 income-qualified). No BC Hydro solar/battery rebates or Peak Saver."],
             ["Penticton", "City electric utility; FortisBC rebates apply. City Home Energy Loan Program: up to $10,000 on your electric bill."],
-            ["Nanaimo", "City zero-interest retrofit loan up to $15,000 on property tax (2026 intake Sept 14 - Oct 31). RDN electoral areas: +$150 EV charger top-up."],
+            ["Nanaimo", "City zero-interest retrofit loan up to $15,000 on property tax (2026 intake closed Oct 31). RDN electoral areas: +$150 EV charger top-up."],
             ["Kamloops", "+ up to $150 on BC Hydro's EV charger rebate."],
             ["Squamish", "+ up to $150 on BC Hydro's EV charger rebate."],
             ["Prince George, Fort St. John", "North of 100 Mile House: +$3,000 CleanBC northern top-up (Levels 1-2)."],

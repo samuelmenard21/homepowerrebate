@@ -110,7 +110,7 @@ document.querySelectorAll('.dl-group').forEach(g=>g.hidden=![...g.querySelectorA
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Home Rebate Deadlines Coming Up",
            "description": short, "datePublished": "2026-10-13", "dateModified": "@@UPDATED-ISO@@", "author": AUTHOR,
            "publisher": {"@type": "Organization", "name": "HomePowerRebate", "url": BASE}, "mainEntityOfPage": BASE + PATH}]
-    page = shell("Home Rebate Deadlines 2026: Heat Pump, Insulation, EV Charger",
+    page = shell("Home Rebate Deadlines 2026: Heat Pumps and Insulation",
                  f"{len(rows)} home energy rebate deadlines in Canada and the US, soonest first: BC Hydro, Mass Save, Home Renovation Savings and more. Each links to the official source.",
                  PATH, "on", body, ld, css=page_css("2026-09-29"))
     page = page.replace("</style>", css + "</style>", 1)

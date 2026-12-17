@@ -48,6 +48,7 @@ def main():
             if f'href="/questions/{slug}/"' in h:
                 f.write_text(h.replace(f'href="/questions/{slug}/"', f'href="{target}"'), encoding="utf-8")
         cfg["pages"] = [p for p in cfg["pages"] if p != f"questions/{slug}/"]
+    idx = re.sub(r"<!-- ORPHAN-LINKS-START -->.*?<!-- ORPHAN-LINKS-END -->\n?", "", idx, flags=re.S)  # its two links were to removed pages; link_orphans.py no longer writes it
     (ROOT / "_redirects").write_text("\n".join(red) + "\n", encoding="utf-8")
     (ROOT / "questions" / "index.html").write_text(idx, encoding="utf-8")
     cfg_path.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

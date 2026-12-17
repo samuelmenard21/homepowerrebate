@@ -221,7 +221,7 @@ def sheet(r):
 
 
 def awards_banner():
-    """Awards band, now after the installer strip, not above the hero (2026-12-07: it pushed the H1 and the city picker below the fold). Counts come from data/awards/2026.json so they cannot drift."""
+    """Awards band, after the installer strip, never above the hero (2026-12-17: the H1 comes first, and a band of installer badges that link back should not lead the page). Counts come from data/awards/2026.json so they cannot drift."""
     d = json.loads((ROOT / "data" / "awards" / "2026.json").read_text(encoding="utf-8"))
     wins = sum(len(c["winners"]) for v in d["winners"].values() for c in v)
     cities = len({(c["region"], c["slug"]) for v in d["winners"].values() for c in v})
@@ -239,7 +239,6 @@ def hero(regs, total, picker):
     popular = " ".join(f'<a href="{u}">{n}</a>' for u, n in [("/ca/on/toronto/", "Toronto"), ("/ca/bc/vancouver/", "Vancouver"), ("/ca/ab/calgary/", "Calgary"), ("/us/ma/boston/", "Boston"),
                                                              ("/us/ca/los-angeles/", "Los Angeles"), ("/us/co/denver/", "Denver")])  # the biggest cities we cover
     return f'''<!-- HOME-HERO-START -->
-{awards_banner()}
 <section class="hm-hero" aria-labelledby="hm-h1">
   <div class="hm-wrap hm-hero-grid">
     <div class="hm-hero-copy">
@@ -561,30 +560,10 @@ def close():
 
 
 def page_script(regs):
-    data = {r["c"]: {"n": r["n"], "hub": r["hub"], "cur": r["cur"], "checked": short_date(r["checked"]) if r["checked"] else "",
-                     "rows": [{**{k: x[k] for k in ("cat", "label", "name", "amt", "iq", "st", "src")}, **({"more": x["more"]} if x.get("more") else {}), **({"fed": 1} if x.get("fed") else {})} for x in r["rows"]]} for r in regs}
-    labels = {k: v[0] for k, v in STATUS.items()}
-    return f'''<script>(function(){{var R={json.dumps(data, separators=(",", ":"))},L={json.dumps(labels, separators=(",", ":"))},TZ={json.dumps(TZ, separators=(",", ":"))};
-function e(s){{return String(s).replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}
-function ic(n,c){{return '<svg class="'+(c||"hm-ic")+'" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#hi-'+n+'"/></svg>'}}
-function row(x){{var s=x.src,a=s?'<a href="'+e(s)+'"'+(s.indexOf("http")===0?' rel="noopener"':"")+'>'+e(x.name)+'</a>':e(x.name);
-return '<li class="hm-row" data-cat="'+x.cat+'">'+ic(x.cat)+'<div class="hm-row-t"><b>'+e(x.label)+'</b><span class="hm-row-p">'+a+(x.iq?'<span class="hm-iq">Lower incomes</span>':"")+'</span>'+(x.more?'<span class="hm-row-m">'+e(x.more)+'</span>':"")+'</div><div class="hm-row-a"><span class="hm-amt">'+e(x.amt)+'</span><span class="rb-status rb-'+x.st+'">'+L[x.st]+'</span></div></li>'}}
-var sh=document.querySelector(".hm-sheet");
-window.HPR_SHEET=function(c){{var r=R[c];if(!r)return;document.querySelectorAll(".hm-tile").forEach(function(tl){{var x=r.rows.filter(function(y){{return y.cat===tl.dataset.cat&&!y.fed&&y.label.indexOf("Federal")<0}})[0];tl.querySelector("[data-amt]").textContent=x?x.amt:"See the guide"}});var w=document.querySelector("[data-plan-where]");if(w)w.textContent=r.n;if(!sh)return;var q=function(k){{return sh.querySelector('[data-s="'+k+'"]')}};
-q("name").textContent=r.n;q("sub").textContent="The biggest open rebate for each upgrade, in "+(r.cur==="CAD"?"Canadian":"US")+" dollars. Most homes get less, and each one has its own rules.";
-q("rows").innerHTML=r.rows.map(row).join("");q("checked").textContent=(r.checked?"Last checked "+r.checked:"Checked monthly")+" against the official program pages.";
-var h=q("hub");h.href=r.hub;h.firstChild.textContent="All "+r.n+" programs ";sh.classList.remove("hm-in");void sh.offsetWidth;sh.classList.add("hm-in")}};
-var z="";try{{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}}catch(x){{}}
-var g=TZ[z],p=document.getElementById("hf-prov"),K=(document.documentElement.getAttribute("data-country")||"").toLowerCase();
-if(K==="us"||K==="ca"){{var cur=K==="us"?"USD":"CAD";if(!g||!R[g]||R[g].cur!==cur){{g="";for(var k in R){{if(R[k].cur===cur){{g=k;break}}}}}}}}
-document.querySelectorAll(".hm-tab").forEach(function(b){{b.addEventListener("click",function(){{var c=b.dataset.cat;
-document.querySelectorAll(".hm-tab").forEach(function(x){{x.setAttribute("aria-pressed",x===b?"true":"false")}});
-document.querySelectorAll(".hm-reg").forEach(function(li){{var r=R[li.dataset.c];if(!r)return;var rows=r.rows.filter(function(x){{return !x.fed&&x.label.indexOf("Federal")<0}});
-var x=c?rows.filter(function(y){{return y.cat===c}})[0]:li._top;if(!li._top)li._top=null;
-var t=li.querySelector(".hm-reg-top");if(!li._html)li._html=t.innerHTML;
-if(!c){{t.innerHTML=li._html;li.classList.remove("hm-none");return}}
-if(!x){{t.innerHTML='<span class="hm-reg-p">No open rebate found for this upgrade.</span>';li.classList.add("hm-none");return}}
-li.classList.remove("hm-none");t.innerHTML='<span class="hm-amt">'+e(x.amt)+'</span> <span class="hm-cur">'+(x.amt.indexOf("Up to $")===0?r.cur:"")+'</span><span class="hm-reg-p">'+e(x.name)+(x.iq?' <span class="hm-iq">Lower incomes</span>':"")+(x.more?' <span class="hm-reg-m">'+e(x.more)+'</span>':"")+(x.st!=="active"?' <span class="rb-status rb-'+x.st+'">'+L[x.st]+'</span>':"")+'</span>'}})}})}});
+    data = {r["c"]: {"n": r["n"], "rows": [{k: x[k] for k in ("cat", "label", "amt", "fed") if k in x} for x in r["rows"]]} for r in regs}
+    # Picking a province or state fills the amount on each "What are you planning?" tile and the place name (HPR_SHEET is called by the hero picker).
+    return f'''<script>(function(){{var R={json.dumps(data, separators=(",", ":"))};
+window.HPR_SHEET=function(c){{var r=R[c];if(!r)return;document.querySelectorAll(".hm-tile").forEach(function(tl){{var x=r.rows.filter(function(y){{return y.cat===tl.dataset.cat&&!y.fed&&y.label.indexOf("Federal")<0}})[0];tl.querySelector("[data-amt]").textContent=x?x.amt:"See the guide"}});var w=document.querySelector("[data-plan-where]");if(w)w.textContent=r.n}};
 }})();</script>'''
 
 
@@ -602,7 +581,7 @@ def head(regs, total, faqs, modified, keep):
            "url": f"{SITE}/", "logo": f"{SITE}/apple-touch-icon.png", "email": "hello@homepowerrebate.com",
            "description": (f"Independent guide to home energy rebates in {total} cities across Canada and the United States. Every amount links to the "
                            "official program and is re-checked monthly. Installers are ranked by Google reviews; nobody pays to be listed."),
-           "sameAs": ["https://www.youtube.com/@HomePowerRebate", "https://www.facebook.com/profile.php?id=61592376033225"],
+           "sameAs": ["https://www.youtube.com/@HomePowerRebate", "https://www.facebook.com/profile.php?id=61592376033225", "https://www.linkedin.com/company/homepowerrebate/"],
            "foundingDate": "2026", "founder": {"@type": "Person", "@id": f"{SITE}/about#sam-menard", "name": "Sam Menard", "url": f"{SITE}/about",
                                                 "sameAs": ["https://www.linkedin.com/in/sammenard/"]},
            "areaServed": area, "contactPoint": {"@type": "ContactPoint", "url": f"{SITE}/contact/", "contactType": "customer support", "availableLanguage": "English"}}
@@ -705,7 +684,7 @@ def main():
     faqs = faq_items(regs, total)
     modified = max(x.get("verified_on", "") for x in FACTS.values())
     body = "\n".join([
-        hero(regs, total, picker), federal(), calculators(), region_ledger(regs), planning(regs), installers_strip(), how(), guides(), faq(faqs), close(),
+        hero(regs, total, picker), federal(), calculators(), region_ledger(regs), planning(regs), installers_strip(), awards_banner(), how(), guides(), faq(faqs), close(),
     ])
     out = (head(regs, total, faqs, modified, keep) + '\n<body class="tpl-home">\n<a class="skip-link" href="#main">Skip to main content</a>\n'
            + sprite() + "\n" + nav + '\n<main id="main" tabindex="-1" class="layout-wide layout-home">\n' + body + "\n</main>\n" + foot + "\n"

@@ -402,8 +402,7 @@ html[data-country="US"] .tpl-home .hm-col-us, html[data-country="US"] .tpl-home 
 .tpl-home .hm-awards-shields img:nth-child(2) { transform: translateY(-16px) scale(1.1); }
 @media (max-width: 760px) { .tpl-home .hm-awards-in { grid-template-columns: 1fr; text-align: left; } .tpl-home .hm-awards-shields { order: -1; max-width: 340px; margin: 0 auto; } }
 
-/* Awards first, but compact so the headline still shows on the first screen (2026-12-07) */
-html[data-country] .tpl-home main.layout-home > .hm-awards { order: -1; }
+/* Awards band sits after the installer strip (2026-12-17), compact */
 html[data-country] .tpl-home main.layout-home > .hm-calcs { order: 2; }
 .tpl-home .hm-awards-in { padding: clamp(18px, 2.4vw, 32px) var(--gutter, 24px); }
 .tpl-home .hm-awards-h { font-size: clamp(30px, 3.6vw, 48px); margin-bottom: 8px; }

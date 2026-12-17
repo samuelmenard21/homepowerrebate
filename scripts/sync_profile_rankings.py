@@ -41,6 +41,14 @@ def fmt_reviews(n, comma):
     return f"{n:,}" if comma else str(n)
 
 
+def name_slugs(name):
+    """Every folder spelling a profile can have: "&" as "and" or dropped, apostrophe dropped (bruins) or a hyphen (bruin-s)."""
+    low = name.lower().strip()
+    return {x for x in (br.slugify(name),
+                        re.sub(r"[^a-z0-9]+", "-", re.sub(r"[&'’]", "", low)).strip("-"),
+                        re.sub(r"[^a-z0-9]+", "-", low).strip("-")) if x}
+
+
 def index_rows():
     """(rows grouped like the ranking pages, profile lookup) from the current ranking CSVs."""
     rows = br.load_rows()
@@ -54,17 +62,15 @@ def index_rows():
             ranked[k] = sorted(v, key=br.score, reverse=True)
     loose = {}  # same key -> any CSV row, even where the city has too few companies for a ranking page
     for r in rows:
-        gen0 = re.sub(r"[^a-z0-9]+", "-", re.sub(r"[&'’]", "", r["name"].lower().strip())).strip("-")
-        for ns in {br.slugify(r["name"]), gen0} - {""}:
+        for ns in name_slugs(r["name"]):
             loose.setdefault((r["region"], br.slugify(r["city"]), ns), []).append(r)
     lookup = {}  # (region, city_slug, name_slug) -> {service: (rank, total, row)}
     for (region, service, city), lst in ranked.items():
         hub = br.find_hub(hubs, region, city)
         city_slugs = {br.slugify(city)} | ({hub["slug"]} if hub else set())
         for i, r in enumerate(lst, 1):
-            gen = re.sub(r"[^a-z0-9]+", "-", re.sub(r"[&'’]", "", r["name"].lower().strip())).strip("-")
             for cs in city_slugs:
-                for ns in {br.slugify(r["name"]), gen} - {""}:
+                for ns in name_slugs(r["name"]):
                     lookup.setdefault((region, cs, ns), {})[service] = (i, len(lst), r)
     return lookup, loose
 
@@ -142,6 +148,34 @@ def rating_text(t, rating, reviews):
     t = re.sub(r'(<span class="ip-vet-detail">)\d(?:\.\d)?(★ from )' + _NUM + r"( reviews on Google Maps)",
                lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews:,}{m.group(3)}", t)
     return t
+
+
+def fix_escapes(t):
+    """Literal "\\u2019" text left by an older FAQ writer: visible text gets the character, JSON-LD gets a single escape (not a double one)."""
+    parts = re.split(r"(<script\b.*?</script>)", t, flags=re.S)
+    for i, part in enumerate(parts):
+        if i % 2:
+            parts[i] = re.sub(r"\\\\u([0-9a-fA-F]{4})", r"\\u\1", part)
+        else:
+            parts[i] = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), part)
+    return "".join(parts)
+
+
+def restore_rank(t, entry):
+    """A profile that lost its rank line (no ranking page then) but has one now: put the line and the FAQ wording back."""
+    if RANK.search(t):
+        return t
+    svcs = [sv for sv in entry if sv in LABEL]
+    m = re.search(r"is rated (\d(?:\.\d)?" + STAR + r") from (" + _NUM + r") Google reviews in ([^<\"]*?)\.", t)
+    h = re.search(r'(<div class="ip-kind-head">\n\s*<h2>[^<]*Rebates This Installer Puts You In Reach Of</h2>\n)(\s*)(</div>)', t)
+    if not (svcs and m and h):
+        return t
+    k, total, _r = entry[svcs[0]]
+    city = m.group(3)
+    line = f'      <p class="ip-rank">Ranked <strong>#{k} of {total}</strong> {LABEL[svcs[0]]} installers in {city} by Google rating</p>\n'
+    t = t[:h.end(1)] + line + t[h.end(1):]
+    return re.sub(r"is rated (\d(?:\.\d)?" + STAR + r") from (" + _NUM + r") Google reviews in " + re.escape(city) + r"\.",
+                  lambda x: f"ranks #{k} of {total} {LABEL[svcs[0]]} installers in {city} by Google rating, with a {x.group(1)} average from {x.group(2)} Google reviews.", t)
 
 
 def unranked_text(t, row):
@@ -223,13 +257,13 @@ def main(argv=None):
             unmatched.append(path)
             k = profile_key(f)
             rows = loose.get(tuple(k) if len(k) == 3 else ("bc",) + tuple(k)) or []
-            new = nearby_fix(unranked_text(t, rows[0] if rows else None), entries)
+            new = nearby_fix(fix_escapes(unranked_text(t, rows[0] if rows else None)), entries)
             if new != t:
                 changed.append((path, t, new))
                 if not args.report:
                     f.write_text(new, encoding="utf-8")
             continue
-        new, probs = sync_text(t, e)
+        new, probs = sync_text(fix_escapes(restore_rank(t, e)), e)
         new = nearby_fix(new, entries)
         if probs:
             bad.append((path, "; ".join(probs)))

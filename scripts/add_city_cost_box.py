@@ -193,7 +193,8 @@ def main():
         base = s[:s.index(a)] + s[s.index(b) + len(b):] if a in s else s
         m = re.search(r"<!-- LEARN-QUIZ-START -->", base) or re.search(r"<article\b", base)
         i = m.start() if m else content_insert_point(base)
-        new = base[:i] + blk + base[i:]
+        # whitespace before the box is normalised, so the learn-row step and this one stop adding a blank line each run
+        new = base[:i].rstrip("\n") + "\n\n" + blk + base[i:]
         if new != s:
             j["file"].write_text(new, encoding="utf-8")
             changed += 1

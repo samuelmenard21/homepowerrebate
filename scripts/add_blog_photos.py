@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import learn_kit as lk  # noqa: E402
 
 S, E = "<!-- BLOG-PHOTO-START -->", "<!-- BLOG-PHOTO-END -->"
-OLD = re.compile(r"\n?" + re.escape(S) + r"[\s\S]*?" + re.escape(E))
+OLD = re.compile(re.escape(S) + r"[\s\S]*?" + re.escape(E))
 
 
 def main():

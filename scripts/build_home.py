@@ -595,6 +595,8 @@ def head(regs, total, faqs, modified, keep):
                                          "url": f'{SITE}{r["hub"]}'} for i, r in enumerate(ca + us)]}
     faqld = {"@type": "FAQPage", "@id": f"{SITE}/#faq", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
     ld = json.dumps({"@context": "https://schema.org", "@graph": [org, site, page, regions_list, faqld]}, ensure_ascii=False)
+    # Same Organization again as a top-level object: some agent checkers do not read @graph.
+    org_ld = json.dumps({"@context": "https://schema.org", **org}, ensure_ascii=False)
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -630,6 +632,7 @@ def head(regs, total, faqs, modified, keep):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {keep.get("font", "")}
 <script type="application/ld+json">{ld}</script>
+<script type="application/ld+json">{org_ld}</script>
 {keep.get("css", "")}
 <meta name="theme-color" content="#08363f">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">

@@ -52,6 +52,11 @@ def index_rows():
     for k, v in groups.items():
         if len(v) >= br.MIN_INSTALLERS:
             ranked[k] = sorted(v, key=br.score, reverse=True)
+    loose = {}  # same key -> any CSV row, even where the city has too few companies for a ranking page
+    for r in rows:
+        gen0 = re.sub(r"[^a-z0-9]+", "-", re.sub(r"[&'’]", "", r["name"].lower().strip())).strip("-")
+        for ns in {br.slugify(r["name"]), gen0} - {""}:
+            loose.setdefault((r["region"], br.slugify(r["city"]), ns), []).append(r)
     lookup = {}  # (region, city_slug, name_slug) -> {service: (rank, total, row)}
     for (region, service, city), lst in ranked.items():
         hub = br.find_hub(hubs, region, city)
@@ -61,7 +66,7 @@ def index_rows():
             for cs in city_slugs:
                 for ns in {br.slugify(r["name"]), gen} - {""}:
                     lookup.setdefault((region, cs, ns), {})[service] = (i, len(lst), r)
-    return lookup
+    return lookup, loose
 
 
 def profile_key(f):
@@ -119,6 +124,38 @@ def relabel_trades(t, ranks, entry):
     return t, list(RANK.finditer(t)), []
 
 
+def rating_text(t, rating, reviews):
+    """Rating and review count everywhere a profile shows them (not the rank)."""
+    new_r = f"{rating:.1f}"
+    # single-trade FAQ answer ("is rated 4.9★ from 12 Google reviews in X")
+    t = re.sub(r"(is rated )\d(?:\.\d)?(" + STAR + r" from )" + _NUM + r"( Google reviews in )",
+               lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews}{m.group(3)}", t)
+    # meta descriptions: "— 4.9★ (272 reviews)."
+    t = re.sub(r"(— )\d(?:\.\d)?(★ \()" + _NUM + r"( reviews\))", lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews}{m.group(3)}", t)
+    # header
+    t = re.sub(r'(<div class="ip-rating-num">)\d(?:\.\d)?(★</div><div class="ip-rating-count">)' + _NUM + r"( Google reviews)",
+               lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews:,}{m.group(3)}", t)
+    # intro
+    t = re.sub(r"(Google Maps rating of )\d(?:\.\d)?(★ from )" + _NUM + r"( reviews)",
+               lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews}{m.group(3)}", t)
+    # vet line
+    t = re.sub(r'(<span class="ip-vet-detail">)\d(?:\.\d)?(★ from )' + _NUM + r"( reviews on Google Maps)",
+               lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews:,}{m.group(3)}", t)
+    return t
+
+
+def unranked_text(t, row):
+    """A profile whose company has no ranking page (its city has under 3 companies, or it is no longer in our data) must not claim a rank.
+    Drop the rank line and say "is rated" in the FAQ; refresh rating and reviews when we still hold a row for the company."""
+    t = re.sub(r'[ \t]*<p class="ip-rank">Ranked <strong>.*?</p>\n?', "", t)
+    t = re.sub(r"ranks #\d+ of \d+ (?:heat pump (?:&|&amp;) hvac|solar|home battery|insulation) installers? in ([^<\"]*?) by Google rating, with a "
+               r"(\d(?:\.\d)?" + STAR + r") average from (" + _NUM + r") Google reviews",
+               lambda m: f"is rated {m.group(2)} from {m.group(3)} Google reviews in {m.group(1)}", t)
+    if row:
+        t = rating_text(t, row["rating"], row["reviews"])
+    return t
+
+
 def sync_text(t, entry):
     """Return (new_text, problems). problems lists what could not be matched; empty when the page is now exact."""
     probs = []
@@ -150,20 +187,7 @@ def sync_text(t, entry):
                          f"{m.group(2)}{m.group(3)}{new_r}{m.group(4)}{reviews}{m.group(6)}"
                if TRADE.get(m.group(2).replace("&amp;", "&").lower()) in entry else m.group(0), t)
     t = RANK.sub(rank_sub, t)
-    # single-trade FAQ answer ("is rated 4.9★ from 12 Google reviews in X")
-    t = re.sub(r"(is rated )\d(?:\.\d)?(" + STAR + r" from )" + _NUM + r"( Google reviews in )",
-               lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews}{m.group(3)}", t)
-    # meta descriptions: "— 4.9★ (272 reviews)."
-    t = re.sub(r"(— )\d(?:\.\d)?(★ \()" + _NUM + r"( reviews\))", lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews}{m.group(3)}", t)
-    # header
-    t = re.sub(r'(<div class="ip-rating-num">)\d(?:\.\d)?(★</div><div class="ip-rating-count">)' + _NUM + r"( Google reviews)",
-               lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews:,}{m.group(3)}", t)
-    # intro
-    t = re.sub(r"(Google Maps rating of )\d(?:\.\d)?(★ from )" + _NUM + r"( reviews)",
-               lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews}{m.group(3)}", t)
-    # vet line
-    t = re.sub(r'(<span class="ip-vet-detail">)\d(?:\.\d)?(★ from )' + _NUM + r"( reviews on Google Maps)",
-               lambda m: f"{m.group(1)}{new_r}{m.group(2)}{reviews:,}{m.group(3)}", t)
+    t = rating_text(t, rating, reviews)
     return t, probs
 
 
@@ -183,7 +207,7 @@ def main(argv=None):
     ap.add_argument("--report", action="store_true", help="list mismatches and change nothing")
     ap.add_argument("--out", help="with --report: write a CSV")
     args = ap.parse_args(argv)
-    lookup = index_rows()
+    lookup, loose = index_rows()
     pages = sorted(PROF.rglob("index.html"))
     entries = {}
     for f in pages:
@@ -197,6 +221,13 @@ def main(argv=None):
         t = f.read_text(encoding="utf-8")
         if not e:
             unmatched.append(path)
+            k = profile_key(f)
+            rows = loose.get(tuple(k) if len(k) == 3 else ("bc",) + tuple(k)) or []
+            new = nearby_fix(unranked_text(t, rows[0] if rows else None), entries)
+            if new != t:
+                changed.append((path, t, new))
+                if not args.report:
+                    f.write_text(new, encoding="utf-8")
             continue
         new, probs = sync_text(t, e)
         new = nearby_fix(new, entries)
@@ -207,13 +238,13 @@ def main(argv=None):
             if not args.report:
                 f.write_text(new, encoding="utf-8")
     verb = "differ from" if args.report else "fixed to match"
-    print(f"{len(pages)} profiles; {len(changed)} {verb} the ranking pages; {len(unmatched)} not in current ranking data; {len(bad)} unresolved.")
+    print(f"{len(pages)} profiles; {len(changed)} {verb} the ranking pages; {len(unmatched)} have no ranking page (rank claim removed); {len(bad)} unresolved.")
     if args.report and args.out:
         with open(args.out, "w", newline="", encoding="utf-8") as fh:
             w = csv.writer(fh)
             w.writerow(["profile", "shown_rank", "shown_rating_reviews", "expected_rank", "expected_rating_reviews"])
             for path, old, new in changed:
-                g = lambda s: (RANK.search(s).group(2) + " of " + RANK.search(s).group(4),
+                g = lambda s: ((lambda m: m and m.group(2) + " of " + m.group(4) or "none")(RANK.search(s)),
                                (re.search(r'ip-rating-num">([\d.]+)', s) or [0, ""])[1] + " / " + (re.search(r'ip-rating-count">([\d,]+)', s) or [0, ""])[1])
                 a, b = g(old), g(new)
                 w.writerow([path, a[0], a[1], b[0], b[1]])

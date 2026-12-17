@@ -257,6 +257,12 @@ def directory(country, companies, ranks, rows_by_city, slugs):
                         navfooter.render_footer(reg0, "", "", path))
 
 
+def body_only(h):
+    """The page without its shared footer and shared inline scripts (JSON-LD kept), for the date fingerprint."""
+    h = re.sub(r"<footer[\s\S]*?</footer>", "", h)
+    return re.sub(r"<script(?![^>]*ld\+json)[^>]*>[\s\S]*?</script>", "", h)
+
+
 def main():
     rows_by_city = city_rows()
     ranks = rankings(rows_by_city)
@@ -277,7 +283,10 @@ def main():
         # "checked" moves only when the page's content does, so a rebuild on another day changes nothing
         m = re.search(r"checked ([A-Z][a-z]+ \d+, \d{4})", out.read_text(encoding="utf-8")) if out.exists() else None
         shown = datetime.strptime(m.group(1), "%B %d, %Y").date().isoformat() if m else TODAY.isoformat()
-        iso = page_kit.stable_date(path, html_out, fallback=shown)
+        # the fingerprint covers the page's own content only: the profile page string also holds the shared footer and the shared
+        # inline scripts, so any footer or script change (LinkedIn link, contents-bar fix) re-dated all 360 profiles. "#body" is a new
+        # key, so a page seen under it for the first time keeps the date it already shows.
+        iso = page_kit.stable_date(path + "#body", body_only(html_out), fallback=shown)
         out.write_text(html_out.replace("@@CHECKED@@", date.fromisoformat(iso).strftime("%B %-d, %Y")), encoding="utf-8")
         n += 1
     for country in ("ca", "us"):

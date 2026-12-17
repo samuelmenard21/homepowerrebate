@@ -36,8 +36,6 @@ for c in BC_CITIES:
         f"/blog/energy-saving-ideas-bc-home-{c}/",
         f"/blog/free-heat-pump-bc-income-qualified-{c}/",
         f"/blog/window-doors-replacement-rebates-bc-guide-{c}/")
-add("/ca/bc/kamloops/", "More for your home:", "/questions/kamloops-solar/")
-add("/ca/bc/kelowna/", "More for your home:", "/questions/kelowna-heat_pump/", "/questions/kelowna-solar/")
 add("/ca/bc/", "BC guides:", "/blog/heat-pump-or-solar-bc/", "/blog/rebate-rejected-bc/",
     "/questions/heat-pump-rebate-income-limits/", "/blog/energy-saving-ideas-ca-home/")
 add("/ca/bc/heat-pump/", "Heat pump guides:", "/blog/trane-carrier-heat-pumps-bc/",
@@ -68,10 +66,9 @@ add("/calculator/", "For installers:", "/calculator/widget/")
 add("/ca/bc/", "More BC guides:", "/blog/heat-pump-winter-bc/", "/blog/heat-pumps-cold-climate-bc-winter/",
     "/blog/mitsubishi-vs-daikin-heat-pump-bc-cost/", "/blog/bc-hydro-schedule-2289-battery-payback/",
     "/blog/peak-saver-14-day-window-3500-mistake/", "/blog/smart-thermostat-peak-saver-optimization/",
-    "/blog/cleanbc-income-qualified-free-heat-pump-2026/", "/questions/ev-charger-rebate-bc-2026/",
+    "/blog/cleanbc-income-qualified-free-heat-pump-2026/", "/ca/bc/ev-charger/",
     "/ca/bc/fraser-valley/")
-add("/ca/bc/vancouver/", "More for your home:", "/questions/vancouver-solar/", "/questions/vancouver-heat_pump/")
-add("/ca/bc/victoria/", "More for your home:", "/questions/victoria-heat_pump/")
+add("/ca/bc/vancouver/", "More for your home:", "/questions/vancouver-solar/")
 add("/ca/on/", "Renting in Ontario:", "/questions/renter-eligible-heat-pump-rebate/")
 add("/ca/ab/red-deer/", "More for Red Deer homes:", "/ca/ab/red-deer/smart-thermostats/")
 add("/ca/nb/", "En français:", "/ca/nb/fr/")
@@ -100,9 +97,6 @@ add("/technology/", "More technology:", "/technology/quilt-heat-pump-canada/")
 add("/programs/national-heat-pump-rebate/", "For partners:", "/partners/federal-heat-pump-rebate/")
 add("/calculator/widget/", "For partners:", "/partners/federal-heat-pump-rebate/")
 add("/questions/heat-pump-rebate-income-limits/", "Related:", "/questions/renter-eligible-heat-pump-rebate/")
-add("/questions/kelowna-heat_pump/", "Related:", "/questions/kelowna-solar/")
-add("/questions/kelowna-solar/", "Related:", "/questions/kelowna-heat_pump/")
-add("/questions/kamloops-solar/", "Related:", "/questions/vancouver-solar/")
 
 
 # Added 2026-11-22 (roast: /installers/heat-pump/ had 63 inbound links against 1,100 for the rebate finder).

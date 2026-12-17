@@ -276,7 +276,7 @@ P["peak-saver-14-day-window-3500-mistake"] = dict(
 
 P["bc-hydro-rebate-deadlines-2026"] = dict(
     eyebrow="Deadlines", title="BC Hydro Rebate Deadlines 2026: Key Dates",
-    desc="Key 2026 dates for BC home rebates: the Oct 31 heat pump bonus, CleanBC's July 6 change, RS 2289 on July 1, and the 14-day Peak Saver rule.",
+    desc="Key 2026 dates for BC home rebates: the Oct 31 end of the heat pump bonus, CleanBC's July 6 change, RS 2289 on July 1, and the 14-day Peak Saver rule.",
     crumb="BC Hydro rebate deadlines 2026",
     body=[
         short("The next date that matters: <strong>October 31, 2026</strong>, the last day to finish a heat pump install for BC Hydro's bonus of up to <strong>$1,000</strong> (first come, first served). Also: apply for most BC Hydro renovation rebates within <strong>six months</strong> of your invoice, and enroll a battery in Peak Saver within <strong>14 days</strong> of in-service."),

@@ -17,7 +17,7 @@ PATH = "/us/ca/bay-area/san-jose/"
 INTRO = "San José Clean Energy (SJCE) pays cash rebates through its EcoHome program for replacing gas appliances."
 # category -> (label, amount, fact id, one-line note)
 CATS = {
-    "water-heater": ("Heat pump water heater", "$3,000", "us-ca-18-sjce-ecohome-hpwh", "$4,000 in Environmental Justice communities. This includes a $500 bonus for applications from Sept 1 to Oct 31, 2026. It must replace a gas water heater, and you apply before you install."),
+    "water-heater": ("Heat pump water heater", "$2,500", "us-ca-18-sjce-ecohome-hpwh", "$3,500 in Environmental Justice communities. A $500 bonus for applications from Sept 1 to Oct 31, 2026 has ended. It must replace a gas water heater, and you apply before you install."),
     "heat-pump": ("Heat pump heating and cooling", "$1,500", "us-ca-20-sjce-ecohome-hvac", "$2,500 in Environmental Justice communities. It must replace a gas heating system, and you apply before you install."),
     "insulation": ("Attic insulation", "$0.75 per sq ft", "us-ca-21-sjce-ecohome-insulation", "Up to $700, or $1,000 in Environmental Justice communities. It must be paired with a heat pump heating and cooling rebate."),
     "ev-charger": ("EV charger wiring and panel upgrade", "$500", "us-ca-22-sjce-ecohome-prewiring-panel", "$500 for EV circuit prewiring (also dryer or cooking), $1,000 for a panel upgrade. You must also install a heat pump HVAC or water heater."),
@@ -42,7 +42,7 @@ def main():
               "BayREN's income-qualified EASE Home program also serves Santa Clara County: it pays 80% of weatherization costs for PG&amp;E customers at or below 120% of area median income, in single-family homes built before 2010 "
               "(<a href='https://www.bayren.org/ease-home' rel='nofollow noopener' target='_blank'>source</a>, checked 2026-10-01).</p>")
     body = ("<div style='background:#f5efe5;border-left:4px solid #d4751c;border-radius:8px;padding:18px 20px;'><p style='margin:0;'><b>Short answer:</b> " + e(INTRO) +
-            " It pays $3,000 for a heat pump water heater (with a $500 bonus until October 31, 2026) and $1,500 for a heat pump heating and cooling system, with higher amounts in Environmental Justice communities, plus add-ons for a panel upgrade, insulation and EV wiring. "
+            " It pays $2,500 for a heat pump water heater (a $500 bonus ended October 31, 2026) and $1,500 for a heat pump heating and cooling system, with higher amounts in Environmental Justice communities, plus add-ons for a panel upgrade, insulation and EV wiring. "
             "Statewide heat pump help (TECH Clean California and the federal HEEHRA program) is fully reserved and takes new requests on hold only.</p></div>"
             "<h2>What SJCE pays</h2>" + "".join(card(c) for c in CATS) + unconf +
             "<h2>Statewide programs</h2>" + table(STATEWIDE) +

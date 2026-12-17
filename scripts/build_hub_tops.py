@@ -30,52 +30,16 @@ TOP_S, TOP_E = "<!-- HUB-TOP-START -->", "<!-- HUB-TOP-END -->"
 CH_S, CH_E = "<!-- HUB-CHANGES-START -->", "<!-- HUB-CHANGES-END -->"
 BODY_S, BODY_E = "<!-- HUB-BODY-START -->", "<!-- HUB-BODY-END -->"
 
+def _legacy_hub(key):
+    """The BC, Ontario and California hub text (title, description, short answer, table rows) lives in data/hub-tops-legacy/<key>.json."""
+    v = json.loads((ROOT / "data" / "hub-tops-legacy" / (key.replace("/", "-") + ".json")).read_text(encoding="utf-8"))
+    if "rows" in v:
+        v["rows"] = [tuple(r) for r in v["rows"]]
+    return v
+
+
 HUBS = {
-    "ca/bc": {"code": "BC", "name": "BC",
-              "title": "BC Hydro Rebates 2026: Heat Pump, Solar, Battery & Insulation",
-              "desc": "Every BC Hydro, CleanBC and FortisBC rebate in 2026: heat pumps up to $4,000 (or $13,000 income-qualified), solar and battery up to $10,000, free smart thermostats. Checked monthly.",
-              "h1": "BC Hydro and CleanBC Rebates 2026", "eyebrow": "BC Hydro · CleanBC · FortisBC",
-              "short": "BC Hydro pays up to $4,000 for a heat pump that replaces electric heat, up to $10,000 for solar plus a battery, and free Mysa or Sinopé thermostats for baseboard homes. CleanBC pays income-qualified homes up to $13,000 to switch from gas, oil or propane to a heat pump. FortisBC customers have their own rebates instead.",
-              "rows": [
-                  ("Heat pump (replacing electric heat)", "BC Hydro", "Up to $4,000 whole home, $1,500 partial", "HPCN-registered installer.", "https://www.bchydro.com/powersmart/residential/rebates-programs/home-renovation/renovating-heating-system.html"),
-                  ("Heat pump (from gas, oil or propane)", "CleanBC, income-qualified", "$13,000 / $7,000 / $3,500 by income level", "Plus a $3,000 northern top-up for levels 1 and 2.", "https://betterhomesbc.ca/wp-content/uploads/2026/07/RebateEligibilityRequirements_ESP_6July2026.pdf"),
-                  ("Solar panels", "BC Hydro", "$1,000 per kW, up to $5,000", "Max 50% of cost. Approval before you install.", "https://app.bchydro.com/accounts-billing/electrical-connections/customer-generation/solar-battery-rebates.html"),
-                  ("Home battery", "BC Hydro", "Up to $5,000 with Peak Saver ($1,500 without)", "Must be on the qualified list. Tesla batteries get $0.", "https://app.bchydro.com/accounts-billing/electrical-connections/customer-generation/solar-battery-rebates.html"),
-                  ("Smart thermostats", "BC Hydro", "Free (up to 5), from October 2026", "Baseboard-heated homes, enrolled in Peak Saver.", "https://news.gov.bc.ca/releases/2026ECS0037-000794"),
-                  ("FortisBC customers", "FortisBC", "Insulation, windows, heat pump water heater, thermostat", "FortisBC customers can't use BC Hydro rebates.", "https://www.fortisbc.com/rebates-and-energy-savings/rebates-and-offers"),
-              ],
-              "snippet_re": r'<p class="snippet-answer">.*?</p>'},
-    "ca/on": {"code": "ON", "name": "Ontario",
-              "title": "Home Renovation Savings 2026: Ontario Rebates by City",
-              "desc": "Ontario's Home Renovation Savings Program in 2026: heat pumps up to $12,000, solar and battery up to $10,000, insulation up to $7,700, $125 smart thermostats. Every city, checked monthly.",
-              "h1": "Ontario Home Renovation Savings Rebates 2026", "eyebrow": "Home Renovation Savings Program",
-              "short": "Ontario's Home Renovation Savings Program pays $1,250 per ton, up to $7,500, for an air-source heat pump in an electric, oil, propane or wood home ($500 per ton, up to $2,000, on Enbridge gas), and up to $12,000 for ground-source, up to $5,000 each for solar and a battery, up to $7,700 for insulation with an energy assessment, and $125 for a smart thermostat. Income-qualified homes can get free upgrades, and Toronto adds a home energy loan of up to $125,000.",
-              "rows": [
-                  ("Heat pump", "Home Renovation Savings", "$1,250 per ton, up to $7,500 (air-source); ground-source $2,000 per ton, up to $12,000", "Electric, oil, propane or wood heat. Pre-approval and a participating contractor are required.", "https://homerenovationsavings.ca/heat-pumps"),
-                  ("Heat pump (Enbridge gas customers)", "Home Renovation Savings", "$500 per ton, up to $2,000", "Active Enbridge Gas account.", "https://homerenovationsavings.ca/heat-pumps"),
-                  ("Solar and battery", "Home Renovation Savings", "Up to $5,000 each, $10,000 combined", "Max 50% of cost. You give up net metering to take it, and the province's own analysis (Toronto Star, Nov. 1, 2026) found a slower payback on the rebate path. Ask installers for both.", "https://www.homerenovationsavings.ca/without-assessment/solar"),
-                  ("Insulation", "Home Renovation Savings", "Up to $7,700 with an assessment; attic up to $1,250 without", "Pre- and post-work assessment for the bigger amount.", "https://homerenovationsavings.ca/with-assessment"),
-                  ("Smart thermostat", "Home Renovation Savings", "$125", "First thermostat rebate only. Claim within 60 days.", "https://homerenovationsavings.ca/without-assessment/smart-thermostat"),
-                  ("Free upgrades", "Energy Affordability Program", "Free", "Income-qualified owners and renters.", "https://saveonenergy.ca/For-Your-Home/Energy-Affordability-Program"),
-                  ("Toronto only", "Home Energy Loan Program (HELP)", "Loan up to $125,000", "Capped at 10% of your home's assessed value; up to 20 years.", "https://www.toronto.ca/services-payments/water-environment/environmental-grants-incentives/home-energy-loan-program-help/"),
-              ],
-              "snippet_re": r'<p class="snippet-answer">.*?</p>'},
-    "us/ca": {"code": "CA", "name": "California",
-              "title": "California Heat Pump & Solar Rebates 2026: What's Open",
-              "desc": "Which California home energy rebates are still open in 2026? SMUD, Glendale, Burbank and Pasadena rebates, SGIP batteries and free income-qualified upgrades. TECH and HEEHRA are waitlisted. Checked monthly.",
-              "h1": "California Home Energy Rebates 2026: What's Still Open", "eyebrow": "SMUD · City utilities · SCE · SGIP",
-              "short": "Most statewide California rebates are closed or waitlisted in 2026: TECH Clean California and the HEEHRA heat pump rebate are fully reserved, and the federal tax credits ended on December 31, 2025. Your best money now depends on your utility: SMUD pays up to $3,000 for a heat pump and $6,000 for a battery, and city utilities in Glendale, Burbank and Pasadena have their own rebates. PG&E, SCE and SDG&E customers mostly have income-qualified programs.",
-              "rows": [
-                  ("Heat pump", "SMUD (Sacramento)", "Up to $3,000, plus up to $5,500 Go Electric rebates", "Participating contractor. Bonus for switching from gas.", "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home"),
-                  ("Heat pump water heater", "SMUD", "Up to $4,000", "NEEA Tier III or IV models.", "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home"),
-                  ("Home battery", "SMUD", "$300 per kWh, up to $6,000", "Solar and Storage Rate; enroll within 90 days.", "https://www.smud.org/Going-Green/Battery-Storage"),
-                  ("Heat pump (replacing gas)", "Glendale Water & Power", "$1,000 per ton, up to $5,000", "Until funds run out.", "https://www.glendaleca.gov/government/departments/glendale-water-and-power/residential-customers/residential-programs/smart-home-rebate-program"),
-                  ("Heat pump (replacing gas)", "Burbank Water & Power", "$1,000 per ton, up to $2,500", "BWP residential.", "https://www.burbankwaterandpower.com/electrify-your-home"),
-                  ("Solar and battery", "Pasadena Water & Power (pilot)", "$0.60 per watt; battery up to $550 per kWh", "Limited funds.", "https://pwp.cityofpasadena.net/launch-solar-and-battery-rebate-pilot-program-for-residential-and-commercial-customers/"),
-                  ("Home battery", "SGIP (statewide)", "Depends on tier", "Mainly income-qualified, medical baseline or high fire-threat areas.", "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/self-generation-incentive-program"),
-                  ("Free upgrades", "SCE Energy Savings Assistance", "No cost", "Income-qualified SCE customers.", "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program"),
-                  ("Panel upgrade for EV charging", "SCE Charge Ready Home", "Up to $4,200", "SCE customers.", "https://evhome.sce.com/"),
-              ]},
+    **{k: _legacy_hub(k) for k in ("ca/bc", "ca/on", "us/ca")},
     # Other hubs ("What changed" box only): every other region in data/regions.json.
     **{p: v for p, v in regions.TOP_NAMES.items() if p not in ("ca/bc", "ca/on", "us/ca")},
 }

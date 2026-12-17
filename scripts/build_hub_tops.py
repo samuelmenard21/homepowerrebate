@@ -192,7 +192,8 @@ def main():
         f = ROOT / key / "index.html"
         s = f.read_text(encoding="utf-8")
         url = f"{BASE}/{key}/"
-        if key == "us/ca":
+        legacy_ca = BODY_S in s or "<!-- ============================ /NAV ============================== -->" in s
+        if key == "us/ca" and legacy_ca:  # a California hub built by the page engine has neither marker: it takes the rows branch below
             s = set_head(s, cfg, url)
             # Drop the old head FAQ (it claimed federal credits still stack); the new body carries its own.
             s = re.sub(r'<script type="application/ld\+json">\s*\{\s*"@context": "https://schema.org",\s*"@type": "FAQPage".*?</script>\s*',
@@ -215,7 +216,8 @@ def main():
             s = set_head(s, cfg, url)
             s = re.sub(r"(<header class=\"hero\">.*?<h1>).*?(</h1>)", lambda m: m.group(1) + e(cfg["h1"]) + m.group(2), s, count=1, flags=re.S)
             s = re.sub(r'(<header class="hero">\s*<div class="wrap">\s*<div class="eyebrow">).*?(</div>)', lambda m: m.group(1) + e(cfg["eyebrow"]) + m.group(2), s, count=1, flags=re.S)
-            s = re.sub(cfg["snippet_re"], "", s, count=1, flags=re.S)
+            if cfg.get("snippet_re"):
+                s = re.sub(cfg["snippet_re"], "", s, count=1, flags=re.S)
             for old, new in [("browse vetted local installers", "compare top-rated local installers"),
                              ("Browse vetted local installers", "Compare top-rated local installers"),
                              ("Browse vetted local heat pump installers", "Compare top-rated local heat pump installers"),

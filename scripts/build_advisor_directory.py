@@ -4,7 +4,7 @@ Energy advisor and auditor directory and profiles (added 2026-10-17).
 
   /energy-advisors/            every NRCan-licensed EnerGuide service organization (Canada), by province
   /energy-auditors/            every RESNET HERS rating company in the US states we cover, by state
-  /energy-advisors/<slug>/     one profile per company (noindex, like installer profiles)
+  /energy-advisors/<slug>/     one profile per company (indexable since 2026-12-17 by the site owner's decision; 10% of sentences are unique to a profile, so revert here if the sitewide demotion persists)
   /energy-auditors/<slug>/
 
 Data: data/energy-advisor-directory.json (written by build_energy_advisor_list.py), data/energy-advisor-sites.json
@@ -162,7 +162,7 @@ def profile(c, kind, ranks, rows_by_city, path):
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{e(title)}</title>
 {page_kit.GA}
-<meta name="description" content="{e(desc)}"><meta name="robots" content="noindex, follow"><link rel="canonical" href="{BASE}{path}">
+<meta name="description" content="{e(desc)}"><meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large"><link rel="canonical" href="{BASE}{path}">
 {page_kit.FONTS}
 {ld}</head>
 <body class="tpl-advisor">

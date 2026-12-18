@@ -77,7 +77,7 @@ TOC_LABELS = [(r"rebate finder|rebate program|by category|by utility", "Rebate f
               (r"getting off oil", "Switch off oil"), (r"already on electric", "Electric heat"), (r"help with .*oil", "Oil bill help"),
               (r"lower.income", "Lower income"), (r"free (upgrades|help|insulation)", "Free upgrades"), (r"water heating", "Water heating"),
               (r"insulation", "Insulation"), (r"stoves", "Stoves and appliances"), (r"dependable grid", "Dependable Grid"), (r"financing", "Financing"),
-              (r"heating cost", "Running costs"), (r"solar and a battery", "Solar and battery"), (r"what does home renovation savings", "What it pays"), (r"what do the assessment", "Assessments"), (r"take the solar rebate", "Solar or net metering"), (r"rules catch", "Rules that catch you"), (r"help paying", "Bill help"), (r"could we not|could not confirm|did not find|did not read|not checked", "Not confirmed")]
+              (r"heating cost", "Running costs"), (r"solar and a battery", "Solar and battery"), (r"what does home renovation savings", "What it pays"), (r"what do the assessment", "Assessments"), (r"take the solar rebate", "Solar or net metering"), (r"rules catch", "Rules that catch you"), (r"help paying", "Bill help"), (r"can.t use mass save", "Left out"), (r"pay for it", "Loans and help"), (r"solar, batteries", "Solar and more"), (r"applications get rejected", "Rejections"), (r"in 2027", "In 2027"), (r"could we not|could not confirm|did not find|did not read|not checked", "Not confirmed")]
 
 
 def toc_label(title):

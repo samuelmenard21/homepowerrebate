@@ -29,6 +29,14 @@ EXTRA = ["build_ca_sacramento", "build_ca_sf", "build_ca_sj", "build_ca_la", "bu
          "build_advisor_directory", "build_installer_profiles", "build_learn_articles", "build_learn_hubs"]
 
 
+_DATE = re.compile(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}\b|\b(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b")
+
+
+def _words(html):
+    """Visible words of a page, every date folded to one token."""
+    return nf.visible_words(_DATE.sub("DATE", html))
+
+
 def git(*a, cwd=ROOT, check=True):
     return subprocess.run(["git", *a], cwd=cwd, capture_output=True, text=True, check=check).stdout
 
@@ -72,7 +80,7 @@ def main():
         git("add", "-A", cwd=wt)
         git("-c", "user.name=sync", "-c", "user.email=sync@localhost", "commit", "-q", "--no-verify", "--allow-empty",
             "-m", "baseline", cwd=wt)
-        owner = {}
+        owners = owner = {}
         for g in gens:
             name, *args = g.split()
             r = subprocess.run([sys.executable, f"scripts/{name}.py", *args], cwd=wt, capture_output=True, text=True)
@@ -86,7 +94,7 @@ def main():
                 subprocess.run([sys.executable, f"scripts/{step}"], cwd=wt, capture_output=True, text=True)
         run_post_steps(cwd=wt)
         diffs = [l[3:] for l in git("status", "--porcelain", cwd=wt).splitlines()]
-        bad = 0
+        counts, by_owner = {}, {}
         for f in sorted(diffs):
             if not f.endswith(".html"):
                 continue
@@ -96,13 +104,26 @@ def main():
             style = bool(re.search(r"<style[^>]*>\s*:root\{--ink", s)) or TPL_RE.findall(s) != TPL_RE.findall(was)
             d = git("diff", "-U0", "--", f, cwd=wt)
             n = sum(1 for l in d.splitlines() if l[:1] in "+-" and l[:3] not in ("+++", "---"))
-            lost = sorted(nf.visible_words(was) - nf.visible_words(s))
-            tag = "STYLE" if style else "LOST " if lost else "text "
-            print(f"{tag} {n:5d} lines  {f}  ({owner.get(f, 'restamp')})" + (f"  lost: {' '.join(lost[:12])}" if lost else ""))
-            bad += 1
+            # visible words with dates folded to one token, so a "checked"/"Page updated" date that moves is not a change in what the page says
+            was_w, now_w = _words(was), _words(s)
+            lost, gained = sorted(was_w - now_w), sorted(now_w - was_w)
+            # STYLE = design would change; LOST = words would disappear; ADDED = only new words (a link, a section); MARKUP = no visible
+            # change at all (attribute order, meta tag order, whitespace, a date); only the first three fail the check
+            tag = "STYLE" if style else "LOST " if lost else "ADDED" if gained else "MARKUP"
+            owner = owners.get(f, "restamp")
+            counts[tag.strip()] = counts.get(tag.strip(), 0) + 1
+            by_owner.setdefault(owner, {}).setdefault(tag.strip(), 0)
+            by_owner[owner][tag.strip()] += 1
+            extra = f"  lost: {' '.join(lost[:12])}" if lost else (f"  added: {' '.join(gained[:12])}" if gained and tag == "ADDED" else "")
+            print(f"{tag} {n:5d} lines  {f}  ({owner}){extra}")
+        bad = sum(v for k, v in counts.items() if k != "MARKUP")
+        print("\nBy generator (STYLE / LOST / ADDED / MARKUP):")
+        for o, c in sorted(by_owner.items(), key=lambda kv: -sum(kv[1].values())):
+            print(f"  {o:34s} " + " / ".join(str(c.get(k, 0)) for k in ("STYLE", "LOST", "ADDED", "MARKUP")))
         if os.environ.get("DIFF"):
             Path(os.environ["DIFF"]).write_text(git("diff", "-U0", cwd=wt), encoding="utf-8")
-        print(f"\n{len(gens)} generators re-run; {bad} pages would change.")
+        print(f"\n{len(gens)} generators re-run; {bad} pages would change in what they show or how they look; "
+              f"{counts.get('MARKUP', 0)} differ only in markup or dates (not counted).")
         return 1 if bad else 0
     finally:
         if os.environ.get("KEEP"):

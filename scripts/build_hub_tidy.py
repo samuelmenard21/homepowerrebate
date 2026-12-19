@@ -66,7 +66,7 @@ def tidy_article(t, have):
 TOC_SKIP = re.compile(r"calculators for|not sure|weekly email|sources|newsletter|installers|not ready to talk|learn the rules before|quiz", re.I)  # last three: the LEARN block (add_learn_blocks.py)
 
 
-TOC_LABELS = [(r"rebate finder|rebate program|by category|by utility", "Rebate finder"), (r"question|faq|ask about|what you should know", "FAQ"), (r"which .* rebates can i get", "Rebate finder"), (r"before i sign", "Guides"), (r"which .* programs can i use", "Programs"),
+TOC_LABELS = [(r"nys clean heat work", "Clean Heat"), (r"pseg long island pay", "PSEG Long Island"), (r"insulation, solar and batteries", "Solar and more"), (r"rebate finder|rebate program|by category|by utility", "Rebate finder"), (r"question|faq|ask about|what you should know", "FAQ"), (r"which .* rebates can i get", "Rebate finder"), (r"before i sign", "Guides"), (r"which .* programs can i use", "Programs"),
               (r"before you sign|read more|guides|scams", "Guides"), (r"cities", "Cities"), (r"stack", "Rebate stack"),
               (r"utility|serves you", "Your utility"), (r"statewide|federal|covers|program", "Programs"), (r"what to do next|next", "Next steps"),
               (r"heat pump|furnace", "Heat pumps"), (r"status", "Status by city"), (r"closed", "What closed"),

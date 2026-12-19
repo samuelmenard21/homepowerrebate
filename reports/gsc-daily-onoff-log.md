@@ -61,3 +61,23 @@ ON in the last 5 reported days: 0. Step 2 gate: 3 of 5.
 - NS Heating Rebate Status: Check It and See When $400 Pays
 - Bosch vs Mitsubishi Heat Pump 2026: Which Wins?
 - NL Oil Rebate 2026: Apply Online for $400 to $1,000
+
+## Hand check results
+
+Add a dated block per run; a `--write-log` refresh keeps this section.
+
+### 2026-12-18 (signed out, built-in browser, `gl=ca`; first results page only)
+
+Method limits: the country was set in the URL, the browser's real location is unknown; Google showed 7 to 9 results a page and ignored `num=30`, so positions past page 1 were not checked. One run each.
+
+| Search | Our page on page 1? | Who ranks |
+|---|---|---|
+| homepowerrebate (unquoted) | No (8 results) | Facebook posts, Ontario installer sites, Barrie 360, subsidyfinder.ca |
+| "homepowerrebate" (quoted) | Yes, two HomePowerRebate results | n/a |
+| Federal Heat Pump Rebate: $10,000 or $2,000 from Early 2027 | No (7 results) | Canada.ca (2), Ontario installers, ontariorebatecheck.ca, RedFlagDeals |
+| NS Heating Rebate Status: Check It and See When $400 Pays | No (8 results) | Nova Scotia government (4), EcoFlow, MLA page, Holo Alert |
+| Bosch vs Mitsubishi Heat Pump 2026: Which Wins? | No (8 results) | Installer comparison, YouTube, Reddit, BC installer blogs |
+| NL Oil Rebate 2026: Apply Online for $400 to $1,000 | No (9 results) | Government of NL (5), 211 NL, localbusinessnl.ca |
+
+Also: `site:homepowerrebate.com` returns many of our pages (calculators, home battery, Quebec), so the site is indexed. The four exact-title searches do not surface us on page 1, against position 5 to 10 for similar queries in October and early November.
+

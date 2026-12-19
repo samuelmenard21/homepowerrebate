@@ -72,7 +72,13 @@ def main():
         lines += [f"| {d} | {i} | {c} | {p:.1f} | {state(i)} |" for d, c, i, p in rows]
         lines += ["", f"ON in the last {len(last5)} reported days: {on5}. Step 2 gate: 3 of 5.", "",
                   "## Hand checks (signed out)", ""] + [f"- {s}" for s in SEARCHES]
-        LOG.write_text("\n".join(lines) + "\n")
+        keep = ""   # hand-written results survive a refresh
+        if LOG.exists():
+            old = LOG.read_text()
+            k = old.find("\n## Hand check results")
+            if k >= 0:
+                keep = old[k:].rstrip("\n") + "\n"
+        LOG.write_text("\n".join(lines) + "\n" + keep)
         print("wrote", LOG)
 
 

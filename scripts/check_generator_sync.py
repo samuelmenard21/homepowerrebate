@@ -101,7 +101,11 @@ def main():
             s = (wt / f).read_text(encoding="utf-8", errors="replace")
             was = git("show", f"HEAD:{f}", cwd=wt, check=False)
             # STYLE: the page would lose its live template variant (inline CSS left, or linked to another variant)
-            style = bool(re.search(r"<style[^>]*>\s*:root\{--ink", s)) or TPL_RE.findall(s) != TPL_RE.findall(was)
+            # the inline critical-CSS block also starts with :root{--ink, so it is cut out first; a page only counts as losing its design when
+            # a stray inline stylesheet appears that the live page does not have, or its template stylesheet changes
+            strip = lambda h: re.sub(r"<!-- CRITICAL-CSS-START -->[\s\S]*?<!-- CRITICAL-CSS-END -->", "", h)
+            inline = lambda h: bool(re.search(r"<style[^>]*>\s*:root\{--ink", strip(h)))
+            style = (inline(s) and not inline(was)) or TPL_RE.findall(s) != TPL_RE.findall(was)
             d = git("diff", "-U0", "--", f, cwd=wt)
             n = sum(1 for l in d.splitlines() if l[:1] in "+-" and l[:3] not in ("+++", "---"))
             # visible words with dates folded to one token, so a "checked"/"Page updated" date that moves is not a change in what the page says

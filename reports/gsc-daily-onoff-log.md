@@ -81,3 +81,36 @@ Method limits: the country was set in the URL, the browser's real location is un
 
 Also: `site:homepowerrebate.com` returns many of our pages (calculators, home battery, Quebec), so the site is indexed. The four exact-title searches do not surface us on page 1, against position 5 to 10 for similar queries in October and early November.
 
+## Google updates and URL Inspection (2026-12-19)
+
+Source: `seo update-correlate --project=homepowerrebate --days=90 --recent=21` and `seo url-inspect` (Search Console URL Inspection API). The tool's own verdict: significant drop overlapping updates, "attribution: not-established, confidence: none". An overlap is not proof.
+
+Whole-site change, baseline 2026-09-16 to 11-23 versus 11-24 to 12-14:
+
+| Metric | Baseline a day | Recent a day | Change |
+|---|---:|---:|---:|
+| Clicks | 11.9 | 0.05 | -99.6% |
+| Impressions | 1,370 | 70 | -94.9% |
+
+Google ranking updates in or near the window (Google status dashboard):
+
+| Update | Type | Dates | Status |
+|---|---|---|---|
+| November 2026 core update | core | 2026-11-10 to 11-24 | complete |
+| December 2026 core update | core | 2026-11-24 to 12-18 | complete |
+| December 2026 spam update | spam | 2026-12-08 to 12-09 | complete |
+| January 2027 core update | core | from 2026-12-16 | rolling out |
+
+How it lines up: the first off stretch (11-02 to 11-10) came just before the November update; the ON days (11-11 to 11-20) fell inside it; the long off stretch began 11-22, two days before it ended and the December update began.
+
+URL Inspection (all PASS, "Submitted and indexed", robots.txt allowed, fetch successful, Google canonical = ours):
+
+| URL | Last crawled |
+|---|---|
+| / | 2026-12-18 |
+| /blog/nova-scotia-heating-rebate-2026-27-payment-dates-status/ | 2026-12-18 |
+| /ca/bc/heat-pump/ | 2026-12-07 |
+| /blog/heat-pump-brands-comparison-mitsubishi-daikin-bosch/ | 2026-12-17 |
+
+Reading: no indexing or technical fault found on these pages. Consistent with a ranking change during core updates. Not checkable by API, check by hand in Search Console: Manual actions and Security issues. Do not make sitewide changes while the January update rolls out; re-run `seo update-postmortem` after it ends.
+
